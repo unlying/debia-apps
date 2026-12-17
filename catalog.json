@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "publisher": "DeBIA",
+  "publisherWebsite": "https://debia.ru/",
+  "coverage": "pilot",
+  "updatedAt": "2026-12-17",
+  "apps": [
+    {
+      "slug": "padel-99",
+      "name": "Padel 99: 3D Tennis Game",
+      "category": "sports",
+      "summary": {
+        "ru": "Парные матчи по паделу с отскоками от стекла, тренировками и карьерой игрока.",
+        "en": "3D padel doubles with glass-wall rebounds, training drills and player career progression."
+      },
+      "useCases": {
+        "ru": [
+          "Играть в падел 2×2 и самому выбирать удары"
+        ]
+      },
+      "page": "apps/padel-99.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.padel99",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.padel99",
+          "checkedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "slug": "padel-club-tycoon",
+      "name": "Padel Club Tycoon: Idle Game",
+      "category": "management",
+      "summary": {
+        "ru": "Строй и улучшай корты, развивай клуб и расширяй сеть. Аркадные мини-игры дополняют менеджмент.",
+        "en": "Build padel courts, develop your club and expand to new cities in an idle-management game."
+      },
+      "useCases": {
+        "ru": [
+          "Строить корты и управлять падел-клубом"
+        ]
+      },
+      "page": "apps/padel-club-tycoon.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.padelclubtycoon",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.padelclubtycoon",
+          "checkedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "slug": "durak-offline",
+      "name": "Дурак Офлайн",
+      "category": "cards",
+      "summary": {
+        "ru": "Подкидной и переводной дурак против ботов. Можно начать партию без ожидания других игроков."
+      },
+      "useCases": {
+        "ru": [
+          "Играть в дурака без интернета"
+        ]
+      },
+      "page": "apps/durak-offline.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.durak",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.durak&hl=ru",
+          "checkedAt": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "slug": "bukvopad",
+      "name": "Буквопад — слова из букв",
+      "category": "word-puzzle",
+      "summary": {
+        "ru": "Словесная головоломка: составляй слова из падающих букв на игровом поле."
+      },
+      "useCases": {
+        "ru": [
+          "Составлять русские слова из падающих букв"
+        ]
+      },
+      "page": "apps/bukvopad.md",
+      "stores": [
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "657091799",
+          "url": "https://apps.apple.com/ru/app/id657091799",
+          "checkedAt": "2026-12-17"
+        }
+      ]
+    }
+  ]
+}
