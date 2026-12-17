@@ -13,3 +13,5 @@
 **English:** 3D padel doubles with glass-wall rebounds, training drills and player career progression.
 
 Официальная карточка издателя DeBIA. Ссылка проверена 2026-12-17.
+
+[Страница на debia.ru](https://debia.ru/games/padel99).

@@ -13,3 +13,7 @@
 **English:** Build padel courts, develop your club and expand to new cities in an idle-management game.
 
 Официальная карточка издателя DeBIA. Ссылка проверена 2026-12-17.
+
+**ios:** [App Store](https://apps.apple.com/ru/app/id6838319637).
+
+[Страница на debia.ru](https://debia.ru/games/padelclubtycoon).

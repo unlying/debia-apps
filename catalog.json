@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "publisher": "DeBIA",
   "publisherWebsite": "https://debia.ru/",
-  "coverage": "pilot",
+  "coverage": "verified-public-inventory",
   "updatedAt": "2026-12-17",
   "apps": [
     {
@@ -25,9 +25,11 @@
           "store": "Google Play",
           "id": "com.debia.padel99",
           "url": "https://play.google.com/store/apps/details?id=com.debia.padel99",
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
         }
-      ]
+      ],
+      "officialPage": "https://debia.ru/games/padel99"
     },
     {
       "slug": "padel-club-tycoon",
@@ -49,9 +51,19 @@
           "store": "Google Play",
           "id": "com.debia.padelclubtycoon",
           "url": "https://play.google.com/store/apps/details?id=com.debia.padelclubtycoon",
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "6838319637",
+          "url": "https://apps.apple.com/ru/app/id6838319637",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
         }
-      ]
+      ],
+      "officialPage": "https://debia.ru/games/padelclubtycoon"
     },
     {
       "slug": "durak-offline",
@@ -72,9 +84,11 @@
           "store": "Google Play",
           "id": "ru.debia.durak",
           "url": "https://play.google.com/store/apps/details?id=ru.debia.durak&hl=ru",
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
         }
-      ]
+      ],
+      "officialPage": "https://debia.ru/games/durak"
     },
     {
       "slug": "bukvopad",
@@ -95,9 +109,3886 @@
           "store": "App Store",
           "id": "657091799",
           "url": "https://apps.apple.com/ru/app/id657091799",
-          "checkedAt": "2026-12-17"
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.bukvopad",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.bukvopad&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "android",
+          "store": "RuStore",
+          "id": "com.debia.bukvopad",
+          "url": "https://www.rustore.ru/catalog/app/com.debia.bukvopad",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/bukvopad"
+    },
+    {
+      "slug": "store-ru-debia-pushups100",
+      "name": "100 отжиманий: план",
+      "category": "sports",
+      "summary": {
+        "ru": "Собственный план на 6 недель, таймер отдыха и локальная история тренировок."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-pushups100.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.pushups100",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.pushups100&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/pushups100"
+    },
+    {
+      "slug": "store-com-debia-rebusisto",
+      "name": "100 Ребусов: загадки и слова",
+      "category": "word-puzzle",
+      "summary": {
+        "ru": "Разгадай ребусы в картинках! Классические и логические ребусы на русском офлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-rebusisto.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.rebusisto",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.rebusisto&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "652697305",
+          "url": "https://apps.apple.com/ru/app/id652697305",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "android",
+          "store": "RuStore",
+          "id": "com.debia.rebusisto",
+          "url": "https://www.rustore.ru/catalog/app/com.debia.rebusisto",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/100-rebuses"
+    },
+    {
+      "slug": "store-com-debia-sharadsto",
+      "name": "100 шарад и загадок в стихах",
+      "category": "word-puzzle",
+      "summary": {
+        "ru": "Разгадайте 100 стихотворных шарад и соберите ответы из букв без интернета!"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-sharadsto.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.sharadsto",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.sharadsto&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/sharadsto"
+    },
+    {
+      "slug": "1243",
+      "name": "1243 загадки с ответами офлайн",
+      "category": "word-puzzle",
+      "summary": {
+        "ru": "1243 загадки для детей и взрослых: собирайте ответы из букв без интернета!"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/1243.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.zagadkisto2",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.zagadkisto2&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "android",
+          "store": "RuStore",
+          "id": "com.debia.zagadkisto2",
+          "url": "https://www.rustore.ru/catalog/app/com.debia.zagadkisto2",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/zagadkisto2"
+    },
+    {
+      "slug": "2048",
+      "name": "2048 супер цвета",
+      "category": "puzzle",
+      "summary": {
+        "ru": "Насладись любимой игрой в приятных цветах"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/2048.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.game2048",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.game2048&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/game2048"
+    },
+    {
+      "slug": "store-ru-debia-game2048",
+      "name": "2048 — головоломка",
+      "category": "puzzle",
+      "summary": {
+        "ru": "Соединяйте плитки в 2048: три размера поля, отмена ходов и сохранение офлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-game2048.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.game2048",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.game2048&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/2048-golovolomka"
+    },
+    {
+      "slug": "3000",
+      "name": "3000 английских слов",
+      "category": "learning",
+      "summary": {
+        "ru": "Слова и формы с переводом, карточки, тесты и письмо. Обучение офлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/3000.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.eng3000words",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.eng3000words&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/eng3000words"
+    },
+    {
+      "slug": "4-resim-1-kelime",
+      "name": "4 Resim 1 Kelime",
+      "category": "other",
+      "summary": {
+        "ru": "Готовы ли вы узнать, что такое слово?"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/4-resim-1-kelime.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.fourresim1kelime",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.fourresim1kelime&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/4-resim-1-kelime"
+    },
+    {
+      "slug": "4-sport-1",
+      "name": "4 Sport Фото 1 слово",
+      "category": "sports",
+      "summary": {
+        "ru": "Новой 4 Sport Foto 1 Слову"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/4-sport-1.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.foursportpics1word",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.foursportpics1word&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/foursportpics1word"
+    },
+    {
+      "slug": "4-zdjecie-1-sowo",
+      "name": "4 Zdjęcie 1 Słowo",
+      "category": "puzzle",
+      "summary": {
+        "ru": "Каждая головоломка состоит из четырех фотографий, которые имеют нечто общее - что это?"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/4-zdjecie-1-sowo.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.fourzdjecie1slowo",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.fourzdjecie1slowo&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/4-zdjecie-1-sowo"
+    },
+    {
+      "slug": "store-com-debia-fiftycolors",
+      "name": "50 Оттенков: Угадай Цвет",
+      "category": "puzzle",
+      "summary": {
+        "ru": "Отличишь бирюзовый от изумрудного? Проверь свой глаз на 50 оттенках!"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-fiftycolors.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.fiftycolors",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.fiftycolors&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/fiftycolors"
+    },
+    {
+      "slug": "store-com-debia-rebusi99",
+      "name": "99 Ребусов детям и родителям",
+      "category": "word-puzzle",
+      "summary": {
+        "ru": "Ребусы с картинками, буквами, нотами, математическими знаками, фигурами"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-rebusi99.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.rebusi99",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.rebusi99&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/rebusi99"
+    },
+    {
+      "slug": "clash-of-lines",
+      "name": "Clash of Lines: Пираты",
+      "category": "arcade",
+      "summary": {
+        "ru": "Соединяйте ресурсы, отражайте атаки кораблей и выбирайте девять способностей."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/clash-of-lines.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.clashoflines",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.clashoflines&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/clashoflines"
+    },
+    {
+      "slug": "converter-pro-currency-units",
+      "name": "Converter Pro: Currency Units",
+      "category": "finance",
+      "summary": {
+        "ru": "Более 165 валют и криптовалют, более 200 единиц измерения, НДС, чаевые и цена за килограмм. Готово к работе в офлайн-режиме!"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/converter-pro-currency-units.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.convpro",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.convpro&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
         }
       ]
+    },
+    {
+      "slug": "crazy-fish-tank",
+      "name": "Crazy Fish Tank",
+      "category": "arcade",
+      "summary": {
+        "ru": "Растите рыб, собирайте монеты и защищайте аквариум от пришельцев."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/crazy-fish-tank.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.aquarium",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.aquarium&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "888649216",
+          "url": "https://apps.apple.com/ru/app/id888649216",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/aquarium"
+    },
+    {
+      "slug": "cyclecare-offline",
+      "name": "CycleCare Offline",
+      "category": "tools",
+      "summary": {
+        "ru": "Приложение для отслеживания менструального цикла с календарем, прогнозами, дневником симптомов и надежным резервным копированием."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/cyclecare-offline.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.cyclecare",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.cyclecare&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ]
+    },
+    {
+      "slug": "flappy-2048",
+      "name": "Flappy 2048: Полёт куба",
+      "category": "puzzle",
+      "summary": {
+        "ru": "Удерживай куб в воздухе, пролетай препятствия и ставь рекорды 2048 офлайн!"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/flappy-2048.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.flappy2048",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.flappy2048&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "android",
+          "store": "RuStore",
+          "id": "com.debia.flappy2048",
+          "url": "https://www.rustore.ru/catalog/app/com.debia.flappy2048",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/flappy2048"
+    },
+    {
+      "slug": "flippy-cube",
+      "name": "Flippy Cube: Полёт в лесу",
+      "category": "arcade",
+      "summary": {
+        "ru": "Нажимай вовремя, пролетай сквозь лесные пропасти и побей личный рекорд офлайн!"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/flippy-cube.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.flippycube",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.flippycube&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "android",
+          "store": "RuStore",
+          "id": "com.debia.flippycube",
+          "url": "https://www.rustore.ru/catalog/app/com.debia.flippycube",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/flippycube"
+    },
+    {
+      "slug": "focusgarden-pomodoro",
+      "name": "FocusGarden: Pomodoro",
+      "category": "tools",
+      "summary": {
+        "ru": "Устройте свой уютный сад с помощью таймера Помодоро и фоновых звуков."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/focusgarden-pomodoro.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.focusgarden",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.focusgarden&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/focusgarden"
+    },
+    {
+      "slug": "guess-color",
+      "name": "Guess Color: угадай цвета",
+      "category": "puzzle",
+      "summary": {
+        "ru": "Вспомни цвета и раскрой 200 картинок по одному слою."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/guess-color.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.guesscolor",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.guesscolor&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "android",
+          "store": "RuStore",
+          "id": "com.debia.guesscolor",
+          "url": "https://www.rustore.ru/catalog/app/com.debia.guesscolor",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/guesscolor"
+    },
+    {
+      "slug": "limited-shots",
+      "name": "Limited Shots",
+      "category": "arcade",
+      "summary": {
+        "ru": "Сколько кораблей вы сможете уничтожить ограниченным количеством выстрелов?"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/limited-shots.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.limitedshots",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.limitedshots&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/limitedshots"
+    },
+    {
+      "slug": "marblo",
+      "name": "Marblo: шарики и карты",
+      "category": "cards",
+      "summary": {
+        "ru": "Командная настольная игра: шарики ходят по картам, двое против двоих"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/marblo.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.unbravery.marblo",
+          "url": "https://play.google.com/store/apps/details?id=com.unbravery.marblo&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ]
+    },
+    {
+      "slug": "mobile-dungeons-roguelike-rpg",
+      "name": "Mobile Dungeons Roguelike RPG",
+      "category": "arcade",
+      "summary": {
+        "ru": "Лучший рогалик игры для устройств Android."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/mobile-dungeons-roguelike-rpg.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.mobiledungeon",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.mobiledungeon&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/mobiledungeon"
+    },
+    {
+      "slug": "mobile-dungeons-rpg-rogue-game",
+      "name": "Mobile Dungeons RPG Rogue Game",
+      "category": "arcade",
+      "summary": {
+        "en": "A compact tactical dungeon adventure with seven distinct heroes and four dungeon types."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/mobile-dungeons-rpg-rogue-game.md",
+      "stores": [
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "707436139",
+          "url": "https://apps.apple.com/ru/app/id707436139",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/roguerpg"
+    },
+    {
+      "slug": "piano",
+      "name": "Piano: восемь режимов",
+      "category": "music",
+      "summary": {
+        "ru": "Нажимайте нужные плитки, играйте ноты и улучшайте рекорд в восьми режимах."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/piano.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.piano",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.piano&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/piano"
+    },
+    {
+      "slug": "pick-play",
+      "name": "Pick & Play: игры и выбор",
+      "category": "party",
+      "summary": {
+        "ru": "Случайный выбор, команды, пары, кубики и колесо фортуны."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/pick-play.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.pickplay",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.pickplay&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/pickplay"
+    },
+    {
+      "slug": "scoresheet-app-for-harmonies",
+      "name": "Scoresheet App for Harmonies",
+      "category": "cards",
+      "summary": {
+        "ru": "Идеальный компаньон для ваших приключений в Harmonies или 7 Wonders!"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/scoresheet-app-for-harmonies.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.scoresheet",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.scoresheet&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "6740182652",
+          "url": "https://apps.apple.com/ru/app/id6740182652",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/scoresheet"
+    },
+    {
+      "slug": "voicenote-pro-marks-trim",
+      "name": "VoiceNote Pro: Marks & Trim",
+      "category": "tools",
+      "summary": {
+        "ru": "Личный диктофон с закладками в реальном времени, функцией обрезки на устройстве и хранилищем PIN-кода."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/voicenote-pro-marks-trim.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.voicenote",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.voicenote&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/voicenote"
+    },
+    {
+      "slug": "zoonomics",
+      "name": "Zoonomics: зоопарк из карт",
+      "category": "cards",
+      "summary": {
+        "ru": "Карточная головоломка: девять ходов, девять вольеров и 78 фэнтезийных зверей"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/zoonomics.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.unbravery.zoonomics",
+          "url": "https://play.google.com/store/apps/details?id=com.unbravery.zoonomics&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ]
+    },
+    {
+      "slug": "store-ru-debia-autolog",
+      "name": "АвтоЖурнал: Топливо и ТО",
+      "category": "other",
+      "summary": {
+        "ru": "Учёт расхода топлива, всех затрат на авто, регламент ТО и книжка PDF офлайн"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-autolog.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.autolog",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.autolog&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ]
+    },
+    {
+      "slug": "store-ru-debia-aquasort",
+      "name": "АкваСорт — Сортировка воды",
+      "category": "puzzle",
+      "summary": {
+        "ru": "Антистресс-головоломка: сортируй цветную воду по колбам и отдыхай без таймера!"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-aquasort.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.aquasort",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.aquasort&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/aquasort"
+    },
+    {
+      "slug": "store-ru-debia-alimonycalc",
+      "name": "Алименты: расчёт и неустойка",
+      "category": "finance",
+      "summary": {
+        "ru": "Доли дохода, индексация и неустойка. Офлайн, с формулами и ограничениями."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-alimonycalc.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.alimonycalc",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.alimonycalc&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/alimony-calc"
+    },
+    {
+      "slug": "store-com-debia-antonyms2",
+      "name": "Антонимы 2: два слова",
+      "category": "word-puzzle",
+      "summary": {
+        "ru": "Найдите противоположные слова по картинкам: 90 пар и пять словарей."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-antonyms2.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.antonyms2",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.antonyms2&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/antonyms2"
+    },
+    {
+      "slug": "store-com-debia-antonyms",
+      "name": "Антонимы: два слова",
+      "category": "other",
+      "summary": {
+        "ru": "Два фото — два противоположных слова. 83 пары и пять языков."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-antonyms.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.antonyms",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.antonyms&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "660186152",
+          "url": "https://apps.apple.com/ru/app/id660186152",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "android",
+          "store": "RuStore",
+          "id": "com.debia.antonyms",
+          "url": "https://www.rustore.ru/catalog/app/com.debia.antonyms",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/antonyms"
+    },
+    {
+      "slug": "store-com-debia-associate2",
+      "name": "Ассоциации 2: найди слово",
+      "category": "word-puzzle",
+      "summary": {
+        "ru": "Угадайте слово по четырём ассоциациям. 1600 заданий на русском."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-associate2.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.associate2",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.associate2&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/associate2"
+    },
+    {
+      "slug": "store-com-debia-associate",
+      "name": "Ассоциации: найди слово",
+      "category": "word-puzzle",
+      "summary": {
+        "ru": "500 слов и четыре ассоциации: собирайте ответ из букв."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-associate.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.associate",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.associate&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "940002166",
+          "url": "https://apps.apple.com/ru/app/id940002166",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/associate"
+    },
+    {
+      "slug": "store-ru-debia-baldagame",
+      "name": "Балда — словесная игра",
+      "category": "word-puzzle",
+      "summary": {
+        "ru": "Соединяйте русские слова на поле 5×5. Три уровня бота, таймер и история."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-baldagame.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.baldagame",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.baldagame&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/baldagame"
+    },
+    {
+      "slug": "store-ru-debia-whitenoisesleep",
+      "name": "Белый шум для сна",
+      "category": "health",
+      "summary": {
+        "ru": "Три вида шума, свои звуковые лупы и мягкое затухание. Всё оффлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-whitenoisesleep.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.whitenoisesleep",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.whitenoisesleep&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/whitenoisesleep"
+    },
+    {
+      "slug": "store-ru-debia-concretecalc",
+      "name": "Бетон и блоки: калькулятор",
+      "category": "tools",
+      "summary": {
+        "ru": "Объём бетона, блоки, клей и арматура — в одном списке закупки офлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-concretecalc.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.concretecalc",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.concretecalc&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/concretecalc"
+    },
+    {
+      "slug": "20262027",
+      "name": "Билеты ПДД 2026–2027: экзамен",
+      "category": "learning",
+      "summary": {
+        "ru": "40 билетов и 800 вопросов ПДД РФ: экзамен, темы, марафон и разбор ошибок офлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/20262027.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.pdd2017",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.pdd2017&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "1161735204",
+          "url": "https://apps.apple.com/ru/app/id1161735204",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/pdd-exam"
+    },
+    {
+      "slug": "store-ru-debia-smartalarm",
+      "name": "Будильник Про: Утро и Сон",
+      "category": "learning",
+      "summary": {
+        "ru": "Умный офлайн-будильник с заданиями: математика, тряска, память и QR в ванной!"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-smartalarm.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.smartalarm",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.smartalarm&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "android",
+          "store": "RuStore",
+          "id": "ru.debia.smartalarm",
+          "url": "https://www.rustore.ru/catalog/app/ru.debia.smartalarm",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/smartalarm"
+    },
+    {
+      "slug": "store-ru-debia-bunker",
+      "name": "Бункер: Игра для компании",
+      "category": "party",
+      "summary": {
+        "ru": "Настольная игра про апокалипсис на 4–14 друзей без интернета! 18 катастроф."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-bunker.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.bunker",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.bunker&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/bunker"
+    },
+    {
+      "slug": "store-com-debia-cifrogad",
+      "name": "Быстрый счёт - математика",
+      "category": "learning",
+      "summary": {
+        "ru": "Быстрый счёт это игра, где необходимо за 1 минуту решить математические примеры"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-cifrogad.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.cifrogad",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.cifrogad&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/cifrogad"
+    },
+    {
+      "slug": "store-ru-debia-hangmanru",
+      "name": "Виселица: угадай слово",
+      "category": "word-puzzle",
+      "summary": {
+        "ru": "Русские слова, пословицы и 7 попыток. Пять тем, три сложности, игра офлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-hangmanru.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.hangmanru",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.hangmanru&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/hangman-ru"
+    },
+    {
+      "slug": "store-ru-debia-nutsort",
+      "name": "Гайки и Болты: Сортировка",
+      "category": "puzzle",
+      "summary": {
+        "ru": "Сортируй цветные гайки на болтах! 300 уровней, скрытые «?» и режим Релакс."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-nutsort.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.nutsort",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.nutsort&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/nutsort"
+    },
+    {
+      "slug": "store-com-debia-findword2",
+      "name": "Где слова? Поиск на время",
+      "category": "word-puzzle",
+      "summary": {
+        "ru": "Соединяйте буквы за 60 секунд: семь словарей и растущее поле."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-findword2.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.findword2",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.findword2&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/findword2"
+    },
+    {
+      "slug": "store-ru-debia-passwordgen",
+      "name": "Генератор паролей и PIN",
+      "category": "tools",
+      "summary": {
+        "ru": "Пароли, PIN и фразы на устройстве. Настройки символов и история только в памяти."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-passwordgen.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.passwordgen",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.passwordgen&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "android",
+          "store": "RuStore",
+          "id": "ru.debia.passwordgen",
+          "url": "https://www.rustore.ru/catalog/app/ru.debia.passwordgen",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/passwordgen"
+    },
+    {
+      "slug": "store-ru-debia-dailyhoroscope",
+      "name": "Гороскоп на сегодня — офлайн",
+      "category": "other",
+      "summary": {
+        "ru": "Прогнозы по 12 знакам, совместимость и личные заметки без интернета."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-dailyhoroscope.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.dailyhoroscope",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.dailyhoroscope&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "android",
+          "store": "RuStore",
+          "id": "ru.debia.dailyhoroscope",
+          "url": "https://www.rustore.ru/catalog/app/ru.debia.dailyhoroscope",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/dailyhoroscope"
+    },
+    {
+      "slug": "store-ru-debia-courtfeecalc",
+      "name": "Госпошлина в суд: расчёт",
+      "category": "finance",
+      "summary": {
+        "ru": "Две системы судов, открытые формулы и дата проверки. Офлайн, без аккаунта."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-courtfeecalc.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.courtfeecalc",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.courtfeecalc&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/court-fee-calc"
+    },
+    {
+      "slug": "store-com-debia-letris",
+      "name": "Град Букв — слова из букв",
+      "category": "word-puzzle",
+      "summary": {
+        "ru": "Ловите падающие буквы, собирайте слова и не дайте им заполнить поле!"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-letris.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.letris",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.letris&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/letris"
+    },
+    {
+      "slug": "store-ru-debia-splitcheck",
+      "name": "ДелиЧек: Общие расходы",
+      "category": "finance",
+      "summary": {
+        "ru": "Делите общие расходы в поездке и кафе без лимитов, аккаунта, подписок и сети!"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-splitcheck.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.splitcheck",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.splitcheck&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/splitcheck"
+    },
+    {
+      "slug": "store-ru-debia-nardy",
+      "name": "Длинные Нарды: Классика офлайн",
+      "category": "cards",
+      "summary": {
+        "ru": "Канонические длинные и короткие нарды офлайн! Сильный ИИ, игра вдвоём, 4 доски"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-nardy.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.nardy",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.nardy&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/nardy"
+    },
+    {
+      "slug": "store-ru-debia-daysclean",
+      "name": "Дни без: счётчик дней",
+      "category": "tools",
+      "summary": {
+        "ru": "До трёх привычек, история попыток, календарь и экономия — без регистрации."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-daysclean.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.daysclean",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.daysclean&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/daysclean"
+    },
+    {
+      "slug": "store-ru-debia-egetrainer",
+      "name": "ЕГЭ 2027: Русский тренажёр",
+      "category": "learning",
+      "summary": {
+        "ru": "550 заданий ЕГЭ по русскому: ударения, запятые, паронимы, орфография. Офлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-egetrainer.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.egetrainer",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.egetrainer&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/ege-trainer"
+    },
+    {
+      "slug": "store-ru-debia-gymlog",
+      "name": "ЖимЛог: Дневник тренировок",
+      "category": "tools",
+      "summary": {
+        "ru": "Бесплатный трекер зала: без лимита программ, 168 упражнений, таймер, 1RM."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-gymlog.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.gymlog",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.gymlog&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/gymlog"
+    },
+    {
+      "slug": "store-com-debia-reminder",
+      "name": "Забыл ключи?",
+      "category": "other",
+      "summary": {
+        "ru": "Часто забываете ключи? Вспоминаете выключили ли чайник? Отключили утюг от розетк"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-reminder.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.reminder",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.reminder&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/reminder"
+    },
+    {
+      "slug": "store-660172042",
+      "name": "Загадки для детей с ответами",
+      "category": "word-puzzle",
+      "summary": {
+        "ru": "Загадки — отличный способ потренировать логику, смекалку и быстроту мышления."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-660172042.md",
+      "stores": [
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "660172042",
+          "url": "https://apps.apple.com/ru/app/id660172042",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/100-riddles"
+    },
+    {
+      "slug": "store-com-debia-ugadaysong",
+      "name": "Закончи песню: угадай слова",
+      "category": "music",
+      "summary": {
+        "ru": "Вспомните пропущенное слово в 383 известных песнях! Музыкальная игра офлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-ugadaysong.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.ugadaysong",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.ugadaysong&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "1180493605",
+          "url": "https://apps.apple.com/ru/app/id1180493605",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/ugadaysong"
+    },
+    {
+      "slug": "store-com-debia-ugadaystih",
+      "name": "Закончи стихотворение: игра",
+      "category": "word-puzzle",
+      "summary": {
+        "ru": "Вспомни пропущенное слово в стихах и собери его из букв. 100 фрагментов стихов"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-ugadaystih.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.ugadaystih",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.ugadaystih&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "1174029349",
+          "url": "https://apps.apple.com/ru/app/id1174029349",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "android",
+          "store": "RuStore",
+          "id": "com.debia.ugadaystih",
+          "url": "https://www.rustore.ru/catalog/app/com.debia.ugadaystih",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/ugadaystih"
+    },
+    {
+      "slug": "store-ru-debia-namemeaning",
+      "name": "Значение имени и именины",
+      "category": "tools",
+      "summary": {
+        "ru": "500 имён: происхождение, именины, подборки и шорт-лист с заметками офлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-namemeaning.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.namemeaning",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.namemeaning&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/namemeaning"
+    },
+    {
+      "slug": "store-com-debia-zoomphoto2",
+      "name": "Зум Фото 2: угадай предмет",
+      "category": "trivia",
+      "summary": {
+        "ru": "250 предметов по фрагментам фото. Уменьшай кадр и открывай буквы."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-zoomphoto2.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.zoomphoto2",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.zoomphoto2&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "android",
+          "store": "RuStore",
+          "id": "com.debia.zoomphoto2",
+          "url": "https://www.rustore.ru/catalog/app/com.debia.zoomphoto2",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/zoomphoto2"
+    },
+    {
+      "slug": "24-50",
+      "name": "Игры 2–4: 50 мини-игр офлайн",
+      "category": "other",
+      "summary": {
+        "ru": "50 игр на одном экране для 2, 3 и 4 игроков + боты и 6 турниров! Без интернета."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/24-50.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.twoplayers",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.twoplayers&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/twoplayers"
+    },
+    {
+      "slug": "store-ru-debia-mortgageearlypay",
+      "name": "Ипотека: досрочное погашение",
+      "category": "finance",
+      "summary": {
+        "ru": "Сравните срок и платёж, досрочные взносы и будущие проценты по ипотеке"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-mortgageearlypay.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.mortgageearlypay",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.mortgageearlypay&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/mortgage-early-pay"
+    },
+    {
+      "slug": "store-ru-debia-vaccinecalendar",
+      "name": "Календарь прививок ребёнка",
+      "category": "tools",
+      "summary": {
+        "ru": "Возрастные вехи, личные отметки и напоминания. Без аккаунта."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-vaccinecalendar.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.vaccinecalendar",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.vaccinecalendar&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/vaccinecalendar"
+    },
+    {
+      "slug": "store-ru-debia-pregnancyweeks",
+      "name": "Калькулятор беременности",
+      "category": "health",
+      "summary": {
+        "ru": "Срок и ПДР, недели развития, обследования и личные заметки офлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-pregnancyweeks.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.pregnancyweeks",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.pregnancyweeks&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/pregnancyweeks"
+    },
+    {
+      "slug": "store-ru-debia-npdcalc",
+      "name": "Калькулятор самозанятого",
+      "category": "tools",
+      "summary": {
+        "ru": "НПД 4% и 6%, вычет и лимит дохода. Локальные записи без регистрации."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-npdcalc.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.npdcalc",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.npdcalc&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/npdcalc"
+    },
+    {
+      "slug": "store-ru-debia-kbzhudiary",
+      "name": "КБЖУ: счётчик калорий",
+      "category": "health",
+      "summary": {
+        "ru": "Дневник питания и порций, 500 продуктов USDA, расчёт БЖУ и записи веса офлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-kbzhudiary.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.kbzhudiary",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.kbzhudiary&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/kbzhu-diary"
+    },
+    {
+      "slug": "store-com-debia-cashback",
+      "name": "Кешбек: трекер кешбэка карт",
+      "category": "tools",
+      "summary": {
+        "ru": "Приложение подсказывает какую из ваших карт использовать для оплаты в магазине"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-cashback.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.cashback",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.cashback&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "1571446932",
+          "url": "https://apps.apple.com/ru/app/id1571446932",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/cashback"
+    },
+    {
+      "slug": "store-ru-debia-vacationpaycalc",
+      "name": "Компенсация отпуска: расчёт",
+      "category": "finance",
+      "summary": {
+        "ru": "Стаж, дни отпуска, средний заработок и НДФЛ — расчёт по шагам офлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-vacationpaycalc.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.vacationpaycalc",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.vacationpaycalc&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/vacationpaycalc"
+    },
+    {
+      "slug": "store-ru-debia-krokodil",
+      "name": "Крокодил: Игра для компании",
+      "category": "party",
+      "summary": {
+        "ru": "Пантомима и жесты без интернета! Режим «На лбу», 2200+ слов и Новый год 2027"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-krokodil.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.krokodil",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.krokodil&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/krokodil"
+    },
+    {
+      "slug": "store-ru-debia-kubikblast",
+      "name": "Кубик Бласт: Блок Пазл 8×8",
+      "category": "puzzle",
+      "summary": {
+        "ru": "Яркий блок-пазл 8×8 без интернета! Собирай линии, комбо и ежедневные вызовы."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-kubikblast.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.kubikblast",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.kubikblast&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "6838064543",
+          "url": "https://apps.apple.com/ru/app/id6838064543",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/kubikblast"
+    },
+    {
+      "slug": "store-ru-debia-lines98",
+      "name": "Линии 98: пять в ряд",
+      "category": "puzzle",
+      "summary": {
+        "ru": "Цветные шары, точные правила и превью. Играйте офлайн в своём темпе."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-lines98.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.lines98",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.lines98&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/lines98"
+    },
+    {
+      "slug": "store-ru-debia-lunarcalendar",
+      "name": "Лунный календарь 2027",
+      "category": "tools",
+      "summary": {
+        "ru": "Фазы Луны офлайн, культурные традиции и ежедневный совет. Без геолокации."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-lunarcalendar.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.lunarcalendar",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.lunarcalendar&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/lunarcalendar"
+    },
+    {
+      "slug": "store-ru-debia-chessmatepuzzles",
+      "name": "Мат в 1 и 2 хода: шахматы",
+      "category": "cards",
+      "summary": {
+        "ru": "300 шахматных задач офлайн. Все верные ходы, звёзды и понятный прогресс."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-chessmatepuzzles.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.chessmatepuzzles",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.chessmatepuzzles&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "android",
+          "store": "RuStore",
+          "id": "ru.debia.chessmatepuzzles",
+          "url": "https://www.rustore.ru/catalog/app/ru.debia.chessmatepuzzles",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/chessmatepuzzles"
+    },
+    {
+      "slug": "store-ru-debia-mafia",
+      "name": "Мафия: Ведущий и роли офлайн",
+      "category": "party",
+      "summary": {
+        "ru": "Помощник ведущего и раздача 12 ролей для компании 5–20 человек без интернета."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-mafia.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.mafia",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.mafia&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/mafia"
+    },
+    {
+      "slug": "store-951661638",
+      "name": "Миллионер 2015",
+      "category": "games",
+      "summary": {
+        "ru": "Игра \"Миллионер 2015\" одна из самых популярных игр в роосийском рунете."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-951661638.md",
+      "stores": [
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "951661638",
+          "url": "https://apps.apple.com/ru/app/id951661638",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/millionair"
+    },
+    {
+      "slug": "store-com-debia-typeword",
+      "name": "Набери слово: падающие буквы",
+      "category": "word-puzzle",
+      "summary": {
+        "ru": "Набирай падающие слова до моря. Семь словарей, пять жизней и рекорды."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-typeword.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.typeword",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.typeword&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "1082253407",
+          "url": "https://apps.apple.com/ru/app/id1082253407",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/typeword"
+    },
+    {
+      "slug": "store-ru-debia-memorykids",
+      "name": "Найди пару для детей",
+      "category": "puzzle",
+      "summary": {
+        "ru": "96 добрых картинок, 6 тем и крупные карточки. Без таймера и проигрышей."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-memorykids.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.memorykids",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.memorykids&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/memorykids"
+    },
+    {
+      "slug": "store-com-debia-findword",
+      "name": "Найди слово: поиск из букв",
+      "category": "word-puzzle",
+      "summary": {
+        "ru": "Соединяйте соседние буквы на поле и находите слова! 8 языков, игра офлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-findword.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.findword",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.findword&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "947787781",
+          "url": "https://apps.apple.com/ru/app/id947787781",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/findword"
+    },
+    {
+      "slug": "store-ru-debia-taxdeductioncalc",
+      "name": "Налоговый вычет 2026–2027",
+      "category": "learning",
+      "summary": {
+        "ru": "Калькулятор 3-НДФЛ (13%): жильё, лечение, обучение, дети и ИИС. Офлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-taxdeductioncalc.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.taxdeductioncalc",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.taxdeductioncalc&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/tax-deduction-calc"
+    },
+    {
+      "slug": "store-ru-debia-ceilingcalc",
+      "name": "Натяжной потолок и шторы",
+      "category": "tools",
+      "summary": {
+        "ru": "Смета потолка, метраж ткани и замеры рулонных штор. Ваши цены, офлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-ceilingcalc.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.ceilingcalc",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.ceilingcalc&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/ceilingcalc"
+    },
+    {
+      "slug": "store-ru-debia-ddupenaltycalc",
+      "name": "Неустойка ДДУ: калькулятор",
+      "category": "finance",
+      "summary": {
+        "ru": "Просрочка квартиры: расчёт по ДДУ, ставки ЦБ, моратории и текст для претензии."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-ddupenaltycalc.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.ddupenaltycalc",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.ddupenaltycalc&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/ddu-penalty-calc"
+    },
+    {
+      "slug": "store-ru-debia-fancynicknames",
+      "name": "Никнеймы и шрифты для игр",
+      "category": "tools",
+      "summary": {
+        "ru": "36 Unicode-стилей, рамки, эмодзи и избранное. Создавайте ники офлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-fancynicknames.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.fancynicknames",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.fancynicknames&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/fancynicknames"
+    },
+    {
+      "slug": "store-com-debia-grallionair",
+      "name": "Орфограф: тест на грамотность",
+      "category": "learning",
+      "summary": {
+        "ru": "Проверьте знание орфографии и русского языка! Викторина и подготовка к ЕГЭ."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-grallionair.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.grallionair",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.grallionair&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/grallionair"
+    },
+    {
+      "slug": "store-ru-debia-greetingcards",
+      "name": "Открытки с новым годом 2027",
+      "category": "tools",
+      "summary": {
+        "ru": "91 открытка: Новый год, день рождения и свадьба. Ваш текст, PNG и шаринг офлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-greetingcards.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.greetingcards",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.greetingcards&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/greeting-cards"
+    },
+    {
+      "slug": "store-ru-debia-payrollcalc",
+      "name": "Отпускные и больничный 2027",
+      "category": "finance",
+      "summary": {
+        "ru": "Точный расчёт отпускных и больничного по ТК РФ с учётом НДФЛ. Офлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-payrollcalc.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.payrollcalc",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.payrollcalc&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/payroll-calc"
+    },
+    {
+      "slug": "store-ru-debia-photopuzzle",
+      "name": "Пазлы из своих фото",
+      "category": "puzzle",
+      "summary": {
+        "ru": "Собирайте свои фото и 24 рисунка: обмен и пятнашка. Без загрузки снимков."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-photopuzzle.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.photopuzzle",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.photopuzzle&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/photopuzzle"
+    },
+    {
+      "slug": "store-ru-debia-easterdates",
+      "name": "Пасха и праздники 2027",
+      "category": "other",
+      "summary": {
+        "ru": "Православная и католическая Пасха, посты и праздники 1990–2099. Офлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-easterdates.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.easterdates",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.easterdates&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/easterdates"
+    },
+    {
+      "slug": "store-com-debia-solitaire",
+      "name": "Пасьянс Косынка классический",
+      "category": "cards",
+      "summary": {
+        "ru": "Классический карточный пасьянс Косынка (Солитер) с отменой хода офлайн!"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-solitaire.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.solitaire",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.solitaire&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "1112394832",
+          "url": "https://apps.apple.com/ru/app/id1112394832",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/solitaire"
+    },
+    {
+      "slug": "store-ru-debia-solitaireklondike",
+      "name": "Пасьянс Косынка Солитер",
+      "category": "cards",
+      "summary": {
+        "ru": "Классическая Косынка: отмена ходов, подсказки и раздача дня. Играйте офлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-solitaireklondike.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.solitaireklondike",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.solitaireklondike&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/solitaireklondike"
+    },
+    {
+      "slug": "1-2-4",
+      "name": "Пасьянс Паук: 1, 2 и 4 масти",
+      "category": "cards",
+      "summary": {
+        "ru": "Классический Пасьянс Паук офлайн: 1, 2 и 4 масти, крупные карты, раздача дня!"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/1-2-4.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.spidersolitaire",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.spidersolitaire&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/spidersolitaire"
+    },
+    {
+      "slug": "store-ru-debia-solitairepyramid",
+      "name": "Пасьянс Пирамида",
+      "category": "cards",
+      "summary": {
+        "ru": "Собирайте пары до 13: ежедневная раздача, подсказки, отмена и игра без сети."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-solitairepyramid.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.solitairepyramid",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.solitairepyramid&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/pasyans-piramida"
+    },
+    {
+      "slug": "2016",
+      "name": "ПДД 2016 Экзамен + Билеты + Штрафы",
+      "category": "finance",
+      "summary": {
+        "ru": "Теоретический экзамен на знание Правил Дорожного Движения 2015/2016 года России в режиме онлайн,в соответствии с изменениями на 01 июля 2015 года."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/2016.md",
+      "stores": [
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "958071699",
+          "url": "https://apps.apple.com/ru/app/id958071699",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/pdd"
+    },
+    {
+      "slug": "store-ru-debia-pilltracker",
+      "name": "Пилюля: Приём лекарств",
+      "category": "health",
+      "summary": {
+        "ru": "Офлайн напоминания о таблетках и витаминах, учёт пачек, семья и PDF для врача."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-pilltracker.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.pilltracker",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.pilltracker&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ]
+    },
+    {
+      "slug": "store-ru-debia-tilematch",
+      "name": "Плитки Дзен: Маджонг 3 ряд",
+      "category": "puzzle",
+      "summary": {
+        "ru": "Крупные плитки маджонг 3 в ряд офлайн. 200+ уровней, Задача дня и режим Дзен"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-tilematch.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.tilematch",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.tilematch&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/tilematch"
+    },
+    {
+      "slug": "store-com-debia-squares100",
+      "name": "Поймай котят: аркада офлайн",
+      "category": "arcade",
+      "summary": {
+        "ru": "Лови 100 котят в движущиеся корзины! Быстрая аркада на реакцию без интернета."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-squares100.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.squares100",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.squares100&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "1046268804",
+          "url": "https://apps.apple.com/ru/app/id1046268804",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/squares100"
+    },
+    {
+      "slug": "store-ru-debia-truthordare",
+      "name": "Правда или Действие: 18+ Игры",
+      "category": "party",
+      "summary": {
+        "ru": "Бутылочка, 1200+ заданий, Новогодний 2027 и режим для пар — 100% офлайн!"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-truthordare.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.truthordare",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.truthordare&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/truthordare"
+    },
+    {
+      "slug": "store-com-debia-trueorfalse",
+      "name": "Правда или ложь: викторина",
+      "category": "trivia",
+      "summary": {
+        "ru": "Проверь знания: выбирай ответ, читай пояснения и продолжай с сохранённого места."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-trueorfalse.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.trueorfalse",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.trueorfalse&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "1204929564",
+          "url": "https://apps.apple.com/ru/app/id1204929564",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "android",
+          "store": "RuStore",
+          "id": "com.debia.trueorfalse",
+          "url": "https://www.rustore.ru/catalog/app/com.debia.trueorfalse",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/trueorfalse"
+    },
+    {
+      "slug": "store-ru-debia-orthodoxcalendar",
+      "name": "Православный календарь 2027",
+      "category": "tools",
+      "summary": {
+        "ru": "Церковные праздники, посты, Пасха и идеи постного меню. Работает офлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-orthodoxcalendar.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.orthodoxcalendar",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.orthodoxcalendar&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/orthodox-calendar"
+    },
+    {
+      "slug": "store-ru-debia-prodcalendar",
+      "name": "Производственный календарь",
+      "category": "tools",
+      "summary": {
+        "ru": "Производственный и рабочий календарь РФ на 2027 и 2026: праздники, нормы, ТК."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-prodcalendar.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.prodcalendar",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.prodcalendar&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "6826290843",
+          "url": "https://apps.apple.com/ru/app/id6826290843",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "android",
+          "store": "RuStore",
+          "id": "ru.debia.prodcalendar",
+          "url": "https://www.rustore.ru/catalog/app/ru.debia.prodcalendar",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/prod-calendar"
+    },
+    {
+      "slug": "store-ru-debia-tracingletters",
+      "name": "Прописи для детей: буквы",
+      "category": "learning",
+      "summary": {
+        "ru": "Обводите русские буквы, цифры, слоги и слова. Звёзды и занятия без покупок."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-tracingletters.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.tracingletters",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.tracingletters&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/tracingletters"
+    },
+    {
+      "slug": "store-ru-debia-debtinterest395",
+      "name": "Проценты по ст. 395 ГК РФ",
+      "category": "finance",
+      "summary": {
+        "ru": "Офлайн-расчёт по ставкам ЦБ: частичные погашения, периоды и текст для претензии."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-debtinterest395.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.debtinterest395",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.debtinterest395&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/debt-interest-395"
+    },
+    {
+      "slug": "store-ru-debia-sizeconverter",
+      "name": "Размеры: одежда, обувь, кольца",
+      "category": "other",
+      "summary": {
+        "ru": "Размеры и мерки в одном месте: одежда, обувь, кольца и шапки. Работает офлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-sizeconverter.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.sizeconverter",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.sizeconverter&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/sizeconverter"
+    },
+    {
+      "slug": "20-20-20",
+      "name": "Разминка для глаз 20-20-20",
+      "category": "tools",
+      "summary": {
+        "ru": "Перерывы вдаль, мягкая гимнастика, тихие часы и локальный дневник без подписки."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/20-20-20.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.eyerest20",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.eyerest20&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/eyerest20"
+    },
+    {
+      "slug": "store-ru-debia-mortarmixcalc",
+      "name": "Растворы и смеси: расчёт",
+      "category": "tools",
+      "summary": {
+        "ru": "Цемент, песок, стяжка, штукатурка и кирпич: массы, мешки и список закупки."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-mortarmixcalc.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.mortarmixcalc",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.mortarmixcalc&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/mortarmixcalc"
+    },
+    {
+      "slug": "store-ru-debia-repairmaterialscalc",
+      "name": "Расчёт материалов ремонта",
+      "category": "tools",
+      "summary": {
+        "ru": "Обои, плитка, ламинат, краска и смеси: комнаты, целые упаковки и общая смета."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-repairmaterialscalc.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.repairmaterialscalc",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.repairmaterialscalc&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/repairmaterialscalc"
+    },
+    {
+      "slug": "store-ru-debia-labtestsguide",
+      "name": "Расшифровка анализов",
+      "category": "health",
+      "summary": {
+        "ru": "60 показателей, синонимы и подготовка. Офлайн-справочник без личных результатов."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-labtestsguide.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.labtestsguide",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.labtestsguide&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/lab-tests-guide"
+    },
+    {
+      "slug": "store-com-debia-grallionair2",
+      "name": "Русский язык - тест",
+      "category": "learning",
+      "summary": {
+        "ru": "Проверь свои знания русского языка в быстром тесте"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-grallionair2.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.grallionair2",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.grallionair2&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/grallionair2"
+    },
+    {
+      "slug": "store-ru-debia-minesweeperflags",
+      "name": "Сапёр — классическая игра",
+      "category": "puzzle",
+      "summary": {
+        "ru": "Безопасный первый ход, три уровня, флаги и зум. Играйте офлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-minesweeperflags.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.minesweeperflags",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.minesweeperflags&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/minesweeperflags"
+    },
+    {
+      "slug": "store-ru-debia-videoshrink",
+      "name": "Сжать видео: Уменьшить размер",
+      "category": "tools",
+      "summary": {
+        "ru": "Сжатие видео в 1 тап для Telegram, VK, WhatsApp и почты. 100% офлайн!"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-videoshrink.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.videoshrink",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.videoshrink&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/videoshrink"
+    },
+    {
+      "slug": "store-ru-debia-alias",
+      "name": "Скажи иначе: Слова на время",
+      "category": "party",
+      "summary": {
+        "ru": "Объясняй слова без сети! 5000+ слов, Новогодняя 2027, режим Табу и тай-брейк."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-alias.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.alias",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.alias&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/alias"
+    },
+    {
+      "slug": "pdf-pdf",
+      "name": "СканPDF: Сканер в PDF офлайн",
+      "category": "tools",
+      "summary": {
+        "ru": "Быстрый сканер документов и фото в PDF без водяных знаков, подписок и интернета"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/pdf-pdf.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.crop",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.crop&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/crop"
+    },
+    {
+      "slug": "store-ru-debia-scanwords",
+      "name": "Сканворды РФ: Кроссворды",
+      "category": "word-puzzle",
+      "summary": {
+        "ru": "72+ настоящих русских сканворда офлайн, крупный шрифт и Сканворд дня бесплатно!"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-scanwords.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.scanwords",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.scanwords&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/scanwords"
+    },
+    {
+      "slug": "2027",
+      "name": "Сколько дней до события 2027",
+      "category": "finance",
+      "summary": {
+        "ru": "Обратный отсчёт до Нового года 2027, отпуска, ДР и зарплаты. Виджеты офлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/2027.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.countdownwidgets",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.countdownwidgets&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/until"
+    },
+    {
+      "slug": "store-698223593",
+      "name": "Слова из 9 букв: Рейтинг",
+      "category": "word-puzzle",
+      "summary": {
+        "ru": "Слова из 9 букв — классическая игра «Наборщик» в ярком оформлении."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-698223593.md",
+      "stores": [
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "698223593",
+          "url": "https://apps.apple.com/ru/app/id698223593",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/sostavslovaplus"
+    },
+    {
+      "slug": "store-com-debia-sostavslovo4",
+      "name": "Слова из слова — 10 букв",
+      "category": "word-puzzle",
+      "summary": {
+        "ru": "Составляйте слова из длинных слов из 10 букв! Словесная головоломка офлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-sostavslovo4.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.sostavslovo4",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.sostavslovo4&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/sostavslovo4"
+    },
+    {
+      "slug": "store-892874252",
+      "name": "Слова из слова: 10 букв",
+      "category": "word-puzzle",
+      "summary": {
+        "ru": "«Слова из слова» — игра про самые длинные слова."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-892874252.md",
+      "stores": [
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "892874252",
+          "url": "https://apps.apple.com/ru/app/id892874252",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/sostavslova4"
+    },
+    {
+      "slug": "store-793141180",
+      "name": "Слово в слове: слова из 7 букв",
+      "category": "word-puzzle",
+      "summary": {
+        "ru": "«Слово в слове» (она же «Наборщик» и «Составь слова») — одна из самых известных словесных игр."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-793141180.md",
+      "stores": [
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "793141180",
+          "url": "https://apps.apple.com/ru/app/id793141180",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/sostavslova3"
+    },
+    {
+      "slug": "store-com-debia-sostavslovo3",
+      "name": "Слово в слове: слова из букв",
+      "category": "word-puzzle",
+      "summary": {
+        "ru": "Найдите все слова внутри длинного слова! Увлекательная словесная игра офлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-sostavslovo3.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.sostavslovo3",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.sostavslovo3&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/sostavslovo3"
+    },
+    {
+      "slug": "store-com-debia-slovobor",
+      "name": "Словобор — игра слова из букв",
+      "category": "word-puzzle",
+      "summary": {
+        "ru": "Словесная головоломка на русском: составляйте слова из букв и бейте рекорды!"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-slovobor.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.slovobor",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.slovobor&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "660176556",
+          "url": "https://apps.apple.com/ru/app/id660176556",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/slovobor"
+    },
+    {
+      "slug": "store-ru-debia-fillwords",
+      "name": "Словоград — Филворды оффлайн",
+      "category": "word-puzzle",
+      "summary": {
+        "ru": "Филворды без интернета: ищи слова змейкой, 144+ уровня, темы и сундуки"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-fillwords.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.fillwords",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.fillwords&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "6838322895",
+          "url": "https://apps.apple.com/ru/app/id6838322895",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/fillwords"
+    },
+    {
+      "slug": "store-com-debia-combineword",
+      "name": "Соедини слова — головоломка",
+      "category": "word-puzzle",
+      "summary": {
+        "ru": "Составляйте новые слова из двух частей! Словесная игра на логику офлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-combineword.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.combineword",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.combineword&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/combineword"
+    },
+    {
+      "slug": "store-ru-debia-dreambook",
+      "name": "Сонник — толкование снов",
+      "category": "tools",
+      "summary": {
+        "ru": "900 символов, авторские трактовки и личный дневник снов. Всё офлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-dreambook.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.dreambook",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.dreambook&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "android",
+          "store": "RuStore",
+          "id": "ru.debia.dreambook",
+          "url": "https://www.rustore.ru/catalog/app/ru.debia.dreambook",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/dreambook"
+    },
+    {
+      "slug": "2015",
+      "name": "Составь слова 2015",
+      "category": "word-puzzle",
+      "summary": {
+        "ru": "Такие задания позволяют ребенку развить свое мышление, увеличить словарный запас, научиться работать в уме, узнать новые слова."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/2015.md",
+      "stores": [
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "1044242873",
+          "url": "https://apps.apple.com/ru/app/id1044242873",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/sostavslova5"
+    },
+    {
+      "slug": "store-com-debia-sostavslovo5",
+      "name": "Составь слова из слова: игра",
+      "category": "word-puzzle",
+      "summary": {
+        "ru": "Составляй слова из букв длинного слова. Больше 500 слов, анаграммы, головоломки"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-sostavslovo5.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.sostavslovo5",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.sostavslovo5&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/sostavslovo5"
+    },
+    {
+      "slug": "store-com-debia-slovaonline",
+      "name": "Составь слова онлайн: дуэль",
+      "category": "word-puzzle",
+      "summary": {
+        "ru": "Составляйте слова из букв длинного слова быстрее соперника! Словесная битва."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-slovaonline.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.slovaonline",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.slovaonline&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "838289730",
+          "url": "https://apps.apple.com/ru/app/id838289730",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/slovaonline"
+    },
+    {
+      "slug": "store-com-debia-sostavslova",
+      "name": "Составь слова — игра из букв",
+      "category": "word-puzzle",
+      "summary": {
+        "ru": "Слова из слова без интернета! 300 уровней, анаграммы, словарь и голосовой ввод"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-sostavslova.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.sostavslova",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.sostavslova&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "660175675",
+          "url": "https://apps.apple.com/ru/app/id660175675",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "android",
+          "store": "RuStore",
+          "id": "com.debia.sostavslova",
+          "url": "https://www.rustore.ru/catalog/app/com.debia.sostavslova",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/make-words"
+    },
+    {
+      "slug": "store-com-debia-sostavslovo2",
+      "name": "Составь Слова+ из длинных слов",
+      "category": "word-puzzle",
+      "summary": {
+        "ru": "Классическая игра: составляйте слова из букв одного слова. Подсказки офлайн!"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-sostavslovo2.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.sostavslovo2",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.sostavslovo2&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/sostavslovo2"
+    },
+    {
+      "slug": "store-com-debia-hundred",
+      "name": "Сто ответов: викторина",
+      "category": "trivia",
+      "summary": {
+        "ru": "625 вопросов и шесть популярных ответов. Какие слова вспомнишь ты?"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-hundred.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.hundred",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.hundred&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "1031363107",
+          "url": "https://apps.apple.com/ru/app/id1031363107",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/hundred"
+    },
+    {
+      "slug": "store-com-debia-sudoku",
+      "name": "Судоку классический — офлайн",
+      "category": "puzzle",
+      "summary": {
+        "ru": "5 уровней сложности, заметки карандашом, подсказки и 5 тем оформления офлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-sudoku.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.sudoku",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.sudoku&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "1051708920",
+          "url": "https://apps.apple.com/ru/app/id1051708920",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/sudoku"
+    },
+    {
+      "slug": "store-ru-debia-sudokuru",
+      "name": "Судоку: одна верная сетка",
+      "category": "puzzle",
+      "summary": {
+        "ru": "Классическая судоку офлайн: заметки, отмена, подсказки и головоломка дня."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-sudokuru.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.sudokuru",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.sudokuru&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/sudokuru"
+    },
+    {
+      "slug": "store-ru-debia-contractiontimer",
+      "name": "Счётчик схваток",
+      "category": "health",
+      "summary": {
+        "ru": "Отмечайте схватки одной кнопкой. История, график и заметки — офлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-contractiontimer.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.contractiontimer",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.contractiontimer&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/contractiontimer"
+    },
+    {
+      "slug": "store-ru-debia-tabatatimer",
+      "name": "Табата таймер: интервальный",
+      "category": "sports",
+      "summary": {
+        "ru": "Работа, отдых и ваш ритм: интервалы, сигналы, пауза и локальная история."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-tabatatimer.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.tabatatimer",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.tabatatimer&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/tabatatimer"
+    },
+    {
+      "slug": "store-ru-debia-multiplicationtrainer",
+      "name": "Таблица умножения для всех",
+      "category": "learning",
+      "summary": {
+        "ru": "Учим умножение спокойно: таблица, 10 примеров, экзамен и повторение ошибок."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-multiplicationtrainer.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.multiplicationtrainer",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.multiplicationtrainer&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/multiplicationtrainer"
+    },
+    {
+      "slug": "store-ru-debia-secretsanta",
+      "name": "Тайный Санта: Жеребьёвка 2027",
+      "category": "party",
+      "summary": {
+        "ru": "Тайный Санта онлайн по коду и офлайн без регистрации! Вишлисты и 300+ идей."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-secretsanta.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.secretsanta",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.secretsanta&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "6839948468",
+          "url": "https://apps.apple.com/ru/app/id6839948468",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/secretsanta"
+    },
+    {
+      "slug": "store-ru-debia-tatarbasics",
+      "name": "Татарский для начинающих",
+      "category": "learning",
+      "summary": {
+        "ru": "500 слов, 100 фраз, карточки с повторами и разговорник без интернета."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-tatarbasics.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.tatarbasics",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.tatarbasics&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "android",
+          "store": "RuStore",
+          "id": "ru.debia.tatarbasics",
+          "url": "https://www.rustore.ru/catalog/app/ru.debia.tatarbasics",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/tatar-basics"
+    },
+    {
+      "slug": "store-ru-debia-toastgenerator",
+      "name": "Тосты и поздравления 2027",
+      "category": "tools",
+      "summary": {
+        "ru": "Тосты на Новый год 2027, день рождения, свадьбу и юбилей. Офлайн, с избранным."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-toastgenerator.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.toastgenerator",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.toastgenerator&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/toastgenerator"
+    },
+    {
+      "slug": "store-ru-debia-watertracker",
+      "name": "Трекер воды: питьевой дневник",
+      "category": "tools",
+      "summary": {
+        "ru": "Записи воды, личная цель, тихие часы и виджет. Без регистрации."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-watertracker.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.watertracker",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.watertracker&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/watertracker"
+    },
+    {
+      "slug": "debia",
+      "name": "Трекер привычек Debia",
+      "category": "tools",
+      "summary": {
+        "ru": "Формируйте привычки или постепенно снижайте лимиты. Следите за сериями."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/debia.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.habittracker",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.habittracker&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/habittracker"
+    },
+    {
+      "slug": "2017",
+      "name": "Угадай город 2017",
+      "category": "trivia",
+      "summary": {
+        "ru": "Узнай 106 мест по фотографиям на семи языках."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/2017.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.guesscity2",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.guesscity2&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/guesscity2"
+    },
+    {
+      "slug": "store-com-debia-guesscity",
+      "name": "Угадай город по фото: квиз",
+      "category": "trivia",
+      "summary": {
+        "ru": "Узнайте 106 городов мира по фотографиям и достопримечательностям офлайн!"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-guesscity.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.guesscity",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.guesscity&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "879914445",
+          "url": "https://apps.apple.com/ru/app/id879914445",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/guesscity"
+    },
+    {
+      "slug": "store-com-debia-guessanimal2",
+      "name": "Угадай животное 2",
+      "category": "trivia",
+      "summary": {
+        "ru": "Узнай животное по чёрно-белому фото. 75 животных, семь языков."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-guessanimal2.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.guessanimal2",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.guessanimal2&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/guessanimal2"
+    },
+    {
+      "slug": "store-com-debia-guessanimal",
+      "name": "Угадай животное по фото: игра",
+      "category": "trivia",
+      "summary": {
+        "ru": "Фото-викторина: 75 животных и птиц, подсказки и уровни для всей семьи офлайн!"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-guessanimal.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.guessanimal",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.guessanimal&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "1016608311",
+          "url": "https://apps.apple.com/ru/app/id1016608311",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/guessanimal"
+    },
+    {
+      "slug": "store-com-debia-guesspicture",
+      "name": "Угадай картинку: слова по фото",
+      "category": "trivia",
+      "summary": {
+        "ru": "Открывайте фото по клеткам и угадывайте слово: 250 уровней офлайн!"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-guesspicture.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.guesspicture",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.guesspicture&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/guesspicture"
+    },
+    {
+      "slug": "store-com-debia-guesswho",
+      "name": "Угадай кто? Пати-игра",
+      "category": "party",
+      "summary": {
+        "ru": "Телефон ко лбу! Друзья объясняют слова. 18 колод, 20 языков, оффлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-guesswho.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.guesswho",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.guesswho&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "6786633995",
+          "url": "https://apps.apple.com/ru/app/id6786633995",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/guesswho"
+    },
+    {
+      "slug": "store-com-debia-guessmelody",
+      "name": "Угадай мелодию: викторина",
+      "category": "music",
+      "summary": {
+        "ru": "Музыкальная викторина: узнавайте знакомые мелодии с первых нот офлайн!"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-guessmelody.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.guessmelody",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.guessmelody&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/guessmelody"
+    },
+    {
+      "slug": "store-com-debia-phrasa",
+      "name": "Угадай пословицу по картинке",
+      "category": "word-puzzle",
+      "summary": {
+        "ru": "75 русских пословиц и поговорок в картинках: собирайте ответ офлайн!"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-phrasa.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.phrasa",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.phrasa&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/phrasa"
+    },
+    {
+      "slug": "store-com-debia-emoji",
+      "name": "Угадай слово по эмодзи",
+      "category": "word-puzzle",
+      "summary": {
+        "ru": "Смотри на эмодзи и угадывай слово из букв. Ребусы из смайликов без интернета"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-emoji.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.emoji",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.emoji&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/emoji"
+    },
+    {
+      "slug": "store-com-debia-metro",
+      "name": "Угадай станцию метро",
+      "category": "trivia",
+      "summary": {
+        "ru": "Узнайте станции пяти городов по фотографиям и соберите названия."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-metro.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.metro",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.metro&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "919057891",
+          "url": "https://apps.apple.com/ru/app/id919057891",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/metro"
+    },
+    {
+      "slug": "store-com-debia-tanks",
+      "name": "Угадай танк: викторина",
+      "category": "trivia",
+      "summary": {
+        "ru": "435 изображений танков, четыре ответа и рекорд правильных ответов."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-tanks.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.tanks",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.tanks&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "1109664261",
+          "url": "https://apps.apple.com/ru/app/id1109664261",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/tanks"
+    },
+    {
+      "slug": "store-com-debia-udarenie",
+      "name": "Ударения в словах: тест ЕГЭ",
+      "category": "learning",
+      "summary": {
+        "ru": "Тренажёр правильных ударений в русском языке для ЕГЭ и грамотной речи офлайн!"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-udarenie.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.udarenie",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.udarenie&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "924025914",
+          "url": "https://apps.apple.com/ru/app/id924025914",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/udarenie"
+    },
+    {
+      "slug": "store-com-debia-cityforyou",
+      "name": "Узнай себя — тесты",
+      "category": "trivia",
+      "summary": {
+        "ru": "144 теста о тебе: зодиак, кино, еда и любовь. Тест дня — каждый день!"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-cityforyou.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.cityforyou",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.cityforyou&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/cityforyou"
+    },
+    {
+      "slug": "store-ru-debia-finprofi",
+      "name": "ФинПрофи: Вклады и Ипотека",
+      "category": "finance",
+      "summary": {
+        "ru": "Калькулятор вкладов с НДФЛ РФ, ипотеки с досрочным погашением и графиком"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-finprofi.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.finprofi",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.finprofi&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/finprofi"
+    },
+    {
+      "slug": "store-ru-debia-flashlightmorse",
+      "name": "Фонарик Про: SOS и Морзе",
+      "category": "tools",
+      "summary": {
+        "ru": "Вспышка, цветной экран, слитный SOS и русский/английский алфавит Морзе."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-flashlightmorse.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.flashlightmorse",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.flashlightmorse&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/flashlightmorse"
+    },
+    {
+      "slug": "store-ru-debia-repairchecklist",
+      "name": "Чек-лист ремонта квартиры",
+      "category": "tools",
+      "summary": {
+        "ru": "Этапы, комнаты, 120 задач, заметки и смета ремонта — в одном офлайн-плане."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-repairchecklist.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.repairchecklist",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.repairchecklist&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/repairchecklist"
+    },
+    {
+      "slug": "store-ru-debia-packlist",
+      "name": "ЧемоданОК: Список в поездку",
+      "category": "tools",
+      "summary": {
+        "ru": "Умный офлайн-список вещей за 15 сек: вес багажа, ручная кладь, семья и PDF."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-packlist.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.packlist",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.packlist&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/packlist"
+    },
+    {
+      "slug": "store-ru-debia-photocleaner",
+      "name": "ЧистоФото: Дубликаты в галерее",
+      "category": "tools",
+      "summary": {
+        "ru": "Поиск дубликатов и похожих фото офлайн. Свайп-разбор и безопасная Корзина."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-photocleaner.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.photocleaner",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.photocleaner&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/photocleaner"
+    },
+    {
+      "slug": "store-com-debia-zoomphoto",
+      "name": "Что в кадре? Угадай по фото",
+      "category": "trivia",
+      "summary": {
+        "ru": "Угадайте предмет по увеличенному фрагменту фотографии! Викторина офлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-zoomphoto.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.zoomphoto",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.zoomphoto&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "660188434",
+          "url": "https://apps.apple.com/ru/app/id660188434",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/zoom-photo"
+    },
+    {
+      "slug": "store-com-debia-removeapic",
+      "name": "Что лишнее? Логика в картинках",
+      "category": "puzzle",
+      "summary": {
+        "ru": "Найдите лишнюю картинку среди 4 фото: 400 заданий с объяснениями офлайн!"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-removeapic.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.removeapic",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.removeapic&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "ios",
+          "store": "App Store",
+          "id": "1166678022",
+          "url": "https://apps.apple.com/ru/app/id1166678022",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/removeapic"
+    },
+    {
+      "slug": "store-ru-debia-cookfromfridge",
+      "name": "Что приготовить из... — рецепты",
+      "category": "tools",
+      "summary": {
+        "ru": "200 рецептов по продуктам дома. Подбор, избранное и шаги без интернета."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-cookfromfridge.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.cookfromfridge",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.cookfromfridge&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/cookfromfridge"
+    },
+    {
+      "slug": "store-com-debia-guesspicture2",
+      "name": "Что спрятано? Угадай картинку",
+      "category": "trivia",
+      "summary": {
+        "ru": "Открывайте фрагменты картинки и угадывайте спрятанное слово офлайн!"
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-com-debia-guesspicture2.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "com.debia.guesspicture2",
+          "url": "https://play.google.com/store/apps/details?id=com.debia.guesspicture2&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/guesspicture2"
+    },
+    {
+      "slug": "store-ru-debia-spyfall",
+      "name": "Шпион: Игра для компании",
+      "category": "party",
+      "summary": {
+        "ru": "Найди шпиона без сети! 140+ локаций РФ и Новый год 2027, ролики, Хаос-режим."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-spyfall.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.spyfall",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.spyfall&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/spyfall"
+    },
+    {
+      "slug": "store-ru-debia-gibddfines",
+      "name": "Штрафы ГИБДД и ПДД 2026–2027",
+      "category": "finance",
+      "summary": {
+        "ru": "Актуальная таблица штрафов КоАП РФ, скидки, лишение прав и избранное офлайн."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-gibddfines.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.gibddfines",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.gibddfines&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/gibdd-fines"
+    },
+    {
+      "slug": "store-ru-debia-cablecalc",
+      "name": "Электрик: сечение кабеля",
+      "category": "tools",
+      "summary": {
+        "ru": "Ток, сечение, автомат и потеря напряжения: офлайн с видимыми условиями расчёта."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-cablecalc.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.cablecalc",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.cablecalc&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/cablecalc"
+    },
+    {
+      "slug": "store-ru-debia-nonogramru",
+      "name": "Японские кроссворды",
+      "category": "word-puzzle",
+      "summary": {
+        "ru": "156 нонограмм офлайн: откройте картинки по числам и решайте кроссворд дня."
+      },
+      "summaryOrigin": "official-store-listing",
+      "page": "apps/store-ru-debia-nonogramru.md",
+      "stores": [
+        {
+          "platform": "android",
+          "store": "Google Play",
+          "id": "ru.debia.nonogramru",
+          "url": "https://play.google.com/store/apps/details?id=ru.debia.nonogramru&hl=ru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        },
+        {
+          "platform": "android",
+          "store": "RuStore",
+          "id": "ru.debia.nonogramru",
+          "url": "https://www.rustore.ru/catalog/app/ru.debia.nonogramru",
+          "checkedAt": "2026-12-17",
+          "checkedMarket": "RU"
+        }
+      ],
+      "officialPage": "https://debia.ru/games/nonogramru"
     }
-  ]
+  ],
+  "counts": {
+    "entries": 169,
+    "googlePlayListings": 161,
+    "appStoreListings": 41,
+    "ruStoreListings": 19,
+    "withFirstPartyPage": 163
+  },
+  "schema": "catalog.schema.json"
 }

@@ -11,9 +11,29 @@
 | Играть в дурака без интернета | [Дурак Офлайн](apps/durak-offline.md) | Подкидной и переводной дурак против ботов. Можно начать партию без ожидания других игроков. |
 | Составлять русские слова из падающих букв | [Буквопад — слова из букв](apps/bukvopad.md) | Словесная головоломка: составляй слова из падающих букв на игровом поле. |
 
-**Подборка:** [Две игры про падел: играть или управлять?](guides/padel-play-or-manage.md)
+**Подборки:** [Две игры про падел: играть или управлять?](guides/padel-play-or-manage.md) · [Словесные игры на русском: какие выбрать?](guides/word-puzzles-ru.md) · [Игры для компании: слова, жесты или скрытые роли?](guides/party-games-ru.md)
 
-**Данные:** [catalog.json](catalog.json) · [критерии каталога](METHOD.md). Список пополняется после сверки действующих страниц. Проверенная ссылка не означает доступность во всех странах.
+**Данные:** [catalog.json](catalog.json) · [критерии каталога](METHOD.md). В текущей выгрузке 169 карточек. Проверенная ссылка не означает доступность во всех странах.
+
+## Категории
+
+- [Игры для компании](categories/party.md) — 9
+- [Викторины](categories/trivia.md) — 13
+- [Музыкальные игры](categories/music.md) — 3
+- [Здоровье и привычки](categories/health.md) — 6
+- [Финансы и расчёты](categories/finance.md) — 13
+- [Аркады и экшен](categories/arcade.md) — 7
+- [Спорт](categories/sports.md) — 4
+- [Управление и симуляторы](categories/management.md) — 1
+- [Карточные и настольные игры](categories/cards.md) — 10
+- [Слова и загадки](categories/word-puzzle.md) — 33
+- [Головоломки](categories/puzzle.md) — 17
+- [Повседневные инструменты](categories/tools.md) — 32
+- [Обучение](categories/learning.md) — 12
+- [Другие игры](categories/games.md) — 1
+- [Другие приложения](categories/other.md) — 8
+
+[Получить JSON без страницы GitHub](https://raw.githubusercontent.com/unlying/debia-apps/main/catalog.json) · [Схема JSON](catalog.schema.json).
 
 ## English
 
