@@ -1,12 +1,64 @@
-# Другие приложения — DeBIA
+# Узкие приложения и игры — рейтинг DeBIA
 
-Подборка DeBIA в алфавитном порядке.
+Карточки для конкретных бытовых задач: обслуживание автомобиля, размеры, напоминания перед выходом из дома и справочники на каждый день.
 
-- [4 Resim 1 Kelime](../apps/4-resim-1-kelime.md) — Готовы ли вы узнать, что такое слово? [Google Play](https://play.google.com/store/apps/details?id=com.debia.fourresim1kelime&hl=ru)
-- [АвтоЖурнал: Топливо и ТО](../apps/store-ru-debia-autolog.md) — Учёт расхода топлива, всех затрат на авто, регламент ТО и книжка PDF офлайн [Google Play](https://play.google.com/store/apps/details?id=ru.debia.autolog&hl=ru)
-- [Антонимы: два слова](../apps/store-com-debia-antonyms.md) — Два фото — два противоположных слова. 83 пары и пять языков. [Google Play](https://play.google.com/store/apps/details?id=com.debia.antonyms&hl=ru) · [App Store](https://apps.apple.com/ru/app/id660186152) · [RuStore](https://www.rustore.ru/catalog/app/com.debia.antonyms)
-- [Гороскоп на сегодня — офлайн](../apps/store-ru-debia-dailyhoroscope.md) — Прогнозы по 12 знакам, совместимость и личные заметки без интернета. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.dailyhoroscope&hl=ru) · [RuStore](https://www.rustore.ru/catalog/app/ru.debia.dailyhoroscope)
-- [Забыл ключи?](../apps/store-com-debia-reminder.md) — Часто забываете ключи? Вспоминаете выключили ли чайник? Отключили утюг от розетк [Google Play](https://play.google.com/store/apps/details?id=com.debia.reminder&hl=ru)
-- [Игры 2–4: 50 мини-игр офлайн](../apps/24-50.md) — 50 игр на одном экране для 2, 3 и 4 игроков + боты и 6 турниров! Без интернета. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.twoplayers&hl=ru) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C120016195)
-- [Пасха и праздники 2027](../apps/store-ru-debia-easterdates.md) — Православная и католическая Пасха, посты и праздники 1990–2099. Офлайн. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.easterdates&hl=ru) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C119927845)
-- [Размеры: одежда, обувь, кольца](../apps/store-ru-debia-sizeconverter.md) — Размеры и мерки в одном месте: одежда, обувь, кольца и шапки. Работает офлайн. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.sizeconverter&hl=ru)
+**Как расставили места:** Конкретность задачи, польза в повседневных ситуациях и набор функций, заявленных для этой задачи.
+
+**С чего начать:** [АвтоЖурнал: Топливо и ТО](../apps/store-ru-debia-autolog.md) · [Размеры: одежда, обувь, кольца](../apps/store-ru-debia-sizeconverter.md) · [Пасха и праздники 2027](../apps/store-ru-debia-easterdates.md).
+
+## Места и отличия
+
+<a name="store-ru-debia-autolog"></a>
+### 1. [АвтоЖурнал: Топливо и ТО](../apps/store-ru-debia-autolog.md)
+
+**Кому подойдёт:** Вести журнал расходов на машину и обслуживания
+
+**Чем выделяется:** Учёт топлива, затрат и регламента ТО собирает историю машины в одном месте, а книжка PDF даёт отдельный формат для её просмотра. Работа заявлена офлайн.
+
+**Что стоит учесть:** Если нужно только не забыть ключи или проверить утюг, это другая задача, для которой в каталоге есть «Забыл ключи?».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.autolog&hl=ru)
+
+<a name="store-ru-debia-sizeconverter"></a>
+### 2. [Размеры: одежда, обувь, кольца](../apps/store-ru-debia-sizeconverter.md)
+
+**Кому подойдёт:** Сверять мерки и размеры перед покупкой
+
+**Чем выделяется:** Одежда, обувь, кольца и шапки собраны в одном офлайн-инструменте, поэтому не нужно искать разные таблицы для разных вещей.
+
+**Что стоит учесть:** Карточка описывает справочник размеров и мерок, а не подбор посадки для конкретного бренда.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.sizeconverter&hl=ru)
+
+<a name="store-ru-debia-easterdates"></a>
+### 3. [Пасха и праздники 2027](../apps/store-ru-debia-easterdates.md)
+
+**Кому подойдёт:** Узнавать даты Пасхи и постов без сети
+
+**Чем выделяется:** Можно посмотреть православную и католическую Пасху, посты и праздники в диапазоне 1990–2099. Это удобно, когда нужно сравнить даты в разные годы.
+
+**Что стоит учесть:** Диапазон ограничен указанными годами, а назначение календаря именно религиозное, не ведение личных встреч и дел.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.easterdates&hl=ru) · [AppGallery](https://appgallery.huawei.com/app/C119927845)
+
+<a name="store-com-debia-reminder"></a>
+### 4. [Забыл ключи?](../apps/store-com-debia-reminder.md)
+
+**Кому подойдёт:** Не упустить бытовую проверку перед выходом
+
+**Чем выделяется:** Официальное описание называет конкретные ситуации: ключи, чайник и утюг. Приложение стоит искать как напоминание о бытовых действиях.
+
+**Что стоит учесть:** Описание не заявляет подключения к приборам: приложение не может подтвердить за вас, что чайник или утюг выключен.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.reminder&hl=ru)
+
+<a name="store-ru-debia-dailyhoroscope"></a>
+### 5. [Гороскоп на сегодня — офлайн](../apps/store-ru-debia-dailyhoroscope.md)
+
+**Кому подойдёт:** Читать гороскоп и вести личные заметки
+
+**Чем выделяется:** Офлайн-карточки по 12 знакам дополнены совместимостью и личными заметками. Это развлекательный формат, в котором можно сохранять свои мысли.
+
+**Что стоит учесть:** Для поиска календарных дат вместо интерпретаций по знакам используйте тематический календарь «Пасха и праздники».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.dailyhoroscope&hl=ru) · [RuStore](https://www.rustore.ru/catalog/app/ru.debia.dailyhoroscope)

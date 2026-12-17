@@ -1,17 +1,187 @@
-# Финансы и расчёты — DeBIA
+# Финансы и расчёты — рейтинг DeBIA
 
-Подборка DeBIA в алфавитном порядке.
+Здесь можно разделить общий чек, прикинуть досрочный взнос или проверить расчёт по конкретной формуле. Расчёты предварительные: перед реальным решением сверь исходные данные с банком, ведомством или специалистом.
 
-- [Converter Pro: Currency Units](../apps/converter-pro-currency-units.md) — Более 165 валют и криптовалют, более 200 единиц измерения, НДС, чаевые и цена за килограмм. Готово к работе в офлайн-режиме! [Google Play](https://play.google.com/store/apps/details?id=ru.debia.convpro&hl=ru)
-- [Алименты: расчёт и неустойка](../apps/store-ru-debia-alimonycalc.md) — Доли дохода, индексация и неустойка. Офлайн, с формулами и ограничениями. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.alimonycalc&hl=ru)
-- [Госпошлина в суд: расчёт](../apps/store-ru-debia-courtfeecalc.md) — Две системы судов, открытые формулы и дата проверки. Офлайн, без аккаунта. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.courtfeecalc&hl=ru)
-- [ДелиЧек: Общие расходы](../apps/store-ru-debia-splitcheck.md) — Делите общие расходы в поездке и кафе без лимитов, аккаунта, подписок и сети! [Google Play](https://play.google.com/store/apps/details?id=ru.debia.splitcheck&hl=ru)
-- [Ипотека: досрочное погашение](../apps/store-ru-debia-mortgageearlypay.md) — Сравните срок и платёж, досрочные взносы и будущие проценты по ипотеке [Google Play](https://play.google.com/store/apps/details?id=ru.debia.mortgageearlypay&hl=ru)
-- [Компенсация отпуска: расчёт](../apps/store-ru-debia-vacationpaycalc.md) — Стаж, дни отпуска, средний заработок и НДФЛ — расчёт по шагам офлайн. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.vacationpaycalc&hl=ru)
-- [Неустойка ДДУ: калькулятор](../apps/store-ru-debia-ddupenaltycalc.md) — Просрочка квартиры: расчёт по ДДУ, ставки ЦБ, моратории и текст для претензии. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.ddupenaltycalc&hl=ru) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C119927871)
-- [Отпускные и больничный 2027](../apps/store-ru-debia-payrollcalc.md) — Точный расчёт отпускных и больничного по ТК РФ с учётом НДФЛ. Офлайн. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.payrollcalc&hl=ru)
-- [ПДД 2016 Экзамен + Билеты + Штрафы](../apps/2016.md) — Теоретический экзамен на знание Правил Дорожного Движения 2015/2016 года России в режиме онлайн,в соответствии с изменениями на 01 июля 2015 года. [App Store](https://apps.apple.com/ru/app/id958071699)
-- [Проценты по ст. 395 ГК РФ](../apps/store-ru-debia-debtinterest395.md) — Офлайн-расчёт по ставкам ЦБ: частичные погашения, периоды и текст для претензии. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.debtinterest395&hl=ru)
-- [Сколько дней до события 2027](../apps/2027.md) — Обратный отсчёт до Нового года 2027, отпуска, ДР и зарплаты. Виджеты офлайн. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.countdownwidgets&hl=ru)
-- [ФинПрофи: Вклады и Ипотека](../apps/store-ru-debia-finprofi.md) — Калькулятор вкладов с НДФЛ РФ, ипотеки с досрочным погашением и графиком [Google Play](https://play.google.com/store/apps/details?id=ru.debia.finprofi&hl=ru)
-- [Штрафы ГИБДД и ПДД 2026–2027](../apps/store-ru-debia-gibddfines.md) — Актуальная таблица штрафов КоАП РФ, скидки, лишение прав и избранное офлайн. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.gibddfines&hl=ru)
+**Как расставили места:** Ясность исходных данных, возможность сравнить сценарии или сверить расчёт, практичность повседневной задачи.
+
+**С чего начать:** [ФинПрофи: Вклады и Ипотека](../apps/store-ru-debia-finprofi.md) · [Converter Pro: Currency Units](../apps/converter-pro-currency-units.md) · [ДелиЧек: Общие расходы](../apps/store-ru-debia-splitcheck.md).
+
+<details>
+<summary>Перейти к позиции</summary>
+
+- [1. ФинПрофи: Вклады и Ипотека](#store-ru-debia-finprofi)
+- [2. Converter Pro: Currency Units](#converter-pro-currency-units)
+- [3. ДелиЧек: Общие расходы](#store-ru-debia-splitcheck)
+- [4. Ипотека: досрочное погашение](#store-ru-debia-mortgageearlypay)
+- [5. Отпускные и больничный 2027](#store-ru-debia-payrollcalc)
+- [6. Кешбек: трекер кешбэка карт](#store-com-debia-cashback)
+- [7. Калькулятор самозанятого](#store-ru-debia-npdcalc)
+- [8. Компенсация отпуска: расчёт](#store-ru-debia-vacationpaycalc)
+- [9. Налоговый вычет 2026–2027](#store-ru-debia-taxdeductioncalc)
+- [10. Госпошлина в суд: расчёт](#store-ru-debia-courtfeecalc)
+- [11. Проценты по ст. 395 ГК РФ](#store-ru-debia-debtinterest395)
+- [12. Алименты: расчёт и неустойка](#store-ru-debia-alimonycalc)
+- [13. Неустойка ДДУ: калькулятор](#store-ru-debia-ddupenaltycalc)
+- [14. Штрафы ГИБДД и ПДД 2026–2027](#store-ru-debia-gibddfines)
+
+</details>
+
+## Места и отличия
+
+<a name="store-ru-debia-finprofi"></a>
+### 1. [ФинПрофи: Вклады и Ипотека](../apps/store-ru-debia-finprofi.md)
+
+**Кому подойдёт:** Сравнить вклад и ипотечный сценарий в одном приложении
+
+**Чем выделяется:** В «ФинПрофи» есть расчёт вклада с учётом НДФЛ и ипотеки с графиком и досрочным погашением. Подходит, когда часто нужны оба калькулятора.
+
+**Что стоит учесть:** Если вопрос только в том, сокращать срок ипотеки или платёж, специализированное «Ипотека: досрочное погашение» прямо сопоставляет эти варианты.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.finprofi&hl=ru)
+
+<a name="converter-pro-currency-units"></a>
+### 2. [Converter Pro: Currency Units](../apps/converter-pro-currency-units.md)
+
+**Кому подойдёт:** Пересчитать валюту, цену за килограмм или НДС
+
+**Чем выделяется:** Converter Pro объединяет валюты, единицы измерения и бытовые расчёты: чаевые, НДС и цену за килограмм. Последняя помогает сравнить упаковки разного веса.
+
+**Что стоит учесть:** Офлайн-режим не гарантирует, что курс соответствует текущему обменному курсу банка.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.convpro&hl=ru)
+
+<a name="store-ru-debia-splitcheck"></a>
+### 3. [ДелиЧек: Общие расходы](../apps/store-ru-debia-splitcheck.md)
+
+**Кому подойдёт:** Разделить траты в поездке или кафе
+
+**Чем выделяется:** «ДелиЧек» делит общие расходы без аккаунта и сети. Удобно свести траты там, где связь нестабильна.
+
+**Что стоит учесть:** Это расчёт долей по общим тратам, а не инструмент сравнения вкладов или кредитов, как «ФинПрофи».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.splitcheck&hl=ru)
+
+<a name="store-ru-debia-mortgageearlypay"></a>
+### 4. [Ипотека: досрочное погашение](../apps/store-ru-debia-mortgageearlypay.md)
+
+**Кому подойдёт:** Сравнить сокращение срока и уменьшение платежа
+
+**Чем выделяется:** Калькулятор показывает, как досрочные взносы меняют срок, платёж и будущие проценты. Можно отделить цель «платить меньше в месяц» от цели «раньше закрыть ипотеку».
+
+**Что стоит учесть:** В отличие от «ФинПрофи», здесь заявлен именно ипотечный расчёт, а не расчёт дохода от вклада.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.mortgageearlypay&hl=ru)
+
+<a name="store-ru-debia-payrollcalc"></a>
+### 5. [Отпускные и больничный 2027](../apps/store-ru-debia-payrollcalc.md)
+
+**Кому подойдёт:** Прикинуть отпускные или выплату по больничному
+
+**Чем выделяется:** Приложение считает отпускные и больничные с учётом НДФЛ и работает офлайн. Можно сделать предварительный расчёт до получения расчётного листка.
+
+**Что стоит учесть:** Для выплаты за неиспользованные дни при увольнении лучше подходит «Компенсация отпуска».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.payrollcalc&hl=ru)
+
+<a name="store-com-debia-cashback"></a>
+### 6. [Кешбек: трекер кешбэка карт](../apps/store-com-debia-cashback.md)
+
+**Кому подойдёт:** Выбрать карту перед покупкой
+
+**Чем выделяется:** Трекер подсказывает, какой из ваших карт оплатить покупку по условиям кешбэка. Есть карточки и для Android, и для iPhone.
+
+**Что стоит учесть:** Подсказка перед оплатой не равна подтверждению начисления: фактический кешбэк сверяйте в выписке банка.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.cashback&hl=ru) · [App Store](https://apps.apple.com/ru/app/id1571446932)
+
+<a name="store-ru-debia-npdcalc"></a>
+### 7. [Калькулятор самозанятого](../apps/store-ru-debia-npdcalc.md)
+
+**Кому подойдёт:** Прикинуть, сколько отложить на НПД
+
+**Чем выделяется:** Калькулятор учитывает ставки 4% и 6%, вычет и лимит дохода. Локальные записи позволяют сделать прикидку без регистрации.
+
+**Что стоит учесть:** Для фактических начислений и оформления чеков нужен официальный сервис: здесь описан расчёт, а не уплата налога.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.npdcalc&hl=ru)
+
+<a name="store-ru-debia-vacationpaycalc"></a>
+### 8. [Компенсация отпуска: расчёт](../apps/store-ru-debia-vacationpaycalc.md)
+
+**Кому подойдёт:** Оценить компенсацию отпуска при увольнении
+
+**Чем выделяется:** Расчёт разбит на стаж, дни отпуска, средний заработок и НДФЛ. По шагам проще понять, какие данные нужно сверить с работодателем.
+
+**Что стоит учесть:** Если человек продолжает работать и уходит в обычный отпуск или на больничный, это другой сценарий для «Отпускные и больничный 2027».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.vacationpaycalc&hl=ru)
+
+<a name="store-ru-debia-taxdeductioncalc"></a>
+### 9. [Налоговый вычет 2026–2027](../apps/store-ru-debia-taxdeductioncalc.md)
+
+**Кому подойдёт:** Разобраться, какие категории вычетов различает калькулятор
+
+**Чем выделяется:** В офлайн-калькуляторе перечислены жильё, лечение, обучение, дети и ИИС; карточка указывает расчёт для 13%. Можно сравнить предварительные суммы по разным основаниям.
+
+**Что стоит учесть:** Это расчёт, не курс по налогам и не определение права на вычет; при другой ставке или особом случае результат нужно сверять отдельно.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.taxdeductioncalc&hl=ru)
+
+<a name="store-ru-debia-courtfeecalc"></a>
+### 10. [Госпошлина в суд: расчёт](../apps/store-ru-debia-courtfeecalc.md)
+
+**Кому подойдёт:** Прикинуть пошлину по цене иска
+
+**Чем выделяется:** Калькулятор различает суды общей юрисдикции и арбитраж, показывает формулы и дату проверки. Это помогает понять, откуда взялась сумма.
+
+**Что стоит учесть:** Пошлина за обращение в суд и проценты по долгу — разные суммы; для процентов есть отдельный калькулятор по ст. 395.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.courtfeecalc&hl=ru)
+
+<a name="store-ru-debia-debtinterest395"></a>
+### 11. [Проценты по ст. 395 ГК РФ](../apps/store-ru-debia-debtinterest395.md)
+
+**Кому подойдёт:** Посчитать проценты при частичных погашениях
+
+**Чем выделяется:** Расчёт делится на периоды, учитывает ставки ЦБ и частичные погашения. Это полезно, когда остаток долга менялся, а проценты нельзя посчитать от одной суммы.
+
+**Что стоит учесть:** Если речь о задержке передачи квартиры по ДДУ, нужен отдельный расчёт с правилами для ДДУ.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.debtinterest395&hl=ru)
+
+<a name="store-ru-debia-alimonycalc"></a>
+### 12. [Алименты: расчёт и неустойка](../apps/store-ru-debia-alimonycalc.md)
+
+**Кому подойдёт:** Разобрать доли дохода, индексацию или просрочку
+
+**Чем выделяется:** Приложение показывает формулы и ограничения, считает доли, индексацию и неустойку офлайн. Полезно разложить предварительную сумму на составляющие.
+
+**Что стоит учесть:** Калькулятор не решает, какой способ взыскания и какая исходная сумма применимы в вашей ситуации.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.alimonycalc&hl=ru)
+
+<a name="store-ru-debia-ddupenaltycalc"></a>
+### 13. [Неустойка ДДУ: калькулятор](../apps/store-ru-debia-ddupenaltycalc.md)
+
+**Кому подойдёт:** Оценить неустойку за задержку квартиры по ДДУ
+
+**Чем выделяется:** Калькулятор учитывает ставки ЦБ и моратории, а для следующего шага предлагает текст претензии. Это предметнее общего калькулятора процентов по долгу.
+
+**Что стоит учесть:** Шаблон не заменяет проверку договора, дат и применимых правил перед отправкой претензии.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.ddupenaltycalc&hl=ru) · [AppGallery](https://appgallery.huawei.com/app/C119927871)
+
+<a name="store-ru-debia-gibddfines"></a>
+### 14. [Штрафы ГИБДД и ПДД 2026–2027](../apps/store-ru-debia-gibddfines.md)
+
+**Кому подойдёт:** Найти дорожный штраф, скидку или лишение прав
+
+**Чем выделяется:** В офлайн-справочнике собраны штрафы, скидки и случаи лишения прав; часто нужные позиции можно сохранить в избранное.
+
+**Что стоит учесть:** Для отработки экзаменационных вопросов полезнее отдельные «Билеты ПДД 2026–2027», а перед оплатой стоит сверить само постановление.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.gibddfines&hl=ru)
+
+## Как выбрать под конкретную задачу
+
+- [Деньги в быту: разделить общий чек или сравнить варианты расчёта](../guides/split-expenses-or-compare.md)

@@ -1,36 +1,344 @@
-# Повседневные инструменты — DeBIA
+# Повседневные инструменты — рейтинг DeBIA
 
-Подборка DeBIA в алфавитном порядке.
+Собрать скан в PDF, освободить память или рассчитать закупку — разные задачи. Начни с того, какой результат хочешь увидеть на экране.
 
-- [CycleCare Offline](../apps/cyclecare-offline.md) — Приложение для отслеживания менструального цикла с календарем, прогнозами, дневником симптомов и надежным резервным копированием. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.cyclecare&hl=ru)
-- [FocusGarden: Pomodoro](../apps/focusgarden-pomodoro.md) — Устройте свой уютный сад с помощью таймера Помодоро и фоновых звуков. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.focusgarden&hl=ru)
-- [VoiceNote Pro: Marks & Trim](../apps/voicenote-pro-marks-trim.md) — Личный диктофон с закладками в реальном времени, функцией обрезки на устройстве и хранилищем PIN-кода. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.voicenote&hl=ru)
-- [Бетон и блоки: калькулятор](../apps/store-ru-debia-concretecalc.md) — Объём бетона, блоки, клей и арматура — в одном списке закупки офлайн. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.concretecalc&hl=ru) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C120016277)
-- [Генератор паролей и PIN](../apps/store-ru-debia-passwordgen.md) — Пароли, PIN и фразы на устройстве. Настройки символов и история только в памяти. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.passwordgen&hl=ru) · [RuStore](https://www.rustore.ru/catalog/app/ru.debia.passwordgen)
-- [Дни без: счётчик дней](../apps/store-ru-debia-daysclean.md) — До трёх привычек, история попыток, календарь и экономия — без регистрации. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.daysclean&hl=ru)
-- [ЖимЛог: Дневник тренировок](../apps/store-ru-debia-gymlog.md) — Бесплатный трекер зала: без лимита программ, 168 упражнений, таймер, 1RM. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.gymlog&hl=ru)
-- [Значение имени и именины](../apps/store-ru-debia-namemeaning.md) — 500 имён: происхождение, именины, подборки и шорт-лист с заметками офлайн. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.namemeaning&hl=ru)
-- [Календарь прививок ребёнка](../apps/store-ru-debia-vaccinecalendar.md) — Возрастные вехи, личные отметки и напоминания. Без аккаунта. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.vaccinecalendar&hl=ru)
-- [Калькулятор самозанятого](../apps/store-ru-debia-npdcalc.md) — НПД 4% и 6%, вычет и лимит дохода. Локальные записи без регистрации. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.npdcalc&hl=ru)
-- [Кешбек: трекер кешбэка карт](../apps/store-com-debia-cashback.md) — Приложение подсказывает какую из ваших карт использовать для оплаты в магазине [Google Play](https://play.google.com/store/apps/details?id=com.debia.cashback&hl=ru) · [App Store](https://apps.apple.com/ru/app/id1571446932)
-- [Лунный календарь 2027](../apps/store-ru-debia-lunarcalendar.md) — Фазы Луны офлайн, культурные традиции и ежедневный совет. Без геолокации. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.lunarcalendar&hl=ru)
-- [Натяжной потолок и шторы](../apps/store-ru-debia-ceilingcalc.md) — Смета потолка, метраж ткани и замеры рулонных штор. Ваши цены, офлайн. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.ceilingcalc&hl=ru)
-- [Никнеймы и шрифты для игр](../apps/store-ru-debia-fancynicknames.md) — 36 Unicode-стилей, рамки, эмодзи и избранное. Создавайте ники офлайн. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.fancynicknames&hl=ru)
-- [Открытки с новым годом 2027](../apps/store-ru-debia-greetingcards.md) — 91 открытка: Новый год, день рождения и свадьба. Ваш текст, PNG и шаринг офлайн. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.greetingcards&hl=ru) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C119921257)
-- [Православный календарь 2027](../apps/store-ru-debia-orthodoxcalendar.md) — Церковные праздники, посты, Пасха и идеи постного меню. Работает офлайн. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.orthodoxcalendar&hl=ru) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C119921259)
-- [Производственный календарь](../apps/store-ru-debia-prodcalendar.md) — Производственный и рабочий календарь РФ на 2027 и 2026: праздники, нормы, ТК. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.prodcalendar&hl=ru) · [App Store](https://apps.apple.com/ru/app/id6826290843) · [RuStore](https://www.rustore.ru/catalog/app/ru.debia.prodcalendar)
-- [Разминка для глаз 20-20-20](../apps/20-20-20.md) — Перерывы вдаль, мягкая гимнастика, тихие часы и локальный дневник без подписки. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.eyerest20&hl=ru) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C120016393)
-- [Растворы и смеси: расчёт](../apps/store-ru-debia-mortarmixcalc.md) — Цемент, песок, стяжка, штукатурка и кирпич: массы, мешки и список закупки. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.mortarmixcalc&hl=ru)
-- [Расчёт материалов ремонта](../apps/store-ru-debia-repairmaterialscalc.md) — Обои, плитка, ламинат, краска и смеси: комнаты, целые упаковки и общая смета. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.repairmaterialscalc&hl=ru)
-- [Сжать видео: Уменьшить размер](../apps/store-ru-debia-videoshrink.md) — Сжатие видео в 1 тап для Telegram, VK, WhatsApp и почты. 100% офлайн! [Google Play](https://play.google.com/store/apps/details?id=ru.debia.videoshrink&hl=ru) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C119965035)
-- [СканPDF: Сканер в PDF офлайн](../apps/pdf-pdf.md) — Быстрый сканер документов и фото в PDF без водяных знаков, подписок и интернета [Google Play](https://play.google.com/store/apps/details?id=ru.debia.crop&hl=ru) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C120015741)
-- [Сонник — толкование снов](../apps/store-ru-debia-dreambook.md) — 900 символов, авторские трактовки и личный дневник снов. Всё офлайн. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.dreambook&hl=ru) · [RuStore](https://www.rustore.ru/catalog/app/ru.debia.dreambook)
-- [Тосты и поздравления 2027](../apps/store-ru-debia-toastgenerator.md) — Тосты на Новый год 2027, день рождения, свадьбу и юбилей. Офлайн, с избранным. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.toastgenerator&hl=ru)
-- [Трекер воды: питьевой дневник](../apps/store-ru-debia-watertracker.md) — Записи воды, личная цель, тихие часы и виджет. Без регистрации. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.watertracker&hl=ru)
-- [Трекер привычек Debia](../apps/debia.md) — Формируйте привычки или постепенно снижайте лимиты. Следите за сериями. [Google Play](https://play.google.com/store/apps/details?id=com.debia.habittracker&hl=ru)
-- [Фонарик Про: SOS и Морзе](../apps/store-ru-debia-flashlightmorse.md) — Вспышка, цветной экран, слитный SOS и русский/английский алфавит Морзе. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.flashlightmorse&hl=ru)
-- [Чек-лист ремонта квартиры](../apps/store-ru-debia-repairchecklist.md) — Этапы, комнаты, 120 задач, заметки и смета ремонта — в одном офлайн-плане. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.repairchecklist&hl=ru)
-- [ЧемоданОК: Список в поездку](../apps/store-ru-debia-packlist.md) — Умный офлайн-список вещей за 15 сек: вес багажа, ручная кладь, семья и PDF. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.packlist&hl=ru)
-- [ЧистоФото: Дубликаты в галерее](../apps/store-ru-debia-photocleaner.md) — Поиск дубликатов и похожих фото офлайн. Свайп-разбор и безопасная Корзина. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.photocleaner&hl=ru) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C119965303)
-- [Что приготовить из... — рецепты](../apps/store-ru-debia-cookfromfridge.md) — 200 рецептов по продуктам дома. Подбор, избранное и шаги без интернета. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.cookfromfridge&hl=ru)
-- [Электрик: сечение кабеля](../apps/store-ru-debia-cablecalc.md) — Ток, сечение, автомат и потеря напряжения: офлайн с видимыми условиями расчёта. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.cablecalc&hl=ru)
+**Как расставили места:** Выше ставим приложения с более широким бытовым сценарием, понятным результатом и полезными дополнительными функциями. Для узких задач важнее соответствие сценарию, чем номер в списке.
+
+**С чего начать:** [СканPDF: Сканер в PDF офлайн](../apps/pdf-pdf.md) · [ЧистоФото: Дубликаты в галерее](../apps/store-ru-debia-photocleaner.md) · [Производственный календарь](../apps/store-ru-debia-prodcalendar.md).
+
+<details>
+<summary>Перейти к позиции</summary>
+
+- [1. СканPDF: Сканер в PDF офлайн](#pdf-pdf)
+- [2. ЧистоФото: Дубликаты в галерее](#store-ru-debia-photocleaner)
+- [3. Производственный календарь](#store-ru-debia-prodcalendar)
+- [4. Генератор паролей и PIN](#store-ru-debia-passwordgen)
+- [5. Сжать видео: Уменьшить размер](#store-ru-debia-videoshrink)
+- [6. VoiceNote Pro: Marks & Trim](#voicenote-pro-marks-trim)
+- [7. ЧемоданОК: Список в поездку](#store-ru-debia-packlist)
+- [8. Чек-лист ремонта квартиры](#store-ru-debia-repairchecklist)
+- [9. Расчёт материалов ремонта](#store-ru-debia-repairmaterialscalc)
+- [10. Будильник Про: Утро и Сон](#store-ru-debia-smartalarm)
+- [11. Что приготовить из... — рецепты](#store-ru-debia-cookfromfridge)
+- [12. Трекер привычек Debia](#debia)
+- [13. Сколько дней до события 2027](#2027)
+- [14. FocusGarden: Pomodoro](#focusgarden-pomodoro)
+- [15. Бетон и блоки: калькулятор](#store-ru-debia-concretecalc)
+- [16. Растворы и смеси: расчёт](#store-ru-debia-mortarmixcalc)
+- [17. Натяжной потолок и шторы](#store-ru-debia-ceilingcalc)
+- [18. Электрик: сечение кабеля](#store-ru-debia-cablecalc)
+- [19. Дни без: счётчик дней](#store-ru-debia-daysclean)
+- [20. Открытки с новым годом 2027](#store-ru-debia-greetingcards)
+- [21. Тосты и поздравления 2027](#store-ru-debia-toastgenerator)
+- [22. Значение имени и именины](#store-ru-debia-namemeaning)
+- [23. Православный календарь 2027](#store-ru-debia-orthodoxcalendar)
+- [24. Никнеймы и шрифты для игр](#store-ru-debia-fancynicknames)
+- [25. Фонарик Про: SOS и Морзе](#store-ru-debia-flashlightmorse)
+- [26. Лунный календарь 2027](#store-ru-debia-lunarcalendar)
+- [27. Сонник — толкование снов](#store-ru-debia-dreambook)
+
+</details>
+
+## Места и отличия
+
+<a name="pdf-pdf"></a>
+### 1. [СканPDF: Сканер в PDF офлайн](../apps/pdf-pdf.md)
+
+**Кому подойдёт:** Собрать фото или сканы документов в PDF
+
+**Чем выделяется:** СканPDF превращает документы и фотографии в PDF без интернета. В карточке заявлено, что файл будет без водяного знака и для этого не нужна подписка.
+
+**Что стоит учесть:** Если уже готовый файл слишком велик и это видео, нужен «Сжать видео», а не сканер PDF.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.crop&hl=ru) · [AppGallery](https://appgallery.huawei.com/app/C120015741)
+
+<a name="store-ru-debia-photocleaner"></a>
+### 2. [ЧистоФото: Дубликаты в галерее](../apps/store-ru-debia-photocleaner.md)
+
+**Кому подойдёт:** Разобрать дубли и похожие кадры
+
+**Чем выделяется:** Приложение ищет точные дубли и похожие фото офлайн. Свайп-разбор и корзина дают возможность просмотреть кандидатов на удаление, прежде чем расстаться со снимками.
+
+**Что стоит учесть:** Похожий кадр не обязательно лишний: если вы выбираете лучший снимок серии, решение всё равно за вами.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.photocleaner&hl=ru) · [AppGallery](https://appgallery.huawei.com/app/C119965303)
+
+<a name="store-ru-debia-prodcalendar"></a>
+### 3. [Производственный календарь](../apps/store-ru-debia-prodcalendar.md)
+
+**Кому подойдёт:** Посчитать рабочие дни и норму часов в РФ
+
+**Чем выделяется:** Календарь совмещает праздники, рабочие дни и нормы часов. Это удобная отправная точка, когда дата сама по себе мало что говорит о количестве рабочих дней до дедлайна.
+
+**Что стоит учесть:** В карточке заявлены 2026 и 2027 годы и российский календарь; для другой страны или графика смен нужен другой источник.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.prodcalendar&hl=ru) · [App Store](https://apps.apple.com/ru/app/id6826290843) · [RuStore](https://www.rustore.ru/catalog/app/ru.debia.prodcalendar)
+
+<a name="store-ru-debia-passwordgen"></a>
+### 4. [Генератор паролей и PIN](../apps/store-ru-debia-passwordgen.md)
+
+**Кому подойдёт:** Придумать пароль, PIN или парольную фразу
+
+**Чем выделяется:** Данные генерируются на устройстве, а набор символов можно менять. Это пригодится, когда конкретный сервис ограничивает формат пароля.
+
+**Что стоит учесть:** История остаётся только в памяти; для долгосрочного хранения нужен менеджер паролей.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.passwordgen&hl=ru) · [RuStore](https://www.rustore.ru/catalog/app/ru.debia.passwordgen)
+
+<a name="store-ru-debia-videoshrink"></a>
+### 5. [Сжать видео: Уменьшить размер](../apps/store-ru-debia-videoshrink.md)
+
+**Кому подойдёт:** Уменьшить видео перед отправкой
+
+**Чем выделяется:** Сжатие запускается одним нажатием и не требует интернета. Это полезно, когда надо уменьшить вложение для мессенджера или почты без загрузки ролика в онлайн-сервис.
+
+**Что стоит учесть:** Если требуется смонтировать ролик, одного сжатия недостаточно: инструмент описан как подготовка файла к отправке.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.videoshrink&hl=ru) · [AppGallery](https://appgallery.huawei.com/app/C119965035)
+
+<a name="voicenote-pro-marks-trim"></a>
+### 6. [VoiceNote Pro: Marks & Trim](../apps/voicenote-pro-marks-trim.md)
+
+**Кому подойдёт:** Записать встречу и отметить важные места
+
+**Чем выделяется:** Закладки можно ставить прямо во время записи, а лишний отрезок обрезать на устройстве. Для хранения записей заявлена защита PIN-кодом.
+
+**Что стоит учесть:** Закладки помогают найти место в аудио, но не заменяют текстовый конспект или расшифровку.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.voicenote&hl=ru)
+
+<a name="store-ru-debia-packlist"></a>
+### 7. [ЧемоданОК: Список в поездку](../apps/store-ru-debia-packlist.md)
+
+**Кому подойдёт:** Собрать семью в поездку и распределить ручную кладь
+
+**Чем выделяется:** Список учитывает вес багажа, ручную кладь и семейную поездку. Экспорт PDF пригодится, если нужен список, который можно держать отдельно от приложения.
+
+**Что стоит учесть:** Вес из списка стоит сверить с фактическим, а лимиты багажа брать из правил вашего тарифа.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.packlist&hl=ru)
+
+<a name="store-ru-debia-repairchecklist"></a>
+### 8. [Чек-лист ремонта квартиры](../apps/store-ru-debia-repairchecklist.md)
+
+**Кому подойдёт:** Разложить ремонт квартиры на этапы
+
+**Чем выделяется:** Комнаты, этапы и 120 задач собраны вместе с заметками и сметой. Так список закупок не теряется отдельно от списка работ.
+
+**Что стоит учесть:** Для подсчёта упаковок плитки, обоев и ламината лучше подойдёт «Расчёт материалов ремонта».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.repairchecklist&hl=ru)
+
+<a name="store-ru-debia-repairmaterialscalc"></a>
+### 9. [Расчёт материалов ремонта](../apps/store-ru-debia-repairmaterialscalc.md)
+
+**Кому подойдёт:** Рассчитать закупку отделки по комнатам
+
+**Чем выделяется:** Калькулятор сводит обои, плитку, ламинат, краску и смеси в общую смету. Округление до целых упаковок полезно, когда покупать материал частями нельзя.
+
+**Что стоит учесть:** Если ключевая задача — порядок работ, а не количество материала, берите «Чек-лист ремонта квартиры».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.repairmaterialscalc&hl=ru)
+
+<a name="store-ru-debia-smartalarm"></a>
+### 10. [Будильник Про: Утро и Сон](../apps/store-ru-debia-smartalarm.md)
+
+**Кому подойдёт:** Добавить короткую умственную задачу к подъёму
+
+**Чем выделяется:** Офлайн-будильник предлагает математику и задания на память, а также альтернативы вроде тряски и QR. Задача встроена в пробуждение, а не в отдельный урок.
+
+**Что стоит учесть:** Для развития навыка полезнее отдельный тренажёр: описание будильника не обещает учебной программы или разбора ошибок.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.smartalarm&hl=ru) · [RuStore](https://www.rustore.ru/catalog/app/ru.debia.smartalarm)
+
+<a name="store-ru-debia-cookfromfridge"></a>
+### 11. [Что приготовить из... — рецепты](../apps/store-ru-debia-cookfromfridge.md)
+
+**Кому подойдёт:** Подобрать ужин из продуктов, которые уже дома
+
+**Чем выделяется:** Подбор начинается с того, что есть на кухне, а не с заранее выбранного блюда. Шаги рецептов и избранное доступны без интернета.
+
+**Что стоит учесть:** Выбор ограничен 200 рецептами из каталога; редкое сочетание продуктов может не дать подходящего блюда.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.cookfromfridge&hl=ru)
+
+<a name="debia"></a>
+### 12. [Трекер привычек Debia](../apps/debia.md)
+
+**Кому подойдёт:** Отслеживать серию или постепенно снижать лимит
+
+**Чем выделяется:** Трекер подходит и для привычки, которую хочется закрепить, и для постепенного снижения лимита. Серии помогают видеть регулярность, а не только сегодняшнюю отметку.
+
+**Что стоит учесть:** Если нужно считать дни без привычки и сэкономленные деньги, у «Дни без» этот сценарий выделен отдельно.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.habittracker&hl=ru)
+
+<a name="2027"></a>
+### 13. [Сколько дней до события 2027](../apps/2027.md)
+
+**Кому подойдёт:** Видеть, сколько дней осталось до зарплаты или отпуска
+
+**Чем выделяется:** Офлайн-виджеты и готовые шаблоны позволяют вынести нужную дату на экран. Это календарь событий, который можно использовать и для аванса.
+
+**Что стоит учесть:** Показывает время до выплаты, а не сумму поступления, бюджет или общие расходы.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.countdownwidgets&hl=ru)
+
+<a name="focusgarden-pomodoro"></a>
+### 14. [FocusGarden: Pomodoro](../apps/focusgarden-pomodoro.md)
+
+**Кому подойдёт:** Делить работу на отрезки с фоновым звуком
+
+**Чем выделяется:** Таймер Помодоро, фоновые звуки и оформление сада объединены в одном приложении. Это вариант для тех, кому нужен заметный ритуал начала рабочей сессии.
+
+**Что стоит учесть:** Для напоминаний специально о паузах от экрана лучше подходит «Разминка для глаз 20-20-20».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.focusgarden&hl=ru)
+
+<a name="store-ru-debia-concretecalc"></a>
+### 15. [Бетон и блоки: калькулятор](../apps/store-ru-debia-concretecalc.md)
+
+**Кому подойдёт:** Посчитать бетон и материалы для кладки
+
+**Чем выделяется:** Объём бетона, блоки, клей и арматура сходятся в один офлайн-список. Не надо собирать несколько отдельных расчётов, чтобы набросать закупку.
+
+**Что стоит учесть:** Если в центре задачи пропорции раствора, стяжка или штукатурка, нужный расчёт ближе в «Растворы и смеси».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.concretecalc&hl=ru) · [AppGallery](https://appgallery.huawei.com/app/C120016277)
+
+<a name="store-ru-debia-mortarmixcalc"></a>
+### 16. [Растворы и смеси: расчёт](../apps/store-ru-debia-mortarmixcalc.md)
+
+**Кому подойдёт:** Перевести расчёт раствора в массу и мешки
+
+**Чем выделяется:** Калькулятор охватывает цемент, песок, стяжку, штукатурку и кирпич. Массы и количество мешков можно свести в список закупки.
+
+**Что стоит учесть:** Для объёма бетона и арматуры вместе больше подходит «Бетон и блоки».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.mortarmixcalc&hl=ru)
+
+<a name="store-ru-debia-ceilingcalc"></a>
+### 17. [Натяжной потолок и шторы](../apps/store-ru-debia-ceilingcalc.md)
+
+**Кому подойдёт:** Оценить смету потолка и метраж штор
+
+**Чем выделяется:** Можно использовать свои цены, рассчитать потолок и метраж ткани, а также записать замеры рулонных штор. Это удобно, если отделку потолка и оформление окна выбираете одновременно.
+
+**Что стоит учесть:** Для общей сметы отделки по комнатам, включая пол и стены, берите «Расчёт материалов ремонта».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.ceilingcalc&hl=ru)
+
+<a name="store-ru-debia-cablecalc"></a>
+### 18. [Электрик: сечение кабеля](../apps/store-ru-debia-cablecalc.md)
+
+**Кому подойдёт:** Сверить предварительный расчёт кабеля
+
+**Чем выделяется:** Офлайн-калькулятор показывает ток, сечение, автомат и потерю напряжения вместе с условиями расчёта. Видимые условия помогают понять, к какому случаю относится результат.
+
+**Что стоит учесть:** Это предварительная оценка; она не заменяет проверку реальных условий монтажа и проект электрики.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.cablecalc&hl=ru)
+
+<a name="store-ru-debia-daysclean"></a>
+### 19. [Дни без: счётчик дней](../apps/store-ru-debia-daysclean.md)
+
+**Кому подойдёт:** Отследить дни без привычки и экономию
+
+**Чем выделяется:** Счётчик хранит календарь, историю попыток и оценку экономии без регистрации. Можно смотреть не только на текущую серию, но и на предыдущие попытки.
+
+**Что стоит учесть:** До трёх привычек; если важнее постепенное снижение лимита, у «Трекера привычек Debia» это отдельный сценарий.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.daysclean&hl=ru)
+
+<a name="store-ru-debia-greetingcards"></a>
+### 20. [Открытки с новым годом 2027](../apps/store-ru-debia-greetingcards.md)
+
+**Кому подойдёт:** Отправить открытку со своим текстом
+
+**Чем выделяется:** Есть шаблоны для Нового года, дня рождения и свадьбы. Текст добавляется к изображению, которое можно сохранить как PNG.
+
+**Что стоит учесть:** Если нужен текст, чтобы произнести его за столом, лучше начать с «Тосты и поздравления 2027».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.greetingcards&hl=ru) · [AppGallery](https://appgallery.huawei.com/app/C119921257)
+
+<a name="store-ru-debia-toastgenerator"></a>
+### 21. [Тосты и поздравления 2027](../apps/store-ru-debia-toastgenerator.md)
+
+**Кому подойдёт:** Найти слова для тоста без интернета
+
+**Чем выделяется:** Подборки разделены по поводам, включая Новый год, свадьбу и юбилей. Избранное позволяет отобрать несколько вариантов заранее.
+
+**Что стоит учесть:** Это текст для поздравления; если нужен готовый рисунок с подписью, выбирайте «Открытки с новым годом 2027».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.toastgenerator&hl=ru)
+
+<a name="store-ru-debia-namemeaning"></a>
+### 22. [Значение имени и именины](../apps/store-ru-debia-namemeaning.md)
+
+**Кому подойдёт:** Составить короткий список имён с заметками
+
+**Чем выделяется:** В офлайн-справочнике собраны 500 имён, их происхождение и именины. Заметки в коротком списке помогают вернуться к аргументам за каждый вариант.
+
+**Что стоит учесть:** Если ищете даты церковных праздников и постов, это задача «Православного календаря 2027», а не словаря имён.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.namemeaning&hl=ru)
+
+<a name="store-ru-debia-orthodoxcalendar"></a>
+### 23. [Православный календарь 2027](../apps/store-ru-debia-orthodoxcalendar.md)
+
+**Кому подойдёт:** Сверить православные праздники и посты на 2027 год
+
+**Чем выделяется:** Офлайн-календарь объединяет праздники, посты и дату Пасхи. Идеи постного меню дополняют даты практическим сценарием.
+
+**Что стоит учесть:** Он не показывает нормы рабочего времени: для этого есть «Производственный календарь».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.orthodoxcalendar&hl=ru) · [AppGallery](https://appgallery.huawei.com/app/C119921259)
+
+<a name="store-ru-debia-fancynicknames"></a>
+### 24. [Никнеймы и шрифты для игр](../apps/store-ru-debia-fancynicknames.md)
+
+**Кому подойдёт:** Оформить игровой ник необычными символами
+
+**Чем выделяется:** Приложение предлагает 36 Unicode-стилей, рамки, эмодзи и избранное. Можно собрать несколько вариантов ника офлайн и сохранить понравившиеся.
+
+**Что стоит учесть:** Поддержка символов зависит от игры: красивый вариант в генераторе может не пройти ограничения поля имени.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.fancynicknames&hl=ru)
+
+<a name="store-ru-debia-flashlightmorse"></a>
+### 25. [Фонарик Про: SOS и Морзе](../apps/store-ru-debia-flashlightmorse.md)
+
+**Кому подойдёт:** Подсветить экраном или попробовать сигналы Морзе
+
+**Чем выделяется:** Помимо вспышки есть цветной экран, сигнал SOS и два алфавита Морзе. Это отличает приложение от обычной кнопки фонарика.
+
+**Что стоит учесть:** Световой SOS не вызывает службы помощи и не заменяет доступный способ связи с ними.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.flashlightmorse&hl=ru)
+
+<a name="store-ru-debia-lunarcalendar"></a>
+### 26. [Лунный календарь 2027](../apps/store-ru-debia-lunarcalendar.md)
+
+**Кому подойдёт:** Смотреть фазы Луны и читать о традициях
+
+**Чем выделяется:** Офлайн-календарь показывает фазы Луны и добавляет культурные заметки и советы. Для просмотра не нужна геолокация.
+
+**Что стоит учесть:** Советы стоит читать как часть традиции; если задача — сверить рабочие или церковные даты, в каталоге для них есть отдельные календари.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.lunarcalendar&hl=ru)
+
+<a name="store-ru-debia-dreambook"></a>
+### 27. [Сонник — толкование снов](../apps/store-ru-debia-dreambook.md)
+
+**Кому подойдёт:** Записать сон и посмотреть трактовки образов
+
+**Чем выделяется:** Офлайн-словарь авторских трактовок соседствует с личным дневником. Можно сохранить сам сон, а не только прочитать толкование.
+
+**Что стоит учесть:** Трактовки субъективны и не подходят для оценки качества сна; «Белый шум для сна» решает другую задачу — создаёт звуковой фон.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.dreambook&hl=ru) · [RuStore](https://www.rustore.ru/catalog/app/ru.debia.dreambook)
+
+## Как выбрать под конкретную задачу
+
+- [Бумаги, фотографии и большие видео: три разные задачи для телефона](../guides/phone-documents.md)
+- [Ремонт: посчитать материалы, выбрать смесь и не потерять задачи](../guides/repair-materials.md)

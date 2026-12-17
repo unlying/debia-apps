@@ -1,5 +1,24 @@
-# Управление и симуляторы — DeBIA
+# Управление и симуляторы — рейтинг DeBIA
 
-Подборка DeBIA в алфавитном порядке.
+Если в спортивной игре интереснее построить площадку, чем самому подавать мяч, начни здесь.
 
-- [Padel Club Tycoon: Idle Game](../apps/padel-club-tycoon.md) — Строй и улучшай корты, развивай клуб и расширяй сеть. Аркадные мини-игры дополняют менеджмент. [Google Play](https://play.google.com/store/apps/details?id=com.debia.padelclubtycoon) · [App Store](https://apps.apple.com/ru/app/id6838319637) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C119937503)
+**Как расставили места:** Для этого направления важны понятные вложения и видимый результат решений. В категории пока одна игра; для сравнения рядом есть матчевый симулятор из спортивной подборки.
+
+**С чего начать:** [Padel Club Tycoon: Idle Game](../apps/padel-club-tycoon.md).
+
+## Места и отличия
+
+<a name="padel-club-tycoon"></a>
+### 1. [Padel Club Tycoon: Idle Game](../apps/padel-club-tycoon.md)
+
+**Кому подойдёт:** Построить падел-клуб и развить сеть площадок.
+
+**Чем выделяется:** Строительство и улучшение кортов — основа прогресса. Вместо серии матчей решаешь, куда вложить следующий заработок, а аркадные мини-игры дают смену темпа.
+
+**Что стоит учесть:** Мини-игры не заменяют полноценный розыгрыш 2×2: если важны удары, стекло и карьера спортсмена, выбирай Padel 99.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.padelclubtycoon) · [App Store](https://apps.apple.com/ru/app/id6838319637) · [AppGallery](https://appgallery.huawei.com/app/C119937503)
+
+## Как выбрать под конкретную задачу
+
+- [Игры про падел: выйти на корт или построить клуб?](../guides/padel-play-or-manage.md)

@@ -1,37 +1,439 @@
-# Слова и загадки — DeBIA
+# Словесные игры — рейтинг DeBIA
 
-Подборка DeBIA в алфавитном порядке.
+Чтобы выбрать словесную игру, реши, что нравится больше: придумывать новые слова, искать готовые на сетке, разгадывать картинки или успевать за таймером.
 
-- [100 Ребусов: загадки и слова](../apps/store-com-debia-rebusisto.md) — Разгадай ребусы в картинках! Классические и логические ребусы на русском офлайн. [Google Play](https://play.google.com/store/apps/details?id=com.debia.rebusisto&hl=ru) · [App Store](https://apps.apple.com/ru/app/id652697305) · [RuStore](https://www.rustore.ru/catalog/app/com.debia.rebusisto) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C119718085)
-- [100 шарад и загадок в стихах](../apps/store-com-debia-sharadsto.md) — Разгадайте 100 стихотворных шарад и соберите ответы из букв без интернета! [Google Play](https://play.google.com/store/apps/details?id=com.debia.sharadsto&hl=ru)
-- [1243 загадки с ответами офлайн](../apps/1243.md) — 1243 загадки для детей и взрослых: собирайте ответы из букв без интернета! [Google Play](https://play.google.com/store/apps/details?id=com.debia.zagadkisto2&hl=ru) · [RuStore](https://www.rustore.ru/catalog/app/com.debia.zagadkisto2)
-- [99 Ребусов детям и родителям](../apps/store-com-debia-rebusi99.md) — Ребусы с картинками, буквами, нотами, математическими знаками, фигурами [Google Play](https://play.google.com/store/apps/details?id=com.debia.rebusi99&hl=ru)
-- [Антонимы 2: два слова](../apps/store-com-debia-antonyms2.md) — Найдите противоположные слова по картинкам: 90 пар и пять словарей. [Google Play](https://play.google.com/store/apps/details?id=com.debia.antonyms2&hl=ru)
-- [Ассоциации 2: найди слово](../apps/store-com-debia-associate2.md) — Угадайте слово по четырём ассоциациям. 1600 заданий на русском. [Google Play](https://play.google.com/store/apps/details?id=com.debia.associate2&hl=ru)
-- [Ассоциации: найди слово](../apps/store-com-debia-associate.md) — 500 слов и четыре ассоциации: собирайте ответ из букв. [Google Play](https://play.google.com/store/apps/details?id=com.debia.associate&hl=ru) · [App Store](https://apps.apple.com/ru/app/id940002166)
-- [Балда — словесная игра](../apps/store-ru-debia-baldagame.md) — Соединяйте русские слова на поле 5×5. Три уровня бота, таймер и история. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.baldagame&hl=ru) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C119927863)
-- [Буквопад — слова из букв](../apps/bukvopad.md) — Словесная головоломка: составляй слова из падающих букв на игровом поле. [App Store](https://apps.apple.com/ru/app/id657091799) · [Google Play](https://play.google.com/store/apps/details?id=com.debia.bukvopad&hl=ru) · [RuStore](https://www.rustore.ru/catalog/app/com.debia.bukvopad)
-- [Виселица: угадай слово](../apps/store-ru-debia-hangmanru.md) — Русские слова, пословицы и 7 попыток. Пять тем, три сложности, игра офлайн. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.hangmanru&hl=ru) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C119921277)
-- [Где слова? Поиск на время](../apps/store-com-debia-findword2.md) — Соединяйте буквы за 60 секунд: семь словарей и растущее поле. [Google Play](https://play.google.com/store/apps/details?id=com.debia.findword2&hl=ru)
-- [Град Букв — слова из букв](../apps/store-com-debia-letris.md) — Ловите падающие буквы, собирайте слова и не дайте им заполнить поле! [Google Play](https://play.google.com/store/apps/details?id=com.debia.letris&hl=ru)
-- [Загадки для детей с ответами](../apps/store-660172042.md) — Загадки — отличный способ потренировать логику, смекалку и быстроту мышления. [App Store](https://apps.apple.com/ru/app/id660172042)
-- [Закончи стихотворение: игра](../apps/store-com-debia-ugadaystih.md) — Вспомни пропущенное слово в стихах и собери его из букв. 100 фрагментов стихов [Google Play](https://play.google.com/store/apps/details?id=com.debia.ugadaystih&hl=ru) · [App Store](https://apps.apple.com/ru/app/id1174029349) · [RuStore](https://www.rustore.ru/catalog/app/com.debia.ugadaystih) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C119729655)
-- [Набери слово: падающие буквы](../apps/store-com-debia-typeword.md) — Набирай падающие слова до моря. Семь словарей, пять жизней и рекорды. [Google Play](https://play.google.com/store/apps/details?id=com.debia.typeword&hl=ru) · [App Store](https://apps.apple.com/ru/app/id1082253407)
-- [Найди слово: поиск из букв](../apps/store-com-debia-findword.md) — Соединяйте соседние буквы на поле и находите слова! 8 языков, игра офлайн. [Google Play](https://play.google.com/store/apps/details?id=com.debia.findword&hl=ru) · [App Store](https://apps.apple.com/ru/app/id947787781)
-- [Сканворды РФ: Кроссворды](../apps/store-ru-debia-scanwords.md) — 72+ настоящих русских сканворда офлайн, крупный шрифт и Сканворд дня бесплатно! [Google Play](https://play.google.com/store/apps/details?id=ru.debia.scanwords&hl=ru) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C120015883)
-- [Слова из 9 букв: Рейтинг](../apps/store-698223593.md) — Слова из 9 букв — классическая игра «Наборщик» в ярком оформлении. [App Store](https://apps.apple.com/ru/app/id698223593)
-- [Слова из слова — 10 букв](../apps/store-com-debia-sostavslovo4.md) — Составляйте слова из длинных слов из 10 букв! Словесная головоломка офлайн. [Google Play](https://play.google.com/store/apps/details?id=com.debia.sostavslovo4&hl=ru)
-- [Слова из слова: 10 букв](../apps/store-892874252.md) — «Слова из слова» — игра про самые длинные слова. [App Store](https://apps.apple.com/ru/app/id892874252)
-- [Слово в слове: слова из 7 букв](../apps/store-793141180.md) — «Слово в слове» (она же «Наборщик» и «Составь слова») — одна из самых известных словесных игр. [App Store](https://apps.apple.com/ru/app/id793141180)
-- [Слово в слове: слова из букв](../apps/store-com-debia-sostavslovo3.md) — Найдите все слова внутри длинного слова! Увлекательная словесная игра офлайн. [Google Play](https://play.google.com/store/apps/details?id=com.debia.sostavslovo3&hl=ru)
-- [Словобор — игра слова из букв](../apps/store-com-debia-slovobor.md) — Словесная головоломка на русском: составляйте слова из букв и бейте рекорды! [Google Play](https://play.google.com/store/apps/details?id=com.debia.slovobor&hl=ru) · [App Store](https://apps.apple.com/ru/app/id660176556)
-- [Словоград — Филворды оффлайн](../apps/store-ru-debia-fillwords.md) — Филворды без интернета: ищи слова змейкой, 144+ уровня, темы и сундуки [Google Play](https://play.google.com/store/apps/details?id=ru.debia.fillwords&hl=ru) · [App Store](https://apps.apple.com/ru/app/id6838322895) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C119936305)
-- [Соедини слова — головоломка](../apps/store-com-debia-combineword.md) — Составляйте новые слова из двух частей! Словесная игра на логику офлайн. [Google Play](https://play.google.com/store/apps/details?id=com.debia.combineword&hl=ru)
-- [Составь слова 2015](../apps/2015.md) — Такие задания позволяют ребенку развить свое мышление, увеличить словарный запас, научиться работать в уме, узнать новые слова. [App Store](https://apps.apple.com/ru/app/id1044242873)
-- [Составь слова из слова: игра](../apps/store-com-debia-sostavslovo5.md) — Составляй слова из букв длинного слова. Больше 500 слов, анаграммы, головоломки [Google Play](https://play.google.com/store/apps/details?id=com.debia.sostavslovo5&hl=ru) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C119860395)
-- [Составь слова онлайн: дуэль](../apps/store-com-debia-slovaonline.md) — Составляйте слова из букв длинного слова быстрее соперника! Словесная битва. [Google Play](https://play.google.com/store/apps/details?id=com.debia.slovaonline&hl=ru) · [App Store](https://apps.apple.com/ru/app/id838289730)
-- [Составь слова — игра из букв](../apps/store-com-debia-sostavslova.md) — Слова из слова без интернета! 300 уровней, анаграммы, словарь и голосовой ввод [Google Play](https://play.google.com/store/apps/details?id=com.debia.sostavslova&hl=ru) · [App Store](https://apps.apple.com/ru/app/id660175675) · [RuStore](https://www.rustore.ru/catalog/app/com.debia.sostavslova) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C119709659)
-- [Составь Слова+ из длинных слов](../apps/store-com-debia-sostavslovo2.md) — Классическая игра: составляйте слова из букв одного слова. Подсказки офлайн! [Google Play](https://play.google.com/store/apps/details?id=com.debia.sostavslovo2&hl=ru)
-- [Угадай пословицу по картинке](../apps/store-com-debia-phrasa.md) — 75 русских пословиц и поговорок в картинках: собирайте ответ офлайн! [Google Play](https://play.google.com/store/apps/details?id=com.debia.phrasa&hl=ru)
-- [Угадай слово по эмодзи](../apps/store-com-debia-emoji.md) — Смотри на эмодзи и угадывай слово из букв. Ребусы из смайликов без интернета [Google Play](https://play.google.com/store/apps/details?id=com.debia.emoji&hl=ru)
-- [Японские кроссворды](../apps/store-ru-debia-nonogramru.md) — 156 нонограмм офлайн: откройте картинки по числам и решайте кроссворд дня. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.nonogramru&hl=ru) · [RuStore](https://www.rustore.ru/catalog/app/ru.debia.nonogramru) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C120017117)
+**Как расставили места:** Выше ставим игры с понятным основным действием, конкретно описанным запасом заданий или способом играть снова и подтвержденным офлайн-режимом там, где он важен. Узкие выпуски сравниваем по формату и платформе.
+
+**С чего начать:** [Составь слова — игра из букв](../apps/store-com-debia-sostavslova.md) · [Словоград — Филворды оффлайн](../apps/store-ru-debia-fillwords.md) · [Буквопад — слова из букв](../apps/bukvopad.md).
+
+<details>
+<summary>Перейти к позиции</summary>
+
+- [1. Составь слова — игра из букв](#store-com-debia-sostavslova)
+- [2. Словоград — Филворды оффлайн](#store-ru-debia-fillwords)
+- [3. Буквопад — слова из букв](#bukvopad)
+- [4. Найди слово: поиск из букв](#store-com-debia-findword)
+- [5. Балда — словесная игра](#store-ru-debia-baldagame)
+- [6. Сканворды РФ: Кроссворды](#store-ru-debia-scanwords)
+- [7. Ассоциации 2: найди слово](#store-com-debia-associate2)
+- [8. 100 Ребусов: загадки и слова](#store-com-debia-rebusisto)
+- [9. Виселица: угадай слово](#store-ru-debia-hangmanru)
+- [10. Где слова? Поиск на время](#store-com-debia-findword2)
+- [11. Словобор — игра слова из букв](#store-com-debia-slovobor)
+- [12. 1243 загадки с ответами офлайн](#1243)
+- [13. Японские кроссворды](#store-ru-debia-nonogramru)
+- [14. Составь слова из слова: игра](#store-com-debia-sostavslovo5)
+- [15. Антонимы: два слова](#store-com-debia-antonyms)
+- [16. Ассоциации: найди слово](#store-com-debia-associate)
+- [17. Составь слова онлайн: дуэль](#store-com-debia-slovaonline)
+- [18. Град Букв — слова из букв](#store-com-debia-letris)
+- [19. Набери слово: падающие буквы](#store-com-debia-typeword)
+- [20. Закончи стихотворение: игра](#store-com-debia-ugadaystih)
+- [21. 100 шарад и загадок в стихах](#store-com-debia-sharadsto)
+- [22. 99 Ребусов детям и родителям](#store-com-debia-rebusi99)
+- [23. Антонимы 2: два слова](#store-com-debia-antonyms2)
+- [24. Угадай пословицу по картинке](#store-com-debia-phrasa)
+- [25. Угадай слово по эмодзи](#store-com-debia-emoji)
+- [26. Соедини слова — головоломка](#store-com-debia-combineword)
+- [27. Слово в слове: слова из букв](#store-com-debia-sostavslovo3)
+- [28. Составь Слова+ из длинных слов](#store-com-debia-sostavslovo2)
+- [29. Слова из слова — 10 букв](#store-com-debia-sostavslovo4)
+- [30. Слова из 9 букв: Рейтинг](#store-698223593)
+- [31. Слово в слове: слова из 7 букв](#store-793141180)
+- [32. Слова из слова: 10 букв](#store-892874252)
+- [33. Загадки для детей с ответами](#store-660172042)
+- [34. Составь слова 2015](#2015)
+- [35. 4 Resim 1 Kelime](#4-resim-1-kelime)
+
+</details>
+
+## Места и отличия
+
+<a name="store-com-debia-sostavslova"></a>
+### 1. [Составь слова — игра из букв](../apps/store-com-debia-sostavslova.md)
+
+**Кому подойдёт:** Для первого знакомства с играми «слово из слова»
+
+**Чем выделяется:** Из букв исходного слова нужно собрать другие; в карточке заявлены 300 уровней, словарь и голосовой ввод. Здесь можно не только перебирать варианты, но и обращаться к словарю по ходу игры.
+
+**Что стоит учесть:** Если хочется искать уже спрятанные слова на сетке, а не придумывать свои, лучше начать со «Словограда».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.sostavslova&hl=ru) · [App Store](https://apps.apple.com/ru/app/id660175675) · [RuStore](https://www.rustore.ru/catalog/app/com.debia.sostavslova) · [AppGallery](https://appgallery.huawei.com/app/C119709659)
+
+<a name="store-ru-debia-fillwords"></a>
+### 2. [Словоград — Филворды оффлайн](../apps/store-ru-debia-fillwords.md)
+
+**Кому подойдёт:** Для поиска слов змейкой без интернета
+
+**Чем выделяется:** Спрятанные слова ищут по цепочкам на поле. В карточке указаны 144+ уровня, темы и сундуки, поэтому после отдельной сетки есть куда двигаться дальше.
+
+**Что стоит учесть:** Это прежде всего прохождение сеток; если хочется короткого раунда с гонкой на секунды, подойдет «Где слова?».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.fillwords&hl=ru) · [App Store](https://apps.apple.com/ru/app/id6838322895) · [AppGallery](https://appgallery.huawei.com/app/C119936305)
+
+<a name="bukvopad"></a>
+### 3. [Буквопад — слова из букв](../apps/bukvopad.md)
+
+**Кому подойдёт:** Для коротких попыток побить свой рекорд
+
+**Чем выделяется:** Слова составляются из русских букв, которые падают на поле. Заполнение поля ставит естественную цель: искать не только удачное слово, но и то, которое реально успеешь собрать.
+
+**Что стоит учесть:** Падение букв не дает спокойно перебирать варианты, как в «Составь Слова+».
+
+**Установить:** [App Store](https://apps.apple.com/ru/app/id657091799) · [Google Play](https://play.google.com/store/apps/details?id=com.debia.bukvopad&hl=ru) · [RuStore](https://www.rustore.ru/catalog/app/com.debia.bukvopad)
+
+<a name="store-com-debia-findword"></a>
+### 4. [Найди слово: поиск из букв](../apps/store-com-debia-findword.md)
+
+**Кому подойдёт:** Для поиска слов на нескольких языках
+
+**Чем выделяется:** Слова находятся соединением соседних букв, а не подбором из одного длинного слова. Заявлены восемь языков и офлайн-режим, поэтому формат подойдет для практики не только на русском и без сети.
+
+**Что стоит учесть:** Если хочется явно отмеренного раунда с растущим полем, выбирайте «Где слова?».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.findword&hl=ru) · [App Store](https://apps.apple.com/ru/app/id947787781)
+
+<a name="store-ru-debia-baldagame"></a>
+### 5. [Балда — словесная игра](../apps/store-ru-debia-baldagame.md)
+
+**Кому подойдёт:** Для партии с ботом на общем поле
+
+**Чем выделяется:** В «Балде» есть поле 5×5, три уровня бота, таймер и история. Можно подобрать силу соперника и вернуться к истории вместо того, чтобы судить о партии только по финальному счету.
+
+**Что стоит учесть:** Если важнее скорость составления слов из одного длинного слова, а не выбор хода на общем поле, подойдут дуэли в «Составь слова онлайн».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.baldagame&hl=ru) · [AppGallery](https://appgallery.huawei.com/app/C119927863)
+
+<a name="store-ru-debia-scanwords"></a>
+### 6. [Сканворды РФ: Кроссворды](../apps/store-ru-debia-scanwords.md)
+
+**Кому подойдёт:** Для привычных русских сканвордов в дороге
+
+**Чем выделяется:** В карточке заявлены более 72 русских сканвордов, крупный шрифт, офлайн-режим и «Сканворд дня». Крупный шрифт пригодится там, где важно легко читать условия.
+
+**Что стоит учесть:** Если нужен рисунок, который открывается по числам, а не ответы на определения, выбирайте японские кроссворды.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.scanwords&hl=ru) · [AppGallery](https://appgallery.huawei.com/app/C120015883)
+
+<a name="store-com-debia-associate2"></a>
+### 7. [Ассоциации 2: найди слово](../apps/store-com-debia-associate2.md)
+
+**Кому подойдёт:** Для длинной серии задач «что общего?»
+
+**Чем выделяется:** Четыре ассоциации ведут к одному ответу; заявлено 1600 заданий на русском. Этот выпуск стоит выбрать, если нравится искать связь между подсказками и нужен большой запас таких раундов.
+
+**Что стоит учесть:** Если нужна подтвержденная карточка в App Store, в каталоге она есть у первых «Ассоциаций», а у второй части подтвержден Android.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.associate2&hl=ru)
+
+<a name="store-com-debia-rebusisto"></a>
+### 8. [100 Ребусов: загадки и слова](../apps/store-com-debia-rebusisto.md)
+
+**Кому подойдёт:** Для классических ребусов с рисунками и буквами
+
+**Чем выделяется:** Здесь ответ извлекают из сочетания рисунков и букв; карточка заявляет классические и логические ребусы на русском без интернета. Подойдет, когда хочется именно расшифровывать картинки, а не вспоминать слова по определениям.
+
+**Что стоит учесть:** Если интересуют ребусы с нотами, фигурами и математическими знаками, эти элементы прямо перечислены у «99 Ребусов».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.rebusisto&hl=ru) · [App Store](https://apps.apple.com/ru/app/id652697305) · [RuStore](https://www.rustore.ru/catalog/app/com.debia.rebusisto) · [AppGallery](https://appgallery.huawei.com/app/C119718085)
+
+<a name="store-ru-debia-hangmanru"></a>
+### 9. [Виселица: угадай слово](../apps/store-ru-debia-hangmanru.md)
+
+**Кому подойдёт:** Для угадывания слов по буквам с ограничением ошибок
+
+**Чем выделяется:** Пять тем и три сложности позволяют выбрать, что угадывать; на разгадку дается семь попыток. Среди заданий есть не только слова, но и пословицы, а подключение к интернету не требуется.
+
+**Что стоит учесть:** Если хочется разгадывать пословицы по рисункам, а не открывать их по буквам, для этого есть отдельная игра.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.hangmanru&hl=ru) · [AppGallery](https://appgallery.huawei.com/app/C119921277)
+
+<a name="store-com-debia-findword2"></a>
+### 10. [Где слова? Поиск на время](../apps/store-com-debia-findword2.md)
+
+**Кому подойдёт:** Для словесной разминки на одну минуту
+
+**Чем выделяется:** Соседние буквы нужно соединять за 60 секунд, а поле растет. Семь словарей дают повод менять набор слов, сохраняя один и тот же формат короткого раунда.
+
+**Что стоит учесть:** Когда минутный лимит лишний, лучше взять «Найди слово» ради соседних букв и офлайн-игры.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.findword2&hl=ru)
+
+<a name="store-com-debia-slovobor"></a>
+### 11. [Словобор — игра слова из букв](../apps/store-com-debia-slovobor.md)
+
+**Кому подойдёт:** Для рекордов с расчисткой буквенного поля
+
+**Чем выделяется:** Составляя русские слова, вы убираете буквы с поля. Поэтому есть причина оценивать ход по тому, какие буквы он уберет, а не только по самому найденному слову.
+
+**Что стоит учесть:** Если важна именно гонка с падающими буквами, ее явно описывает «Буквопад».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.slovobor&hl=ru) · [App Store](https://apps.apple.com/ru/app/id660176556)
+
+<a name="1243"></a>
+### 12. [1243 загадки с ответами офлайн](../apps/1243.md)
+
+**Кому подойдёт:** Для семейного запаса загадок без сети
+
+**Чем выделяется:** Сборник заявляет 1243 загадки для детей и взрослых; ответы собирают из букв даже без интернета. Такой объем пригодится, если хочется загадывать загадки по очереди, а не проходить один короткий набор.
+
+**Что стоит учесть:** Если нужен более конкретный формат с разбором частей слова в стихах, выбирайте «100 шарад и загадок в стихах».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.zagadkisto2&hl=ru) · [RuStore](https://www.rustore.ru/catalog/app/com.debia.zagadkisto2)
+
+<a name="store-ru-debia-nonogramru"></a>
+### 13. [Японские кроссворды](../apps/store-ru-debia-nonogramru.md)
+
+**Кому подойдёт:** Для логики по числам, а не по словарю
+
+**Чем выделяется:** По числовым подсказкам открывают картинки; в карточке указано 156 нонограмм, офлайн-режим и кроссворд дня. Здесь можно решать задачу, даже если словесные определения не по вкусу.
+
+**Что стоит учесть:** Несмотря на слово «кроссворды» в названии, разгадывать слова здесь не нужно; для этого есть «Сканворды РФ».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.nonogramru&hl=ru) · [RuStore](https://www.rustore.ru/catalog/app/ru.debia.nonogramru) · [AppGallery](https://appgallery.huawei.com/app/C120017117)
+
+<a name="store-com-debia-sostavslovo5"></a>
+### 14. [Составь слова из слова: игра](../apps/store-com-debia-sostavslovo5.md)
+
+**Кому подойдёт:** Для большого запаса анаграмм
+
+**Чем выделяется:** Из длинного исходного слова собирают короткие; магазин заявляет больше 500 слов. Подойдет, если основное удовольствие в том, чтобы снова и снова находить варианты в новом наборе букв.
+
+**Что стоит учесть:** Если нужны именно голосовой ввод и словарь, эти возможности прямо описаны у «Составь слова — игра из букв».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.sostavslovo5&hl=ru) · [AppGallery](https://appgallery.huawei.com/app/C119860395)
+
+<a name="store-com-debia-antonyms"></a>
+### 15. [Антонимы: два слова](../apps/store-com-debia-antonyms.md)
+
+**Кому подойдёт:** Подбирать два противоположных слова по картинкам
+
+**Чем выделяется:** Два фото задают пару противоположностей. 83 пары и пять языков позволяют использовать знакомую механику и для словарной практики.
+
+**Что стоит учесть:** В 4 Resim 1 Kelime четыре фото ведут к одному общему слову, а не к двум противоположным.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.antonyms&hl=ru) · [App Store](https://apps.apple.com/ru/app/id660186152) · [RuStore](https://www.rustore.ru/catalog/app/com.debia.antonyms)
+
+<a name="store-com-debia-associate"></a>
+### 16. [Ассоциации: найди слово](../apps/store-com-debia-associate.md)
+
+**Кому подойдёт:** Для ассоциаций с буквенной страховкой
+
+**Чем выделяется:** Четыре подсказки указывают на общее слово, а ответ нужно собрать из букв. Набор букв дает дополнительную опору, если смысловая связь не сразу приходит в голову.
+
+**Что стоит учесть:** В первой части заявлено 500 слов, во второй — 1600 заданий; ради большего запаса на Android удобнее начать со второй.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.associate&hl=ru) · [App Store](https://apps.apple.com/ru/app/id940002166)
+
+<a name="store-com-debia-slovaonline"></a>
+### 17. [Составь слова онлайн: дуэль](../apps/store-com-debia-slovaonline.md)
+
+**Кому подойдёт:** Для соревновательного составления слов
+
+**Чем выделяется:** Карточка предлагает собирать слова из длинного быстрее соперника, а сайт издателя отдельно описывает партии на 20 ходов против бота. Это выбор для тех, кому нужен соперник, а не только собственный результат.
+
+**Что стоит учесть:** Если не нужен соревновательный темп, офлайн-«Составь слова — игра из букв» предлагает одиночный набор уровней.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.slovaonline&hl=ru) · [App Store](https://apps.apple.com/ru/app/id838289730)
+
+<a name="store-com-debia-letris"></a>
+### 18. [Град Букв — слова из букв](../apps/store-com-debia-letris.md)
+
+**Кому подойдёт:** Для падающих букв с большим заявленным словарем
+
+**Чем выделяется:** Поле заполняется падающими буквами, которые нужно успевать собирать в слова. Сайт издателя заявляет словарь в 150 000 слов: это причина рассмотреть игру, если любите пробовать менее очевидные варианты.
+
+**Что стоит учесть:** Если нужен тот же принцип на iPhone, у «Буквопада» есть подтвержденная карточка в App Store, а у «Града Букв» в каталоге только Android.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.letris&hl=ru)
+
+<a name="store-com-debia-typeword"></a>
+### 19. [Набери слово: падающие буквы](../apps/store-com-debia-typeword.md)
+
+**Кому подойдёт:** Для скоростного набора готовых слов
+
+**Чем выделяется:** Нужно набирать падающие слова, прежде чем они достигнут моря. Пять жизней и рекорды делают каждый промах заметным, а семь словарей позволяют менять набор заданий.
+
+**Что стоит учесть:** От «Буквопада» отличается главным действием: здесь набирают уже показанные слова, а не придумывают их из отдельных букв.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.typeword&hl=ru) · [App Store](https://apps.apple.com/ru/app/id1082253407)
+
+<a name="store-com-debia-ugadaystih"></a>
+### 20. [Закончи стихотворение: игра](../apps/store-com-debia-ugadaystih.md)
+
+**Кому подойдёт:** Для проверки памяти на строки русской классики
+
+**Чем выделяется:** Пропущенное слово нужно восстановить из букв; в карточке заявлено 100 фрагментов стихов. Можно проверить, насколько хорошо помнишь конкретную строку, а не только узнаешь стихи по теме.
+
+**Что стоит учесть:** Если хочется выводить ответ из игры слов, а не вспоминать строку, лучше подойдут стихотворные шарады.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.ugadaystih&hl=ru) · [App Store](https://apps.apple.com/ru/app/id1174029349) · [RuStore](https://www.rustore.ru/catalog/app/com.debia.ugadaystih) · [AppGallery](https://appgallery.huawei.com/app/C119729655)
+
+<a name="store-com-debia-sharadsto"></a>
+### 21. [100 шарад и загадок в стихах](../apps/store-com-debia-sharadsto.md)
+
+**Кому подойдёт:** Для рифмованных задач на состав слова
+
+**Чем выделяется:** В сборнике 100 стихотворных шарад, а ответы собираются из букв без интернета. Здесь стих служит подсказкой к разгадке, а не текстом, который надо знать наизусть.
+
+**Что стоит учесть:** Если нужен запас загадок разных видов, а не именно стихотворные шарады, у сборника «1243 загадки» подборка шире по формату.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.sharadsto&hl=ru)
+
+<a name="store-com-debia-rebusi99"></a>
+### 22. [99 Ребусов детям и родителям](../apps/store-com-debia-rebusi99.md)
+
+**Кому подойдёт:** Для совместных ребусов с разными символами
+
+**Чем выделяется:** Кроме картинок и букв, в заданиях указаны ноты, математические знаки и фигуры. Это дает ребенку и взрослому разные способы заметить подсказку и обсудить, как она превращается в слово.
+
+**Что стоит учесть:** Если нужен классический формат на русском с прямо заявленным офлайном, это указано у «100 Ребусов».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.rebusi99&hl=ru)
+
+<a name="store-com-debia-antonyms2"></a>
+### 23. [Антонимы 2: два слова](../apps/store-com-debia-antonyms2.md)
+
+**Кому подойдёт:** Для словарной игры на противоположности по фото
+
+**Чем выделяется:** По картинкам надо отыскать противоположные слова; заявлены 90 пар и пять словарей. Фотографии дают контекст, поэтому слово ищешь не по сухому определению, а через пару противоположных значений.
+
+**Что стоит учесть:** Связь здесь заранее задана: нужны антонимы. Для свободного поиска общего между четырьмя подсказками лучше взять «Ассоциации 2».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.antonyms2&hl=ru)
+
+<a name="store-com-debia-phrasa"></a>
+### 24. [Угадай пословицу по картинке](../apps/store-com-debia-phrasa.md)
+
+**Кому подойдёт:** Для угадывания русских пословиц по рисункам
+
+**Чем выделяется:** Подборка включает 75 пословиц и поговорок; ответ собирают из букв без интернета. Рисунок помогает вспомнить образ, а буквы — восстановить саму фразу.
+
+**Что стоит учесть:** Если хочется угадывать отдельные слова по таким же визуальным подсказкам, а не вспоминать целое выражение, проще начать с игры про эмодзи.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.phrasa&hl=ru)
+
+<a name="store-com-debia-emoji"></a>
+### 25. [Угадай слово по эмодзи](../apps/store-com-debia-emoji.md)
+
+**Кому подойдёт:** Для ребусов из смайликов в дороге
+
+**Чем выделяется:** Подсказка составлена из эмодзи, а ответ собирается из букв; интернет не нужен. Это удобный формат для небольшой паузы: сначала читаешь картинку, затем проверяешь догадку по буквам.
+
+**Что стоит учесть:** В отличие от «99 Ребусов», здесь заявлены смайлики, а не смесь нот, фигур и математических знаков.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.emoji&hl=ru)
+
+<a name="store-com-debia-combineword"></a>
+### 26. [Соедини слова — головоломка](../apps/store-com-debia-combineword.md)
+
+**Кому подойдёт:** Для задач на соединение двух частей
+
+**Чем выделяется:** Задание строится вокруг двух частей, из которых нужно получить новое слово; игра работает офлайн. Такой формат подходит, когда хочется проверять конкретное сочетание, а не перебирать весь набор букв.
+
+**Что стоит учесть:** Это не поиск всех возможных ответов внутри длинного слова; за таким заданием лучше идти в «Слово в слове».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.combineword&hl=ru)
+
+<a name="store-com-debia-sostavslovo3"></a>
+### 27. [Слово в слове: слова из букв](../apps/store-com-debia-sostavslovo3.md)
+
+**Кому подойдёт:** Для вдумчивого поиска всех слов в одном
+
+**Чем выделяется:** Цель формулируется как поиск всех слов внутри длинного исходника, и делать это можно офлайн. Это подход для тех, кому нравится добирать последние неочевидные ответы, а не переходить к следующему слову после первой находки.
+
+**Что стоит учесть:** Если нужна фиксированная длина исходника, выбирайте выпуск «10 букв»: его ограничение объявлено прямо.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.sostavslovo3&hl=ru)
+
+<a name="store-com-debia-sostavslovo2"></a>
+### 28. [Составь Слова+ из длинных слов](../apps/store-com-debia-sostavslovo2.md)
+
+**Кому подойдёт:** Для анаграмм с подсказками без сети
+
+**Чем выделяется:** Из одного исходного слова собирают другие; карточка отдельно обещает подсказки офлайн. Это полезно, если хочется продолжить задачу в дороге, даже когда свои варианты кончились.
+
+**Что стоит учесть:** Для выбора по объему проще ориентироваться на «Составь слова — игра из букв», где прямо заявлены 300 уровней.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.sostavslovo2&hl=ru)
+
+<a name="store-com-debia-sostavslovo4"></a>
+### 29. [Слова из слова — 10 букв](../apps/store-com-debia-sostavslovo4.md)
+
+**Кому подойдёт:** Для анаграмм с исходником ровно в десять букв на Android
+
+**Чем выделяется:** У каждого исходного слова заявлена длина в десять букв. Фиксированный размер помогает сравнивать задачи одного формата, а режим офлайн подходит для дороги.
+
+**Что стоит учесть:** Для iPhone в каталоге есть отдельная карточка «Слова из слова: 10 букв»; не стоит считать ее тем же набором заданий.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.sostavslovo4&hl=ru)
+
+<a name="store-698223593"></a>
+### 30. [Слова из 9 букв: Рейтинг](../apps/store-698223593.md)
+
+**Кому подойдёт:** Для «Наборщика» из девяти букв с рекордами на iPhone
+
+**Чем выделяется:** В основе классический «Наборщик» из девяти букв, а сайт издателя отдельно указывает рейтинг и рекорды. Это ориентир для тех, кому важно не только найти слово, но и сравнить результат.
+
+**Что стоит учесть:** Если хочется начинать с меньшего набора букв, на iPhone есть отдельный выпуск из семи.
+
+**Установить:** [App Store](https://apps.apple.com/ru/app/id698223593)
+
+<a name="store-793141180"></a>
+### 31. [Слово в слове: слова из 7 букв](../apps/store-793141180.md)
+
+**Кому подойдёт:** Для «Наборщика» из семи букв на iPhone
+
+**Чем выделяется:** Сайт издателя уточняет семибуквенный формат классической игры. По сравнению с исходником из девяти или десяти букв здесь меньше букв, между которыми нужно переключать внимание.
+
+**Что стоит учесть:** Если цель — следить за рекордами, у девятибуквенного выпуска рейтинг и рекорды заявлены явно.
+
+**Установить:** [App Store](https://apps.apple.com/ru/app/id793141180)
+
+<a name="store-892874252"></a>
+### 32. [Слова из слова: 10 букв](../apps/store-892874252.md)
+
+**Кому подойдёт:** Для классического набора из десяти букв на iPhone
+
+**Чем выделяется:** Название карточки App Store указывает десятибуквенный формат, а описание подтверждает игру с длинными словами. Это конкретный ориентир, если выбираете вариант «Наборщика» по длине исходника.
+
+**Что стоит учесть:** Описание этой карточки не уточняет режим офлайн, тогда как у Android-выпуска «10 букв» он заявлен прямо.
+
+**Установить:** [App Store](https://apps.apple.com/ru/app/id892874252)
+
+<a name="store-660172042"></a>
+### 33. [Загадки для детей с ответами](../apps/store-660172042.md)
+
+**Кому подойдёт:** Для детских загадок с ответами на iPhone
+
+**Чем выделяется:** Загадки с ответами подходят для игры вслух: взрослый читает вопрос, а ребенок пробует отгадать. Карточка ориентирует на детский формат, а сайт издателя также упоминает взрослых.
+
+**Что стоит учесть:** Размер набора в карточке не назван; если нужен заранее известный объем, у «1243 загадок» он заявлен прямо.
+
+**Установить:** [App Store](https://apps.apple.com/ru/app/id660172042)
+
+<a name="2015"></a>
+### 34. [Составь слова 2015](../apps/2015.md)
+
+**Кому подойдёт:** Для знакомства с отдельным выпуском «Составь слова» на iPhone
+
+**Чем выделяется:** Официальное описание связывает задания со знакомством ребенка с новыми словами и работой в уме. Эту карточку имеет смысл смотреть как отдельный выпуск для словесных упражнений, не как замену всей серии.
+
+**Что стоит учесть:** Если выбираете по конкретным возможностям, у основной игры прямо перечислены уровни, словарь и голосовой ввод, а здесь описание таких деталей не дает.
+
+**Установить:** [App Store](https://apps.apple.com/ru/app/id1044242873)
+
+<a name="4-resim-1-kelime"></a>
+### 35. [4 Resim 1 Kelime](../apps/4-resim-1-kelime.md)
+
+**Кому подойдёт:** Угадывать турецкое слово по четырём изображениям
+
+**Чем выделяется:** Нужно заметить, что объединяет четыре фотографии, и выразить это одним словом. Такой формат подходит тем, кто хочет потренировать турецкие словесные ассоциации.
+
+**Что стоит учесть:** Если хочется искать именно пары противоположностей и переключать языки, лучше «Антонимы».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.fourresim1kelime&hl=ru)
+
+## Как выбрать под конкретную задачу
+
+- [Словесные игры на русском: на скорость, на логику или без спешки](../guides/word-puzzles-ru.md)

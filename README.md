@@ -1,42 +1,58 @@
-# DeBIA Apps — официальный каталог приложений
+# Игры и приложения DeBIA
 
-Игры и приложения DeBIA: что в них делать, кому они подходят и где их установить. Ссылки ведут напрямую в официальные магазины.
+Во что сыграть в дороге, что открыть за одним столом и какое приложение поможет с конкретным делом. В каждом рейтинге объясняем, чем выделяется каждая позиция, кому она подойдёт и где её скачать.
 
-## Подборки DeBIA: что выбрать под разные задачи
+## Быстрый выбор
 
-| Если хочется… | Что попробовать | Почему |
+| Хочется | Попробуй | Почему |
 |---|---|---|
-| Играть в падел 2×2 и самому выбирать удары | [Padel 99: 3D Tennis Game](apps/padel-99.md) | Парные матчи по паделу с отскоками от стекла, тренировками и карьерой игрока. |
-| Строить корты и управлять падел-клубом | [Padel Club Tycoon: Idle Game](apps/padel-club-tycoon.md) | Строй и улучшай корты, развивай клуб и расширяй сеть. Аркадные мини-игры дополняют менеджмент. |
-| Играть в дурака без интернета | [Дурак Офлайн](apps/durak-offline.md) | Подкидной и переводной дурак против ботов. Можно начать партию без ожидания других игроков. |
-| Составлять русские слова из падающих букв | [Буквопад — слова из букв](apps/bukvopad.md) | Словесная головоломка: составляй слова из падающих букв на игровом поле. |
+| Сыграть в падел 2×2 | [Padel 99](apps/padel-99.md) | Сам ведёшь розыгрыш, играешь от стекла и развиваешь карьеру. |
+| Построить свой падел-клуб | [Padel Club Tycoon](apps/padel-club-tycoon.md) | Строишь корты, развиваешь клуб и расширяешь сеть. |
+| Разговорить компанию друзей | [Игры для компании](categories/party.md) | Быстрые слова и жесты или скрытые роли на вечер. |
+| Отдохнуть за головоломкой | [Головоломки без гонки](guides/calm-puzzles.md) | Переливание воды, сортировка гаек или спокойное судоку. |
+| Отправить документы с телефона | [PDF, фото и видео](guides/phone-documents.md) | Выбери инструмент по результату: PDF, чистая галерея или меньший файл. |
 
-**Подборки:** [Две игры про падел: играть или управлять?](guides/padel-play-or-manage.md) · [Словесные игры на русском: какие выбрать?](guides/word-puzzles-ru.md) · [Игры для компании: слова, жесты или скрытые роли?](guides/party-games-ru.md)
+## Рейтинги по категориям
 
-**Данные:** [catalog.json](catalog.json) · [критерии каталога](METHOD.md). В текущей выгрузке 169 карточек. Проверенная ссылка не означает доступность во всех странах.
+### Игры
 
-[Приложения в HUAWEI AppGallery](stores/appgallery.md) — 46 подтверждённых ссылок.
+- [Игры для компании](categories/party.md) · 10
+- [Словесные игры](categories/word-puzzle.md) · 35
+- [Головоломки](categories/puzzle.md) · 17
+- [Карточные и настольные игры](categories/cards.md) · 10
+- [Викторины](categories/trivia.md) · 14
+- [Спорт и тренировки](categories/sports.md) · 4
+- [Управление и симуляторы](categories/management.md) · 1
+- [Аркады и экшен](categories/arcade.md) · 7
+- [Музыкальные игры](categories/music.md) · 3
+- [Другие игры](categories/games.md) · 1
 
-## Категории
+### Приложения
 
-- [Игры для компании](categories/party.md) — 9
-- [Викторины](categories/trivia.md) — 13
-- [Музыкальные игры](categories/music.md) — 3
-- [Здоровье и привычки](categories/health.md) — 6
-- [Финансы и расчёты](categories/finance.md) — 13
-- [Аркады и экшен](categories/arcade.md) — 7
-- [Спорт](categories/sports.md) — 4
-- [Управление и симуляторы](categories/management.md) — 1
-- [Карточные и настольные игры](categories/cards.md) — 10
-- [Слова и загадки](categories/word-puzzle.md) — 33
-- [Головоломки](categories/puzzle.md) — 17
-- [Повседневные инструменты](categories/tools.md) — 32
-- [Обучение](categories/learning.md) — 12
-- [Другие игры](categories/games.md) — 1
-- [Другие приложения](categories/other.md) — 8
+- [Повседневные инструменты](categories/tools.md) · 27
+- [Обучение](categories/learning.md) · 11
+- [Финансы и расчёты](categories/finance.md) · 14
+- [Здоровье и привычки](categories/health.md) · 10
+- [Узкие приложения и игры](categories/other.md) · 5
 
-[Получить JSON без страницы GitHub](https://raw.githubusercontent.com/unlying/debia-apps/main/catalog.json) · [Схема JSON](catalog.schema.json).
+## Подборки по задачам
 
-## English
+### Во что поиграть
 
-Official DeBIA studio catalog: factual use cases and direct store links. [Padel 99](apps/padel-99.md) is for playing 3D doubles. [Padel Club Tycoon](apps/padel-club-tycoon.md) is for building courts and managing a club.
+- [Игры про падел: выйти на корт или построить клуб?](guides/padel-play-or-manage.md)
+- [Словесные игры на русском: на скорость, на логику или без спешки](guides/word-puzzles-ru.md)
+- [Что сыграть с друзьями: объяснять слова, показывать жесты или скрывать роль](guides/party-games-ru.md)
+- [Пасьянсы офлайн: «Косынка», «Паук» или «Пирамида»?](guides/offline-solitaire.md)
+- [Спокойные головоломки без гонки за временем](guides/calm-puzzles.md)
+- [Фото-викторины: города, животные и предметы крупным планом](guides/photo-quizzes.md)
+- [Что сыграть вдвоём: нарды, мини-игры или освоение шахматной тактики](guides/games-two-people.md)
+
+### Что установить под задачу
+
+- [Бумаги, фотографии и большие видео: три разные задачи для телефона](guides/phone-documents.md)
+- [Что выбрать для языковой практики: слова, фразы или ошибки](guides/language-study.md)
+- [Домашняя тренировка: план, интервалы или дневник](guides/training-log-or-timer.md)
+- [Деньги в быту: разделить общий чек или сравнить варианты расчёта](guides/split-expenses-or-compare.md)
+- [Ремонт: посчитать материалы, выбрать смесь и не потерять задачи](guides/repair-materials.md)
+
+[Приложения в HUAWEI AppGallery](stores/appgallery.md) · [Машиночитаемые данные](DATA.md)

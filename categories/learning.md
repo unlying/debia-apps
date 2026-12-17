@@ -1,16 +1,151 @@
-# Обучение — DeBIA
+# Обучение — рейтинг DeBIA
 
-Подборка DeBIA в алфавитном порядке.
+Чтобы выучить тему, нужны упражнения и разбор ошибок, а чтобы быстро себя проверить — короткий тест. Для конкретного экзамена начни с профильного тренажёра.
 
-- [3000 английских слов](../apps/3000.md) — Слова и формы с переводом, карточки, тесты и письмо. Обучение офлайн. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.eng3000words&hl=ru)
-- [Билеты ПДД 2026–2027: экзамен](../apps/20262027.md) — 40 билетов и 800 вопросов ПДД РФ: экзамен, темы, марафон и разбор ошибок офлайн. [Google Play](https://play.google.com/store/apps/details?id=com.debia.pdd2017&hl=ru) · [App Store](https://apps.apple.com/ru/app/id1161735204)
-- [Будильник Про: Утро и Сон](../apps/store-ru-debia-smartalarm.md) — Умный офлайн-будильник с заданиями: математика, тряска, память и QR в ванной! [Google Play](https://play.google.com/store/apps/details?id=ru.debia.smartalarm&hl=ru) · [RuStore](https://www.rustore.ru/catalog/app/ru.debia.smartalarm)
-- [Быстрый счёт - математика](../apps/store-com-debia-cifrogad.md) — Быстрый счёт это игра, где необходимо за 1 минуту решить математические примеры [Google Play](https://play.google.com/store/apps/details?id=com.debia.cifrogad&hl=ru)
-- [ЕГЭ 2027: Русский тренажёр](../apps/store-ru-debia-egetrainer.md) — 550 заданий ЕГЭ по русскому: ударения, запятые, паронимы, орфография. Офлайн. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.egetrainer&hl=ru)
-- [Налоговый вычет 2026–2027](../apps/store-ru-debia-taxdeductioncalc.md) — Калькулятор 3-НДФЛ (13%): жильё, лечение, обучение, дети и ИИС. Офлайн. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.taxdeductioncalc&hl=ru)
-- [Орфограф: тест на грамотность](../apps/store-com-debia-grallionair.md) — Проверьте знание орфографии и русского языка! Викторина и подготовка к ЕГЭ. [Google Play](https://play.google.com/store/apps/details?id=com.debia.grallionair&hl=ru) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C119854149)
-- [Прописи для детей: буквы](../apps/store-ru-debia-tracingletters.md) — Обводите русские буквы, цифры, слоги и слова. Звёзды и занятия без покупок. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.tracingletters&hl=ru)
-- [Русский язык - тест](../apps/store-com-debia-grallionair2.md) — Проверь свои знания русского языка в быстром тесте [Google Play](https://play.google.com/store/apps/details?id=com.debia.grallionair2&hl=ru)
-- [Таблица умножения для всех](../apps/store-ru-debia-multiplicationtrainer.md) — Учим умножение спокойно: таблица, 10 примеров, экзамен и повторение ошибок. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.multiplicationtrainer&hl=ru)
-- [Татарский для начинающих](../apps/store-ru-debia-tatarbasics.md) — 500 слов, 100 фраз, карточки с повторами и разговорник без интернета. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.tatarbasics&hl=ru) · [RuStore](https://www.rustore.ru/catalog/app/ru.debia.tatarbasics) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C119921271)
-- [Ударения в словах: тест ЕГЭ](../apps/store-com-debia-udarenie.md) — Тренажёр правильных ударений в русском языке для ЕГЭ и грамотной речи офлайн! [Google Play](https://play.google.com/store/apps/details?id=com.debia.udarenie&hl=ru) · [App Store](https://apps.apple.com/ru/app/id924025914)
+**Как расставили места:** Чёткость учебной цели, способы практики, повторение материала и возможность разобрать ошибки.
+
+**С чего начать:** [3000 английских слов](../apps/3000.md) · [Билеты ПДД 2026–2027: экзамен](../apps/20262027.md) · [ЕГЭ 2027: Русский тренажёр](../apps/store-ru-debia-egetrainer.md).
+
+<details>
+<summary>Перейти к позиции</summary>
+
+- [1. 3000 английских слов](#3000)
+- [2. Билеты ПДД 2026–2027: экзамен](#20262027)
+- [3. ЕГЭ 2027: Русский тренажёр](#store-ru-debia-egetrainer)
+- [4. Татарский для начинающих](#store-ru-debia-tatarbasics)
+- [5. Таблица умножения для всех](#store-ru-debia-multiplicationtrainer)
+- [6. Прописи для детей: буквы](#store-ru-debia-tracingletters)
+- [7. Ударения в словах: тест ЕГЭ](#store-com-debia-udarenie)
+- [8. Орфограф: тест на грамотность](#store-com-debia-grallionair)
+- [9. Быстрый счёт - математика](#store-com-debia-cifrogad)
+- [10. Русский язык - тест](#store-com-debia-grallionair2)
+- [11. ПДД 2016 Экзамен + Билеты + Штрафы](#2016)
+
+</details>
+
+## Места и отличия
+
+<a name="3000"></a>
+### 1. [3000 английских слов](../apps/3000.md)
+
+**Кому подойдёт:** Учить английские слова и вспоминать их на письме
+
+**Чем выделяется:** В приложении есть слова и формы с переводом, карточки с интервальным повторением, тесты и письмо. Можно проверить себя не только на узнавание слова, но и на его написание.
+
+**Что стоит учесть:** Сильная сторона — лексика: разговорная практика не заявлена.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.eng3000words&hl=ru)
+
+<a name="20262027"></a>
+### 2. [Билеты ПДД 2026–2027: экзамен](../apps/20262027.md)
+
+**Кому подойдёт:** Готовиться к теории ПДД и возвращаться к ошибкам
+
+**Чем выделяется:** Есть 40 билетов, 800 вопросов, режимы экзамена, тем и марафона, а также офлайн-разбор ошибок. Можно сначала закрыть одну слабую тему, затем проверить себя целым билетом.
+
+**Что стоит учесть:** Это тренировка теории, не вождения; дорожные штрафы удобнее искать в отдельном справочнике.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.pdd2017&hl=ru) · [App Store](https://apps.apple.com/ru/app/id1161735204)
+
+<a name="store-ru-debia-egetrainer"></a>
+### 3. [ЕГЭ 2027: Русский тренажёр](../apps/store-ru-debia-egetrainer.md)
+
+**Кому подойдёт:** Отрабатывать сразу несколько тем по русскому для ЕГЭ
+
+**Чем выделяется:** 550 заданий охватывают ударения, пунктуацию, паронимы и орфографию. Подходит для чередования тем без интернета.
+
+**Что стоит учесть:** Если мешают только ошибки в ударениях, в отдельном тренажёре не придётся переключаться с других тем.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.egetrainer&hl=ru)
+
+<a name="store-ru-debia-tatarbasics"></a>
+### 4. [Татарский для начинающих](../apps/store-ru-debia-tatarbasics.md)
+
+**Кому подойдёт:** Освоить первые татарские слова и фразы
+
+**Чем выделяется:** 500 слов и 100 фраз дополнены карточками с повторами и офлайн-разговорником. Можно сначала закрепить слово, а потом найти готовую фразу для ситуации.
+
+**Что стоит учесть:** Формат начальный: заявлены слова и фразы, а не систематический курс грамматики.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.tatarbasics&hl=ru) · [RuStore](https://www.rustore.ru/catalog/app/ru.debia.tatarbasics) · [AppGallery](https://appgallery.huawei.com/app/C119921271)
+
+<a name="store-ru-debia-multiplicationtrainer"></a>
+### 5. [Таблица умножения для всех](../apps/store-ru-debia-multiplicationtrainer.md)
+
+**Кому подойдёт:** Закрепить таблицу умножения и повторять ошибки
+
+**Чем выделяется:** Есть сама таблица, короткая серия из десяти примеров, экзамен и повторение ошибок. Удобно не проходить заново всё, когда западают несколько примеров.
+
+**Что стоит учесть:** Для тренировки скорости на время лучше «Быстрый счёт», где раунд ограничен минутой.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.multiplicationtrainer&hl=ru)
+
+<a name="store-ru-debia-tracingletters"></a>
+### 6. [Прописи для детей: буквы](../apps/store-ru-debia-tracingletters.md)
+
+**Кому подойдёт:** Учить ребёнка обводить буквы и цифры
+
+**Чем выделяется:** Ребёнок обводит русские буквы, цифры, слоги и слова; за занятия предусмотрены звёзды. Можно переходить от отдельного знака к сочетаниям.
+
+**Что стоит учесть:** Обводка тренирует движение по образцу, а не самостоятельное письмо на бумаге.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.tracingletters&hl=ru)
+
+<a name="store-com-debia-udarenie"></a>
+### 7. [Ударения в словах: тест ЕГЭ](../apps/store-com-debia-udarenie.md)
+
+**Кому подойдёт:** Тренировать ударения отдельно от других заданий
+
+**Чем выделяется:** Тест сосредоточен на правильных ударениях в русских словах и работает офлайн. Подходит для целевого повтора перед ЕГЭ или для грамотной речи.
+
+**Что стоит учесть:** Запятые и паронимы удобнее тренировать в «ЕГЭ 2027: Русский тренажёр»: здесь фокус только на ударениях.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.udarenie&hl=ru) · [App Store](https://apps.apple.com/ru/app/id924025914)
+
+<a name="store-com-debia-grallionair"></a>
+### 8. [Орфограф: тест на грамотность](../apps/store-com-debia-grallionair.md)
+
+**Кому подойдёт:** Проверить орфографию в формате викторины
+
+**Чем выделяется:** «Орфограф» предлагает проверять знание русского языка через вопросы, с акцентом на орфографию. Это подходящий формат, когда хочется именно теста на грамотность.
+
+**Что стоит учесть:** У «ЕГЭ 2027» отдельно перечислены темы и объём заданий; карточка «Орфографа» такого разбиения не даёт.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.grallionair&hl=ru) · [AppGallery](https://appgallery.huawei.com/app/C119854149)
+
+<a name="store-com-debia-cifrogad"></a>
+### 9. [Быстрый счёт - математика](../apps/store-com-debia-cifrogad.md)
+
+**Кому подойдёт:** Ускорить устный счёт за минуту
+
+**Чем выделяется:** Минутный формат позволяет выделить на примеры один короткий раунд. Ограничение времени делает акцент на скорости решения.
+
+**Что стоит учесть:** Если цель — спокойно выучить именно умножение и вернуться к ошибкам, удобнее «Таблица умножения для всех».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.cifrogad&hl=ru)
+
+<a name="store-com-debia-grallionair2"></a>
+### 10. [Русский язык - тест](../apps/store-com-debia-grallionair2.md)
+
+**Кому подойдёт:** Быстро проверить себя по русскому языку
+
+**Чем выделяется:** Карточка обещает быстрый тест, а не курс. Это вариант для короткой самопроверки без заранее выбранного раздела.
+
+**Что стоит учесть:** Для точечной тренировки лучше конкретный инструмент: «Орфограф» выделяет орфографию, а «Ударения в словах» — ударения.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.grallionair2&hl=ru)
+
+<a name="2016"></a>
+### 11. [ПДД 2016 Экзамен + Билеты + Штрафы](../apps/2016.md)
+
+**Кому подойдёт:** Посмотреть, как выглядели билеты ПДД 2015–2016 годов
+
+**Чем выделяется:** Онлайн-режим экзамена относится к историческому набору вопросов; в карточке указаны изменения на 1 июля 2015 года.
+
+**Что стоит учесть:** Для нынешней подготовки выбирайте «Билеты ПДД 2026–2027», а для штрафов открывайте отдельный справочник.
+
+**Установить:** [App Store](https://apps.apple.com/ru/app/id958071699)
+
+## Как выбрать под конкретную задачу
+
+- [Что выбрать для языковой практики: слова, фразы или ошибки](../guides/language-study.md)

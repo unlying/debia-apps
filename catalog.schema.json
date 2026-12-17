@@ -69,9 +69,32 @@
                 }
               }
             }
+          },
+          "editorialPosition": {
+            "type": "object",
+            "required": [
+              "category",
+              "rank",
+              "page"
+            ],
+            "properties": {
+              "category": {
+                "type": "string"
+              },
+              "rank": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "page": {
+                "type": "string"
+              }
+            }
           }
         }
       }
+    },
+    "editorialRankings": {
+      "type": "string"
     }
   }
 }

@@ -1,13 +1,140 @@
-# Игры для компании — DeBIA
+# Игры для компании — рейтинг DeBIA
 
-Подборка DeBIA в алфавитном порядке.
+Начни с игры, правила которой все поймут за минуту. Когда компания разговорится, можно перейти к скрытым ролям, командной тактике или длинному обсуждению.
 
-- [Pick & Play: игры и выбор](../apps/pick-play.md) — Случайный выбор, команды, пары, кубики и колесо фортуны. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.pickplay&hl=ru)
-- [Бункер: Игра для компании](../apps/store-ru-debia-bunker.md) — Настольная игра про апокалипсис на 4–14 друзей без интернета! 18 катастроф. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.bunker&hl=ru) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C120015589)
-- [Крокодил: Игра для компании](../apps/store-ru-debia-krokodil.md) — Пантомима и жесты без интернета! Режим «На лбу», 2200+ слов и Новый год 2027 [Google Play](https://play.google.com/store/apps/details?id=ru.debia.krokodil&hl=ru) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C119964865)
-- [Мафия: Ведущий и роли офлайн](../apps/store-ru-debia-mafia.md) — Помощник ведущего и раздача 12 ролей для компании 5–20 человек без интернета. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.mafia&hl=ru) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C120015791)
-- [Правда или Действие: 18+ Игры](../apps/store-ru-debia-truthordare.md) — Бутылочка, 1200+ заданий, Новогодний 2027 и режим для пар — 100% офлайн! [Google Play](https://play.google.com/store/apps/details?id=ru.debia.truthordare&hl=ru) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C119964573)
-- [Скажи иначе: Слова на время](../apps/store-ru-debia-alias.md) — Объясняй слова без сети! 5000+ слов, Новогодняя 2027, режим Табу и тай-брейк. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.alias&hl=ru)
-- [Тайный Санта: Жеребьёвка 2027](../apps/store-ru-debia-secretsanta.md) — Тайный Санта онлайн по коду и офлайн без регистрации! Вишлисты и 300+ идей. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.secretsanta&hl=ru) · [App Store](https://apps.apple.com/ru/app/id6839948468) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C120015907)
-- [Угадай кто? Пати-игра](../apps/store-com-debia-guesswho.md) — Телефон ко лбу! Друзья объясняют слова. 18 колод, 20 языков, оффлайн. [Google Play](https://play.google.com/store/apps/details?id=com.debia.guesswho&hl=ru) · [App Store](https://apps.apple.com/ru/app/id6786633995)
-- [Шпион: Игра для компании](../apps/store-ru-debia-spyfall.md) — Найди шпиона без сети! 140+ локаций РФ и Новый год 2027, ролики, Хаос-режим. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.spyfall&hl=ru) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C119965189)
+**Как расставили места:** Насколько легко объяснить правила и начать, в чём участвует компания и нужен ли отдельный ведущий.
+
+**С чего начать:** [Крокодил: Игра для компании](../apps/store-ru-debia-krokodil.md) · [Скажи иначе: Слова на время](../apps/store-ru-debia-alias.md) · [Угадай кто? Пати-игра](../apps/store-com-debia-guesswho.md).
+
+<details>
+<summary>Перейти к позиции</summary>
+
+- [1. Крокодил: Игра для компании](#store-ru-debia-krokodil)
+- [2. Скажи иначе: Слова на время](#store-ru-debia-alias)
+- [3. Угадай кто? Пати-игра](#store-com-debia-guesswho)
+- [4. Игры 2–4: 50 мини-игр офлайн](#24-50)
+- [5. Шпион: Игра для компании](#store-ru-debia-spyfall)
+- [6. Мафия: Ведущий и роли офлайн](#store-ru-debia-mafia)
+- [7. Бункер: Игра для компании](#store-ru-debia-bunker)
+- [8. Правда или Действие: 18+ Игры](#store-ru-debia-truthordare)
+- [9. Pick & Play: игры и выбор](#pick-play)
+- [10. Тайный Санта: Жеребьёвка 2027](#store-ru-debia-secretsanta)
+
+</details>
+
+## Места и отличия
+
+<a name="store-ru-debia-krokodil"></a>
+### 1. [Крокодил: Игра для компании](../apps/store-ru-debia-krokodil.md)
+
+**Кому подойдёт:** Размяться жестами на встрече
+
+**Чем выделяется:** Пантомима позволяет играть без словесных подсказок, а режим «На лбу» даёт другой способ угадывать в той же компании.
+
+**Что стоит учесть:** Если хочется объяснять словами на время, лучше «Скажи иначе».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.krokodil&hl=ru) · [AppGallery](https://appgallery.huawei.com/app/C119964865)
+
+<a name="store-ru-debia-alias"></a>
+### 2. [Скажи иначе: Слова на время](../apps/store-ru-debia-alias.md)
+
+**Кому подойдёт:** Устроить командное объяснение слов на время
+
+**Чем выделяется:** Подборка слов, режим «Табу» и тай-брейк подходят для вечера, где хочется менять правила между раундами и разыгрывать ничью.
+
+**Что стоит учесть:** В «Крокодиле» можно обойтись жестами; здесь суть в словесных объяснениях.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.alias&hl=ru)
+
+<a name="store-com-debia-guesswho"></a>
+### 3. [Угадай кто? Пати-игра](../apps/store-com-debia-guesswho.md)
+
+**Кому подойдёт:** Угадывать слово с телефоном у лба
+
+**Чем выделяется:** Друзья объясняют слово игроку, который его не видит. Выбор из 18 колод и 20 языков помогает подобрать задания под компанию.
+
+**Что стоит учесть:** Для игры только жестами есть отдельный формат «Крокодил».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.guesswho&hl=ru) · [App Store](https://apps.apple.com/ru/app/id6786633995)
+
+<a name="24-50"></a>
+### 4. [Игры 2–4: 50 мини-игр офлайн](../apps/24-50.md)
+
+**Кому подойдёт:** По очереди пробовать мини-игры на одном экране
+
+**Чем выделяется:** В подборке заявлены 50 игр для двух, трёх или четырёх игроков, боты и шесть турниров. Можно сменить формат, не переходя в другое приложение.
+
+**Что стоит учесть:** Если участников больше четырёх, у вариантов для компании вроде «Бункера» охват по числу игроков шире.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.twoplayers&hl=ru) · [AppGallery](https://appgallery.huawei.com/app/C120016195)
+
+<a name="store-ru-debia-spyfall"></a>
+### 5. [Шпион: Игра для компании](../apps/store-ru-debia-spyfall.md)
+
+**Кому подойдёт:** Вычислять шпиона по ответам
+
+**Чем выделяется:** Локации дают тему для вопросов: своим нужно показать, что они в курсе, но не выдать место шпиону. В подборке указано более 140 российских локаций.
+
+**Что стоит учесть:** Если нужны разные скрытые роли и ведущий, выбирайте «Мафию»; здесь игра строится вокруг общей локации.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.spyfall&hl=ru) · [AppGallery](https://appgallery.huawei.com/app/C119965189)
+
+<a name="store-ru-debia-mafia"></a>
+### 6. [Мафия: Ведущий и роли офлайн](../apps/store-ru-debia-mafia.md)
+
+**Кому подойдёт:** Провести «Мафию» с ведущим
+
+**Чем выделяется:** Приложение помогает ведущему и раздаёт 12 ролей. Это полезно, когда за столом несколько игроков и нужно организовать партию без сети.
+
+**Что стоит учесть:** Как помощник ведущего, это другой формат, чем «Угадай кто?», где достаточно объяснять слова.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.mafia&hl=ru) · [AppGallery](https://appgallery.huawei.com/app/C120015791)
+
+<a name="store-ru-debia-bunker"></a>
+### 7. [Бункер: Игра для компании](../apps/store-ru-debia-bunker.md)
+
+**Кому подойдёт:** Поспорить о выживании после катастрофы
+
+**Чем выделяется:** В описании указаны 18 катастроф и состав от 4 до 14 человек. Катастрофа даёт общий контекст для спора о том, чьи аргументы убедительнее.
+
+**Что стоит учесть:** Для компании, которая хочет угадывать по подсказкам, а не спорить, лучше «Шпион» или «Скажи иначе».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.bunker&hl=ru) · [AppGallery](https://appgallery.huawei.com/app/C120015589)
+
+<a name="store-ru-debia-truthordare"></a>
+### 8. [Правда или Действие: 18+ Игры](../apps/store-ru-debia-truthordare.md)
+
+**Кому подойдёт:** Играть вдвоём или с компанией взрослых
+
+**Чем выделяется:** «Бутылочка» помогает определить, чей ход, а режим для пар даёт отдельный сценарий для двоих. Задания доступны офлайн.
+
+**Что стоит учесть:** Приложение маркировано 18+; для разновозрастной компании вместо него подойдут словесные игры из списка.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.truthordare&hl=ru) · [AppGallery](https://appgallery.huawei.com/app/C119964573)
+
+<a name="pick-play"></a>
+### 9. [Pick & Play: игры и выбор](../apps/pick-play.md)
+
+**Кому подойдёт:** Быстро разделиться на команды и выбрать ход
+
+**Чем выделяется:** Случайный выбор, пары, кубики и колесо закрывают разные организационные задачи перед игрой.
+
+**Что стоит учесть:** Это помощник для выбора, а не готовая партия с заданиями, как «Скажи иначе».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.pickplay&hl=ru)
+
+<a name="store-ru-debia-secretsanta"></a>
+### 10. [Тайный Санта: Жеребьёвка 2027](../apps/store-ru-debia-secretsanta.md)
+
+**Кому подойдёт:** Распределить получателей подарков
+
+**Чем выделяется:** Жеребьёвку можно провести удалённо по коду или офлайн без регистрации. Вишлисты помогают перейти от распределения к выбору подарка.
+
+**Что стоит учесть:** Для обычного вечера не заменяет игру: жеребьёвка нужна именно для обмена подарками.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.secretsanta&hl=ru) · [App Store](https://apps.apple.com/ru/app/id6839948468) · [AppGallery](https://appgallery.huawei.com/app/C120015907)
+
+## Как выбрать под конкретную задачу
+
+- [Что сыграть с друзьями: объяснять слова, показывать жесты или скрывать роль](../guides/party-games-ru.md)
+- [Что сыграть вдвоём: нарды, мини-игры или освоение шахматной тактики](../guides/games-two-people.md)

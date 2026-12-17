@@ -29,7 +29,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/padel99"
+      "officialPage": "https://debia.ru/games/padel99",
+      "editorialPosition": {
+        "category": "sports",
+        "rank": 1,
+        "page": "categories/sports.md#padel-99"
+      }
     },
     {
       "slug": "padel-club-tycoon",
@@ -71,7 +76,12 @@
           "verificationSource": "https://debia.ru/games/padelclubtycoon"
         }
       ],
-      "officialPage": "https://debia.ru/games/padelclubtycoon"
+      "officialPage": "https://debia.ru/games/padelclubtycoon",
+      "editorialPosition": {
+        "category": "management",
+        "rank": 1,
+        "page": "categories/management.md#padel-club-tycoon"
+      }
     },
     {
       "slug": "durak-offline",
@@ -96,7 +106,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/durak"
+      "officialPage": "https://debia.ru/games/durak",
+      "editorialPosition": {
+        "category": "cards",
+        "rank": 1,
+        "page": "categories/cards.md#durak-offline"
+      }
     },
     {
       "slug": "bukvopad",
@@ -137,7 +152,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/bukvopad"
+      "officialPage": "https://debia.ru/games/bukvopad",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 3,
+        "page": "categories/word-puzzle.md#bukvopad"
+      }
     },
     {
       "slug": "store-ru-debia-pushups100",
@@ -158,7 +178,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/pushups100"
+      "officialPage": "https://debia.ru/games/pushups100",
+      "editorialPosition": {
+        "category": "sports",
+        "rank": 2,
+        "page": "categories/sports.md#store-ru-debia-pushups100"
+      }
     },
     {
       "slug": "store-com-debia-rebusisto",
@@ -203,7 +228,12 @@
           "verificationSource": "https://debia.ru/games/100-rebuses"
         }
       ],
-      "officialPage": "https://debia.ru/games/100-rebuses"
+      "officialPage": "https://debia.ru/games/100-rebuses",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 8,
+        "page": "categories/word-puzzle.md#store-com-debia-rebusisto"
+      }
     },
     {
       "slug": "store-com-debia-sharadsto",
@@ -224,7 +254,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/sharadsto"
+      "officialPage": "https://debia.ru/games/sharadsto",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 21,
+        "page": "categories/word-puzzle.md#store-com-debia-sharadsto"
+      }
     },
     {
       "slug": "1243",
@@ -253,7 +288,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/zagadkisto2"
+      "officialPage": "https://debia.ru/games/zagadkisto2",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 12,
+        "page": "categories/word-puzzle.md#1243"
+      }
     },
     {
       "slug": "2048",
@@ -274,7 +314,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/game2048"
+      "officialPage": "https://debia.ru/games/game2048",
+      "editorialPosition": {
+        "category": "puzzle",
+        "rank": 16,
+        "page": "categories/puzzle.md#2048"
+      }
     },
     {
       "slug": "store-ru-debia-game2048",
@@ -295,7 +340,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/2048-golovolomka"
+      "officialPage": "https://debia.ru/games/2048-golovolomka",
+      "editorialPosition": {
+        "category": "puzzle",
+        "rank": 2,
+        "page": "categories/puzzle.md#store-ru-debia-game2048"
+      }
     },
     {
       "slug": "3000",
@@ -316,12 +366,17 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/eng3000words"
+      "officialPage": "https://debia.ru/games/eng3000words",
+      "editorialPosition": {
+        "category": "learning",
+        "rank": 1,
+        "page": "categories/learning.md#3000"
+      }
     },
     {
       "slug": "4-resim-1-kelime",
       "name": "4 Resim 1 Kelime",
-      "category": "other",
+      "category": "word-puzzle",
       "summary": {
         "ru": "Готовы ли вы узнать, что такое слово?"
       },
@@ -337,12 +392,17 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/4-resim-1-kelime"
+      "officialPage": "https://debia.ru/games/4-resim-1-kelime",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 35,
+        "page": "categories/word-puzzle.md#4-resim-1-kelime"
+      }
     },
     {
       "slug": "4-sport-1",
       "name": "4 Sport Фото 1 слово",
-      "category": "sports",
+      "category": "trivia",
       "summary": {
         "ru": "Новой 4 Sport Foto 1 Слову"
       },
@@ -358,7 +418,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/foursportpics1word"
+      "officialPage": "https://debia.ru/games/foursportpics1word",
+      "editorialPosition": {
+        "category": "trivia",
+        "rank": 9,
+        "page": "categories/trivia.md#4-sport-1"
+      }
     },
     {
       "slug": "4-zdjecie-1-sowo",
@@ -379,7 +444,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/4-zdjecie-1-sowo"
+      "officialPage": "https://debia.ru/games/4-zdjecie-1-sowo",
+      "editorialPosition": {
+        "category": "puzzle",
+        "rank": 15,
+        "page": "categories/puzzle.md#4-zdjecie-1-sowo"
+      }
     },
     {
       "slug": "store-com-debia-fiftycolors",
@@ -400,7 +470,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/fiftycolors"
+      "officialPage": "https://debia.ru/games/fiftycolors",
+      "editorialPosition": {
+        "category": "puzzle",
+        "rank": 14,
+        "page": "categories/puzzle.md#store-com-debia-fiftycolors"
+      }
     },
     {
       "slug": "store-com-debia-rebusi99",
@@ -421,7 +496,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/rebusi99"
+      "officialPage": "https://debia.ru/games/rebusi99",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 22,
+        "page": "categories/word-puzzle.md#store-com-debia-rebusi99"
+      }
     },
     {
       "slug": "clash-of-lines",
@@ -442,7 +522,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/clashoflines"
+      "officialPage": "https://debia.ru/games/clashoflines",
+      "editorialPosition": {
+        "category": "arcade",
+        "rank": 5,
+        "page": "categories/arcade.md#clash-of-lines"
+      }
     },
     {
       "slug": "converter-pro-currency-units",
@@ -462,7 +547,12 @@
           "checkedAt": "2026-12-17",
           "checkedMarket": "RU"
         }
-      ]
+      ],
+      "editorialPosition": {
+        "category": "finance",
+        "rank": 2,
+        "page": "categories/finance.md#converter-pro-currency-units"
+      }
     },
     {
       "slug": "crazy-fish-tank",
@@ -491,12 +581,17 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/aquarium"
+      "officialPage": "https://debia.ru/games/aquarium",
+      "editorialPosition": {
+        "category": "arcade",
+        "rank": 4,
+        "page": "categories/arcade.md#crazy-fish-tank"
+      }
     },
     {
       "slug": "cyclecare-offline",
       "name": "CycleCare Offline",
-      "category": "tools",
+      "category": "health",
       "summary": {
         "ru": "Приложение для отслеживания менструального цикла с календарем, прогнозами, дневником симптомов и надежным резервным копированием."
       },
@@ -511,7 +606,12 @@
           "checkedAt": "2026-12-17",
           "checkedMarket": "RU"
         }
-      ]
+      ],
+      "editorialPosition": {
+        "category": "health",
+        "rank": 2,
+        "page": "categories/health.md#cyclecare-offline"
+      }
     },
     {
       "slug": "flappy-2048",
@@ -540,7 +640,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/flappy2048"
+      "officialPage": "https://debia.ru/games/flappy2048",
+      "editorialPosition": {
+        "category": "puzzle",
+        "rank": 17,
+        "page": "categories/puzzle.md#flappy-2048"
+      }
     },
     {
       "slug": "flippy-cube",
@@ -569,7 +674,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/flippycube"
+      "officialPage": "https://debia.ru/games/flippycube",
+      "editorialPosition": {
+        "category": "arcade",
+        "rank": 2,
+        "page": "categories/arcade.md#flippy-cube"
+      }
     },
     {
       "slug": "focusgarden-pomodoro",
@@ -590,7 +700,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/focusgarden"
+      "officialPage": "https://debia.ru/games/focusgarden",
+      "editorialPosition": {
+        "category": "tools",
+        "rank": 14,
+        "page": "categories/tools.md#focusgarden-pomodoro"
+      }
     },
     {
       "slug": "guess-color",
@@ -619,7 +734,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/guesscolor"
+      "officialPage": "https://debia.ru/games/guesscolor",
+      "editorialPosition": {
+        "category": "puzzle",
+        "rank": 13,
+        "page": "categories/puzzle.md#guess-color"
+      }
     },
     {
       "slug": "limited-shots",
@@ -640,7 +760,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/limitedshots"
+      "officialPage": "https://debia.ru/games/limitedshots",
+      "editorialPosition": {
+        "category": "arcade",
+        "rank": 3,
+        "page": "categories/arcade.md#limited-shots"
+      }
     },
     {
       "slug": "marblo",
@@ -660,7 +785,12 @@
           "checkedAt": "2026-12-17",
           "checkedMarket": "RU"
         }
-      ]
+      ],
+      "editorialPosition": {
+        "category": "cards",
+        "rank": 7,
+        "page": "categories/cards.md#marblo"
+      }
     },
     {
       "slug": "mobile-dungeons-roguelike-rpg",
@@ -681,7 +811,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/mobiledungeon"
+      "officialPage": "https://debia.ru/games/mobiledungeon",
+      "editorialPosition": {
+        "category": "arcade",
+        "rank": 7,
+        "page": "categories/arcade.md#mobile-dungeons-roguelike-rpg"
+      }
     },
     {
       "slug": "mobile-dungeons-rpg-rogue-game",
@@ -702,7 +837,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/roguerpg"
+      "officialPage": "https://debia.ru/games/roguerpg",
+      "editorialPosition": {
+        "category": "arcade",
+        "rank": 6,
+        "page": "categories/arcade.md#mobile-dungeons-rpg-rogue-game"
+      }
     },
     {
       "slug": "piano",
@@ -723,7 +863,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/piano"
+      "officialPage": "https://debia.ru/games/piano",
+      "editorialPosition": {
+        "category": "music",
+        "rank": 3,
+        "page": "categories/music.md#piano"
+      }
     },
     {
       "slug": "pick-play",
@@ -744,7 +889,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/pickplay"
+      "officialPage": "https://debia.ru/games/pickplay",
+      "editorialPosition": {
+        "category": "party",
+        "rank": 9,
+        "page": "categories/party.md#pick-play"
+      }
     },
     {
       "slug": "scoresheet-app-for-harmonies",
@@ -773,7 +923,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/scoresheet"
+      "officialPage": "https://debia.ru/games/scoresheet",
+      "editorialPosition": {
+        "category": "cards",
+        "rank": 10,
+        "page": "categories/cards.md#scoresheet-app-for-harmonies"
+      }
     },
     {
       "slug": "voicenote-pro-marks-trim",
@@ -794,7 +949,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/voicenote"
+      "officialPage": "https://debia.ru/games/voicenote",
+      "editorialPosition": {
+        "category": "tools",
+        "rank": 6,
+        "page": "categories/tools.md#voicenote-pro-marks-trim"
+      }
     },
     {
       "slug": "zoonomics",
@@ -814,7 +974,12 @@
           "checkedAt": "2026-12-17",
           "checkedMarket": "RU"
         }
-      ]
+      ],
+      "editorialPosition": {
+        "category": "cards",
+        "rank": 6,
+        "page": "categories/cards.md#zoonomics"
+      }
     },
     {
       "slug": "store-ru-debia-autolog",
@@ -834,7 +999,12 @@
           "checkedAt": "2026-12-17",
           "checkedMarket": "RU"
         }
-      ]
+      ],
+      "editorialPosition": {
+        "category": "other",
+        "rank": 1,
+        "page": "categories/other.md#store-ru-debia-autolog"
+      }
     },
     {
       "slug": "store-ru-debia-aquasort",
@@ -863,7 +1033,12 @@
           "verificationSource": "https://debia.ru/games/aquasort"
         }
       ],
-      "officialPage": "https://debia.ru/games/aquasort"
+      "officialPage": "https://debia.ru/games/aquasort",
+      "editorialPosition": {
+        "category": "puzzle",
+        "rank": 7,
+        "page": "categories/puzzle.md#store-ru-debia-aquasort"
+      }
     },
     {
       "slug": "store-ru-debia-alimonycalc",
@@ -884,7 +1059,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/alimony-calc"
+      "officialPage": "https://debia.ru/games/alimony-calc",
+      "editorialPosition": {
+        "category": "finance",
+        "rank": 12,
+        "page": "categories/finance.md#store-ru-debia-alimonycalc"
+      }
     },
     {
       "slug": "store-com-debia-antonyms2",
@@ -905,12 +1085,17 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/antonyms2"
+      "officialPage": "https://debia.ru/games/antonyms2",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 23,
+        "page": "categories/word-puzzle.md#store-com-debia-antonyms2"
+      }
     },
     {
       "slug": "store-com-debia-antonyms",
       "name": "Антонимы: два слова",
-      "category": "other",
+      "category": "word-puzzle",
       "summary": {
         "ru": "Два фото — два противоположных слова. 83 пары и пять языков."
       },
@@ -942,7 +1127,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/antonyms"
+      "officialPage": "https://debia.ru/games/antonyms",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 15,
+        "page": "categories/word-puzzle.md#store-com-debia-antonyms"
+      }
     },
     {
       "slug": "store-com-debia-associate2",
@@ -963,7 +1153,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/associate2"
+      "officialPage": "https://debia.ru/games/associate2",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 7,
+        "page": "categories/word-puzzle.md#store-com-debia-associate2"
+      }
     },
     {
       "slug": "store-com-debia-associate",
@@ -992,7 +1187,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/associate"
+      "officialPage": "https://debia.ru/games/associate",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 16,
+        "page": "categories/word-puzzle.md#store-com-debia-associate"
+      }
     },
     {
       "slug": "store-ru-debia-baldagame",
@@ -1021,7 +1221,12 @@
           "verificationSource": "https://appgallery.huawei.com/tab/appdetailCommon%7CC119937503%7Cautomore%7Cdoublecolumncardwithstar%7C903547"
         }
       ],
-      "officialPage": "https://debia.ru/games/baldagame"
+      "officialPage": "https://debia.ru/games/baldagame",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 5,
+        "page": "categories/word-puzzle.md#store-ru-debia-baldagame"
+      }
     },
     {
       "slug": "store-ru-debia-whitenoisesleep",
@@ -1042,7 +1247,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/whitenoisesleep"
+      "officialPage": "https://debia.ru/games/whitenoisesleep",
+      "editorialPosition": {
+        "category": "health",
+        "rank": 9,
+        "page": "categories/health.md#store-ru-debia-whitenoisesleep"
+      }
     },
     {
       "slug": "store-ru-debia-concretecalc",
@@ -1071,7 +1281,12 @@
           "verificationSource": "https://debia.ru/games/concretecalc"
         }
       ],
-      "officialPage": "https://debia.ru/games/concretecalc"
+      "officialPage": "https://debia.ru/games/concretecalc",
+      "editorialPosition": {
+        "category": "tools",
+        "rank": 15,
+        "page": "categories/tools.md#store-ru-debia-concretecalc"
+      }
     },
     {
       "slug": "20262027",
@@ -1100,12 +1315,17 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/pdd-exam"
+      "officialPage": "https://debia.ru/games/pdd-exam",
+      "editorialPosition": {
+        "category": "learning",
+        "rank": 2,
+        "page": "categories/learning.md#20262027"
+      }
     },
     {
       "slug": "store-ru-debia-smartalarm",
       "name": "Будильник Про: Утро и Сон",
-      "category": "learning",
+      "category": "tools",
       "summary": {
         "ru": "Умный офлайн-будильник с заданиями: математика, тряска, память и QR в ванной!"
       },
@@ -1129,7 +1349,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/smartalarm"
+      "officialPage": "https://debia.ru/games/smartalarm",
+      "editorialPosition": {
+        "category": "tools",
+        "rank": 10,
+        "page": "categories/tools.md#store-ru-debia-smartalarm"
+      }
     },
     {
       "slug": "store-ru-debia-bunker",
@@ -1158,7 +1383,12 @@
           "verificationSource": "https://debia.ru/games/bunker"
         }
       ],
-      "officialPage": "https://debia.ru/games/bunker"
+      "officialPage": "https://debia.ru/games/bunker",
+      "editorialPosition": {
+        "category": "party",
+        "rank": 7,
+        "page": "categories/party.md#store-ru-debia-bunker"
+      }
     },
     {
       "slug": "store-com-debia-cifrogad",
@@ -1179,7 +1409,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/cifrogad"
+      "officialPage": "https://debia.ru/games/cifrogad",
+      "editorialPosition": {
+        "category": "learning",
+        "rank": 9,
+        "page": "categories/learning.md#store-com-debia-cifrogad"
+      }
     },
     {
       "slug": "store-ru-debia-hangmanru",
@@ -1208,7 +1443,12 @@
           "verificationSource": "https://debia.ru/games/hangman-ru"
         }
       ],
-      "officialPage": "https://debia.ru/games/hangman-ru"
+      "officialPage": "https://debia.ru/games/hangman-ru",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 9,
+        "page": "categories/word-puzzle.md#store-ru-debia-hangmanru"
+      }
     },
     {
       "slug": "store-ru-debia-nutsort",
@@ -1237,7 +1477,12 @@
           "verificationSource": "https://debia.ru/games/nutsort"
         }
       ],
-      "officialPage": "https://debia.ru/games/nutsort"
+      "officialPage": "https://debia.ru/games/nutsort",
+      "editorialPosition": {
+        "category": "puzzle",
+        "rank": 8,
+        "page": "categories/puzzle.md#store-ru-debia-nutsort"
+      }
     },
     {
       "slug": "store-com-debia-findword2",
@@ -1258,7 +1503,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/findword2"
+      "officialPage": "https://debia.ru/games/findword2",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 10,
+        "page": "categories/word-puzzle.md#store-com-debia-findword2"
+      }
     },
     {
       "slug": "store-ru-debia-passwordgen",
@@ -1287,7 +1537,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/passwordgen"
+      "officialPage": "https://debia.ru/games/passwordgen",
+      "editorialPosition": {
+        "category": "tools",
+        "rank": 4,
+        "page": "categories/tools.md#store-ru-debia-passwordgen"
+      }
     },
     {
       "slug": "store-ru-debia-dailyhoroscope",
@@ -1316,7 +1571,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/dailyhoroscope"
+      "officialPage": "https://debia.ru/games/dailyhoroscope",
+      "editorialPosition": {
+        "category": "other",
+        "rank": 5,
+        "page": "categories/other.md#store-ru-debia-dailyhoroscope"
+      }
     },
     {
       "slug": "store-ru-debia-courtfeecalc",
@@ -1337,7 +1597,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/court-fee-calc"
+      "officialPage": "https://debia.ru/games/court-fee-calc",
+      "editorialPosition": {
+        "category": "finance",
+        "rank": 10,
+        "page": "categories/finance.md#store-ru-debia-courtfeecalc"
+      }
     },
     {
       "slug": "store-com-debia-letris",
@@ -1358,7 +1623,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/letris"
+      "officialPage": "https://debia.ru/games/letris",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 18,
+        "page": "categories/word-puzzle.md#store-com-debia-letris"
+      }
     },
     {
       "slug": "store-ru-debia-splitcheck",
@@ -1379,7 +1649,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/splitcheck"
+      "officialPage": "https://debia.ru/games/splitcheck",
+      "editorialPosition": {
+        "category": "finance",
+        "rank": 3,
+        "page": "categories/finance.md#store-ru-debia-splitcheck"
+      }
     },
     {
       "slug": "store-ru-debia-nardy",
@@ -1408,7 +1683,12 @@
           "verificationSource": "https://debia.ru/games/nardy"
         }
       ],
-      "officialPage": "https://debia.ru/games/nardy"
+      "officialPage": "https://debia.ru/games/nardy",
+      "editorialPosition": {
+        "category": "cards",
+        "rank": 2,
+        "page": "categories/cards.md#store-ru-debia-nardy"
+      }
     },
     {
       "slug": "store-ru-debia-daysclean",
@@ -1429,7 +1709,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/daysclean"
+      "officialPage": "https://debia.ru/games/daysclean",
+      "editorialPosition": {
+        "category": "tools",
+        "rank": 19,
+        "page": "categories/tools.md#store-ru-debia-daysclean"
+      }
     },
     {
       "slug": "store-ru-debia-egetrainer",
@@ -1450,12 +1735,17 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/ege-trainer"
+      "officialPage": "https://debia.ru/games/ege-trainer",
+      "editorialPosition": {
+        "category": "learning",
+        "rank": 3,
+        "page": "categories/learning.md#store-ru-debia-egetrainer"
+      }
     },
     {
       "slug": "store-ru-debia-gymlog",
       "name": "ЖимЛог: Дневник тренировок",
-      "category": "tools",
+      "category": "sports",
       "summary": {
         "ru": "Бесплатный трекер зала: без лимита программ, 168 упражнений, таймер, 1RM."
       },
@@ -1471,7 +1761,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/gymlog"
+      "officialPage": "https://debia.ru/games/gymlog",
+      "editorialPosition": {
+        "category": "sports",
+        "rank": 3,
+        "page": "categories/sports.md#store-ru-debia-gymlog"
+      }
     },
     {
       "slug": "store-com-debia-reminder",
@@ -1492,7 +1787,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/reminder"
+      "officialPage": "https://debia.ru/games/reminder",
+      "editorialPosition": {
+        "category": "other",
+        "rank": 4,
+        "page": "categories/other.md#store-com-debia-reminder"
+      }
     },
     {
       "slug": "store-660172042",
@@ -1513,7 +1813,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/100-riddles"
+      "officialPage": "https://debia.ru/games/100-riddles",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 33,
+        "page": "categories/word-puzzle.md#store-660172042"
+      }
     },
     {
       "slug": "store-com-debia-ugadaysong",
@@ -1542,7 +1847,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/ugadaysong"
+      "officialPage": "https://debia.ru/games/ugadaysong",
+      "editorialPosition": {
+        "category": "music",
+        "rank": 2,
+        "page": "categories/music.md#store-com-debia-ugadaysong"
+      }
     },
     {
       "slug": "store-com-debia-ugadaystih",
@@ -1587,7 +1897,12 @@
           "verificationSource": "https://debia.ru/games/ugadaystih"
         }
       ],
-      "officialPage": "https://debia.ru/games/ugadaystih"
+      "officialPage": "https://debia.ru/games/ugadaystih",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 20,
+        "page": "categories/word-puzzle.md#store-com-debia-ugadaystih"
+      }
     },
     {
       "slug": "store-ru-debia-namemeaning",
@@ -1608,7 +1923,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/namemeaning"
+      "officialPage": "https://debia.ru/games/namemeaning",
+      "editorialPosition": {
+        "category": "tools",
+        "rank": 22,
+        "page": "categories/tools.md#store-ru-debia-namemeaning"
+      }
     },
     {
       "slug": "store-com-debia-zoomphoto2",
@@ -1637,12 +1957,17 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/zoomphoto2"
+      "officialPage": "https://debia.ru/games/zoomphoto2",
+      "editorialPosition": {
+        "category": "trivia",
+        "rank": 3,
+        "page": "categories/trivia.md#store-com-debia-zoomphoto2"
+      }
     },
     {
       "slug": "24-50",
       "name": "Игры 2–4: 50 мини-игр офлайн",
-      "category": "other",
+      "category": "party",
       "summary": {
         "ru": "50 игр на одном экране для 2, 3 и 4 игроков + боты и 6 турниров! Без интернета."
       },
@@ -1666,7 +1991,12 @@
           "verificationSource": "https://debia.ru/games/twoplayers"
         }
       ],
-      "officialPage": "https://debia.ru/games/twoplayers"
+      "officialPage": "https://debia.ru/games/twoplayers",
+      "editorialPosition": {
+        "category": "party",
+        "rank": 4,
+        "page": "categories/party.md#24-50"
+      }
     },
     {
       "slug": "store-ru-debia-mortgageearlypay",
@@ -1687,12 +2017,17 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/mortgage-early-pay"
+      "officialPage": "https://debia.ru/games/mortgage-early-pay",
+      "editorialPosition": {
+        "category": "finance",
+        "rank": 4,
+        "page": "categories/finance.md#store-ru-debia-mortgageearlypay"
+      }
     },
     {
       "slug": "store-ru-debia-vaccinecalendar",
       "name": "Календарь прививок ребёнка",
-      "category": "tools",
+      "category": "health",
       "summary": {
         "ru": "Возрастные вехи, личные отметки и напоминания. Без аккаунта."
       },
@@ -1708,7 +2043,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/vaccinecalendar"
+      "officialPage": "https://debia.ru/games/vaccinecalendar",
+      "editorialPosition": {
+        "category": "health",
+        "rank": 10,
+        "page": "categories/health.md#store-ru-debia-vaccinecalendar"
+      }
     },
     {
       "slug": "store-ru-debia-pregnancyweeks",
@@ -1729,12 +2069,17 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/pregnancyweeks"
+      "officialPage": "https://debia.ru/games/pregnancyweeks",
+      "editorialPosition": {
+        "category": "health",
+        "rank": 5,
+        "page": "categories/health.md#store-ru-debia-pregnancyweeks"
+      }
     },
     {
       "slug": "store-ru-debia-npdcalc",
       "name": "Калькулятор самозанятого",
-      "category": "tools",
+      "category": "finance",
       "summary": {
         "ru": "НПД 4% и 6%, вычет и лимит дохода. Локальные записи без регистрации."
       },
@@ -1750,7 +2095,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/npdcalc"
+      "officialPage": "https://debia.ru/games/npdcalc",
+      "editorialPosition": {
+        "category": "finance",
+        "rank": 7,
+        "page": "categories/finance.md#store-ru-debia-npdcalc"
+      }
     },
     {
       "slug": "store-ru-debia-kbzhudiary",
@@ -1779,12 +2129,17 @@
           "verificationSource": "https://debia.ru/games/kbzhu-diary"
         }
       ],
-      "officialPage": "https://debia.ru/games/kbzhu-diary"
+      "officialPage": "https://debia.ru/games/kbzhu-diary",
+      "editorialPosition": {
+        "category": "health",
+        "rank": 3,
+        "page": "categories/health.md#store-ru-debia-kbzhudiary"
+      }
     },
     {
       "slug": "store-com-debia-cashback",
       "name": "Кешбек: трекер кешбэка карт",
-      "category": "tools",
+      "category": "finance",
       "summary": {
         "ru": "Приложение подсказывает какую из ваших карт использовать для оплаты в магазине"
       },
@@ -1808,7 +2163,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/cashback"
+      "officialPage": "https://debia.ru/games/cashback",
+      "editorialPosition": {
+        "category": "finance",
+        "rank": 6,
+        "page": "categories/finance.md#store-com-debia-cashback"
+      }
     },
     {
       "slug": "store-ru-debia-vacationpaycalc",
@@ -1829,7 +2189,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/vacationpaycalc"
+      "officialPage": "https://debia.ru/games/vacationpaycalc",
+      "editorialPosition": {
+        "category": "finance",
+        "rank": 8,
+        "page": "categories/finance.md#store-ru-debia-vacationpaycalc"
+      }
     },
     {
       "slug": "store-ru-debia-krokodil",
@@ -1858,7 +2223,12 @@
           "verificationSource": "https://debia.ru/games/krokodil"
         }
       ],
-      "officialPage": "https://debia.ru/games/krokodil"
+      "officialPage": "https://debia.ru/games/krokodil",
+      "editorialPosition": {
+        "category": "party",
+        "rank": 1,
+        "page": "categories/party.md#store-ru-debia-krokodil"
+      }
     },
     {
       "slug": "store-ru-debia-kubikblast",
@@ -1887,7 +2257,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/kubikblast"
+      "officialPage": "https://debia.ru/games/kubikblast",
+      "editorialPosition": {
+        "category": "puzzle",
+        "rank": 3,
+        "page": "categories/puzzle.md#store-ru-debia-kubikblast"
+      }
     },
     {
       "slug": "store-ru-debia-lines98",
@@ -1916,7 +2291,12 @@
           "verificationSource": "https://debia.ru/games/lines98"
         }
       ],
-      "officialPage": "https://debia.ru/games/lines98"
+      "officialPage": "https://debia.ru/games/lines98",
+      "editorialPosition": {
+        "category": "puzzle",
+        "rank": 6,
+        "page": "categories/puzzle.md#store-ru-debia-lines98"
+      }
     },
     {
       "slug": "store-ru-debia-lunarcalendar",
@@ -1937,7 +2317,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/lunarcalendar"
+      "officialPage": "https://debia.ru/games/lunarcalendar",
+      "editorialPosition": {
+        "category": "tools",
+        "rank": 26,
+        "page": "categories/tools.md#store-ru-debia-lunarcalendar"
+      }
     },
     {
       "slug": "store-ru-debia-chessmatepuzzles",
@@ -1974,7 +2359,12 @@
           "verificationSource": "https://appgallery.huawei.com/tab/appdetailCommon%7CC119937503%7Cautomore%7Cdoublecolumncardwithstar%7C903547"
         }
       ],
-      "officialPage": "https://debia.ru/games/chessmatepuzzles"
+      "officialPage": "https://debia.ru/games/chessmatepuzzles",
+      "editorialPosition": {
+        "category": "cards",
+        "rank": 3,
+        "page": "categories/cards.md#store-ru-debia-chessmatepuzzles"
+      }
     },
     {
       "slug": "store-ru-debia-mafia",
@@ -2003,7 +2393,12 @@
           "verificationSource": "https://debia.ru/games/mafia"
         }
       ],
-      "officialPage": "https://debia.ru/games/mafia"
+      "officialPage": "https://debia.ru/games/mafia",
+      "editorialPosition": {
+        "category": "party",
+        "rank": 6,
+        "page": "categories/party.md#store-ru-debia-mafia"
+      }
     },
     {
       "slug": "store-951661638",
@@ -2024,7 +2419,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/millionair"
+      "officialPage": "https://debia.ru/games/millionair",
+      "editorialPosition": {
+        "category": "games",
+        "rank": 1,
+        "page": "categories/games.md#store-951661638"
+      }
     },
     {
       "slug": "store-com-debia-typeword",
@@ -2053,7 +2453,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/typeword"
+      "officialPage": "https://debia.ru/games/typeword",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 19,
+        "page": "categories/word-puzzle.md#store-com-debia-typeword"
+      }
     },
     {
       "slug": "store-ru-debia-memorykids",
@@ -2082,7 +2487,12 @@
           "verificationSource": "https://debia.ru/games/memorykids"
         }
       ],
-      "officialPage": "https://debia.ru/games/memorykids"
+      "officialPage": "https://debia.ru/games/memorykids",
+      "editorialPosition": {
+        "category": "puzzle",
+        "rank": 12,
+        "page": "categories/puzzle.md#store-ru-debia-memorykids"
+      }
     },
     {
       "slug": "store-com-debia-findword",
@@ -2111,12 +2521,17 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/findword"
+      "officialPage": "https://debia.ru/games/findword",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 4,
+        "page": "categories/word-puzzle.md#store-com-debia-findword"
+      }
     },
     {
       "slug": "store-ru-debia-taxdeductioncalc",
       "name": "Налоговый вычет 2026–2027",
-      "category": "learning",
+      "category": "finance",
       "summary": {
         "ru": "Калькулятор 3-НДФЛ (13%): жильё, лечение, обучение, дети и ИИС. Офлайн."
       },
@@ -2132,7 +2547,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/tax-deduction-calc"
+      "officialPage": "https://debia.ru/games/tax-deduction-calc",
+      "editorialPosition": {
+        "category": "finance",
+        "rank": 9,
+        "page": "categories/finance.md#store-ru-debia-taxdeductioncalc"
+      }
     },
     {
       "slug": "store-ru-debia-ceilingcalc",
@@ -2153,7 +2573,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/ceilingcalc"
+      "officialPage": "https://debia.ru/games/ceilingcalc",
+      "editorialPosition": {
+        "category": "tools",
+        "rank": 17,
+        "page": "categories/tools.md#store-ru-debia-ceilingcalc"
+      }
     },
     {
       "slug": "store-ru-debia-ddupenaltycalc",
@@ -2182,7 +2607,12 @@
           "verificationSource": "https://debia.ru/games/ddu-penalty-calc"
         }
       ],
-      "officialPage": "https://debia.ru/games/ddu-penalty-calc"
+      "officialPage": "https://debia.ru/games/ddu-penalty-calc",
+      "editorialPosition": {
+        "category": "finance",
+        "rank": 13,
+        "page": "categories/finance.md#store-ru-debia-ddupenaltycalc"
+      }
     },
     {
       "slug": "store-ru-debia-fancynicknames",
@@ -2203,7 +2633,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/fancynicknames"
+      "officialPage": "https://debia.ru/games/fancynicknames",
+      "editorialPosition": {
+        "category": "tools",
+        "rank": 24,
+        "page": "categories/tools.md#store-ru-debia-fancynicknames"
+      }
     },
     {
       "slug": "store-com-debia-grallionair",
@@ -2232,7 +2667,12 @@
           "verificationSource": "https://debia.ru/games/grallionair"
         }
       ],
-      "officialPage": "https://debia.ru/games/grallionair"
+      "officialPage": "https://debia.ru/games/grallionair",
+      "editorialPosition": {
+        "category": "learning",
+        "rank": 8,
+        "page": "categories/learning.md#store-com-debia-grallionair"
+      }
     },
     {
       "slug": "store-ru-debia-greetingcards",
@@ -2261,7 +2701,12 @@
           "verificationSource": "https://debia.ru/games/greeting-cards"
         }
       ],
-      "officialPage": "https://debia.ru/games/greeting-cards"
+      "officialPage": "https://debia.ru/games/greeting-cards",
+      "editorialPosition": {
+        "category": "tools",
+        "rank": 20,
+        "page": "categories/tools.md#store-ru-debia-greetingcards"
+      }
     },
     {
       "slug": "store-ru-debia-payrollcalc",
@@ -2282,7 +2727,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/payroll-calc"
+      "officialPage": "https://debia.ru/games/payroll-calc",
+      "editorialPosition": {
+        "category": "finance",
+        "rank": 5,
+        "page": "categories/finance.md#store-ru-debia-payrollcalc"
+      }
     },
     {
       "slug": "store-ru-debia-photopuzzle",
@@ -2311,7 +2761,12 @@
           "verificationSource": "https://debia.ru/games/photopuzzle"
         }
       ],
-      "officialPage": "https://debia.ru/games/photopuzzle"
+      "officialPage": "https://debia.ru/games/photopuzzle",
+      "editorialPosition": {
+        "category": "puzzle",
+        "rank": 11,
+        "page": "categories/puzzle.md#store-ru-debia-photopuzzle"
+      }
     },
     {
       "slug": "store-ru-debia-easterdates",
@@ -2340,7 +2795,12 @@
           "verificationSource": "https://appgallery.huawei.com/tab/appdetailCommon%7CC119937503%7Cautomore%7Cdoublecolumncardwithstar%7C903547"
         }
       ],
-      "officialPage": "https://debia.ru/games/easterdates"
+      "officialPage": "https://debia.ru/games/easterdates",
+      "editorialPosition": {
+        "category": "other",
+        "rank": 3,
+        "page": "categories/other.md#store-ru-debia-easterdates"
+      }
     },
     {
       "slug": "store-com-debia-solitaire",
@@ -2377,7 +2837,12 @@
           "verificationSource": "https://debia.ru/games/solitaire"
         }
       ],
-      "officialPage": "https://debia.ru/games/solitaire"
+      "officialPage": "https://debia.ru/games/solitaire",
+      "editorialPosition": {
+        "category": "cards",
+        "rank": 9,
+        "page": "categories/cards.md#store-com-debia-solitaire"
+      }
     },
     {
       "slug": "store-ru-debia-solitaireklondike",
@@ -2406,7 +2871,12 @@
           "verificationSource": "https://debia.ru/games/solitaireklondike"
         }
       ],
-      "officialPage": "https://debia.ru/games/solitaireklondike"
+      "officialPage": "https://debia.ru/games/solitaireklondike",
+      "editorialPosition": {
+        "category": "cards",
+        "rank": 4,
+        "page": "categories/cards.md#store-ru-debia-solitaireklondike"
+      }
     },
     {
       "slug": "1-2-4",
@@ -2435,7 +2905,12 @@
           "verificationSource": "https://debia.ru/games/spidersolitaire"
         }
       ],
-      "officialPage": "https://debia.ru/games/spidersolitaire"
+      "officialPage": "https://debia.ru/games/spidersolitaire",
+      "editorialPosition": {
+        "category": "cards",
+        "rank": 5,
+        "page": "categories/cards.md#1-2-4"
+      }
     },
     {
       "slug": "store-ru-debia-solitairepyramid",
@@ -2464,12 +2939,17 @@
           "verificationSource": "https://debia.ru/games/solitairepyramid"
         }
       ],
-      "officialPage": "https://debia.ru/games/pasyans-piramida"
+      "officialPage": "https://debia.ru/games/pasyans-piramida",
+      "editorialPosition": {
+        "category": "cards",
+        "rank": 8,
+        "page": "categories/cards.md#store-ru-debia-solitairepyramid"
+      }
     },
     {
       "slug": "2016",
       "name": "ПДД 2016 Экзамен + Билеты + Штрафы",
-      "category": "finance",
+      "category": "learning",
       "summary": {
         "ru": "Теоретический экзамен на знание Правил Дорожного Движения 2015/2016 года России в режиме онлайн,в соответствии с изменениями на 01 июля 2015 года."
       },
@@ -2485,7 +2965,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/pdd"
+      "officialPage": "https://debia.ru/games/pdd",
+      "editorialPosition": {
+        "category": "learning",
+        "rank": 11,
+        "page": "categories/learning.md#2016"
+      }
     },
     {
       "slug": "store-ru-debia-pilltracker",
@@ -2505,7 +2990,12 @@
           "checkedAt": "2026-12-17",
           "checkedMarket": "RU"
         }
-      ]
+      ],
+      "editorialPosition": {
+        "category": "health",
+        "rank": 1,
+        "page": "categories/health.md#store-ru-debia-pilltracker"
+      }
     },
     {
       "slug": "store-ru-debia-tilematch",
@@ -2526,7 +3016,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/tilematch"
+      "officialPage": "https://debia.ru/games/tilematch",
+      "editorialPosition": {
+        "category": "puzzle",
+        "rank": 10,
+        "page": "categories/puzzle.md#store-ru-debia-tilematch"
+      }
     },
     {
       "slug": "store-com-debia-squares100",
@@ -2563,7 +3058,12 @@
           "verificationSource": "https://debia.ru/games/squares100"
         }
       ],
-      "officialPage": "https://debia.ru/games/squares100"
+      "officialPage": "https://debia.ru/games/squares100",
+      "editorialPosition": {
+        "category": "arcade",
+        "rank": 1,
+        "page": "categories/arcade.md#store-com-debia-squares100"
+      }
     },
     {
       "slug": "store-ru-debia-truthordare",
@@ -2592,7 +3092,12 @@
           "verificationSource": "https://debia.ru/games/truthordare"
         }
       ],
-      "officialPage": "https://debia.ru/games/truthordare"
+      "officialPage": "https://debia.ru/games/truthordare",
+      "editorialPosition": {
+        "category": "party",
+        "rank": 8,
+        "page": "categories/party.md#store-ru-debia-truthordare"
+      }
     },
     {
       "slug": "store-com-debia-trueorfalse",
@@ -2637,7 +3142,12 @@
           "verificationSource": "https://debia.ru/games/trueorfalse"
         }
       ],
-      "officialPage": "https://debia.ru/games/trueorfalse"
+      "officialPage": "https://debia.ru/games/trueorfalse",
+      "editorialPosition": {
+        "category": "trivia",
+        "rank": 1,
+        "page": "categories/trivia.md#store-com-debia-trueorfalse"
+      }
     },
     {
       "slug": "store-ru-debia-orthodoxcalendar",
@@ -2666,7 +3176,12 @@
           "verificationSource": "https://debia.ru/games/orthodox-calendar"
         }
       ],
-      "officialPage": "https://debia.ru/games/orthodox-calendar"
+      "officialPage": "https://debia.ru/games/orthodox-calendar",
+      "editorialPosition": {
+        "category": "tools",
+        "rank": 23,
+        "page": "categories/tools.md#store-ru-debia-orthodoxcalendar"
+      }
     },
     {
       "slug": "store-ru-debia-prodcalendar",
@@ -2703,7 +3218,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/prod-calendar"
+      "officialPage": "https://debia.ru/games/prod-calendar",
+      "editorialPosition": {
+        "category": "tools",
+        "rank": 3,
+        "page": "categories/tools.md#store-ru-debia-prodcalendar"
+      }
     },
     {
       "slug": "store-ru-debia-tracingletters",
@@ -2724,7 +3244,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/tracingletters"
+      "officialPage": "https://debia.ru/games/tracingletters",
+      "editorialPosition": {
+        "category": "learning",
+        "rank": 6,
+        "page": "categories/learning.md#store-ru-debia-tracingletters"
+      }
     },
     {
       "slug": "store-ru-debia-debtinterest395",
@@ -2745,7 +3270,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/debt-interest-395"
+      "officialPage": "https://debia.ru/games/debt-interest-395",
+      "editorialPosition": {
+        "category": "finance",
+        "rank": 11,
+        "page": "categories/finance.md#store-ru-debia-debtinterest395"
+      }
     },
     {
       "slug": "store-ru-debia-sizeconverter",
@@ -2766,12 +3296,17 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/sizeconverter"
+      "officialPage": "https://debia.ru/games/sizeconverter",
+      "editorialPosition": {
+        "category": "other",
+        "rank": 2,
+        "page": "categories/other.md#store-ru-debia-sizeconverter"
+      }
     },
     {
       "slug": "20-20-20",
       "name": "Разминка для глаз 20-20-20",
-      "category": "tools",
+      "category": "health",
       "summary": {
         "ru": "Перерывы вдаль, мягкая гимнастика, тихие часы и локальный дневник без подписки."
       },
@@ -2795,7 +3330,12 @@
           "verificationSource": "https://debia.ru/games/eyerest20"
         }
       ],
-      "officialPage": "https://debia.ru/games/eyerest20"
+      "officialPage": "https://debia.ru/games/eyerest20",
+      "editorialPosition": {
+        "category": "health",
+        "rank": 7,
+        "page": "categories/health.md#20-20-20"
+      }
     },
     {
       "slug": "store-ru-debia-mortarmixcalc",
@@ -2816,7 +3356,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/mortarmixcalc"
+      "officialPage": "https://debia.ru/games/mortarmixcalc",
+      "editorialPosition": {
+        "category": "tools",
+        "rank": 16,
+        "page": "categories/tools.md#store-ru-debia-mortarmixcalc"
+      }
     },
     {
       "slug": "store-ru-debia-repairmaterialscalc",
@@ -2837,7 +3382,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/repairmaterialscalc"
+      "officialPage": "https://debia.ru/games/repairmaterialscalc",
+      "editorialPosition": {
+        "category": "tools",
+        "rank": 9,
+        "page": "categories/tools.md#store-ru-debia-repairmaterialscalc"
+      }
     },
     {
       "slug": "store-ru-debia-labtestsguide",
@@ -2858,7 +3408,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/lab-tests-guide"
+      "officialPage": "https://debia.ru/games/lab-tests-guide",
+      "editorialPosition": {
+        "category": "health",
+        "rank": 8,
+        "page": "categories/health.md#store-ru-debia-labtestsguide"
+      }
     },
     {
       "slug": "store-com-debia-grallionair2",
@@ -2879,7 +3434,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/grallionair2"
+      "officialPage": "https://debia.ru/games/grallionair2",
+      "editorialPosition": {
+        "category": "learning",
+        "rank": 10,
+        "page": "categories/learning.md#store-com-debia-grallionair2"
+      }
     },
     {
       "slug": "store-ru-debia-minesweeperflags",
@@ -2908,7 +3468,12 @@
           "verificationSource": "https://debia.ru/games/minesweeperflags"
         }
       ],
-      "officialPage": "https://debia.ru/games/minesweeperflags"
+      "officialPage": "https://debia.ru/games/minesweeperflags",
+      "editorialPosition": {
+        "category": "puzzle",
+        "rank": 5,
+        "page": "categories/puzzle.md#store-ru-debia-minesweeperflags"
+      }
     },
     {
       "slug": "store-ru-debia-videoshrink",
@@ -2937,7 +3502,12 @@
           "verificationSource": "https://debia.ru/games/videoshrink"
         }
       ],
-      "officialPage": "https://debia.ru/games/videoshrink"
+      "officialPage": "https://debia.ru/games/videoshrink",
+      "editorialPosition": {
+        "category": "tools",
+        "rank": 5,
+        "page": "categories/tools.md#store-ru-debia-videoshrink"
+      }
     },
     {
       "slug": "store-ru-debia-alias",
@@ -2958,7 +3528,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/alias"
+      "officialPage": "https://debia.ru/games/alias",
+      "editorialPosition": {
+        "category": "party",
+        "rank": 2,
+        "page": "categories/party.md#store-ru-debia-alias"
+      }
     },
     {
       "slug": "pdf-pdf",
@@ -2987,7 +3562,12 @@
           "verificationSource": "https://debia.ru/games/crop"
         }
       ],
-      "officialPage": "https://debia.ru/games/crop"
+      "officialPage": "https://debia.ru/games/crop",
+      "editorialPosition": {
+        "category": "tools",
+        "rank": 1,
+        "page": "categories/tools.md#pdf-pdf"
+      }
     },
     {
       "slug": "store-ru-debia-scanwords",
@@ -3016,12 +3596,17 @@
           "verificationSource": "https://debia.ru/games/scanwords"
         }
       ],
-      "officialPage": "https://debia.ru/games/scanwords"
+      "officialPage": "https://debia.ru/games/scanwords",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 6,
+        "page": "categories/word-puzzle.md#store-ru-debia-scanwords"
+      }
     },
     {
       "slug": "2027",
       "name": "Сколько дней до события 2027",
-      "category": "finance",
+      "category": "tools",
       "summary": {
         "ru": "Обратный отсчёт до Нового года 2027, отпуска, ДР и зарплаты. Виджеты офлайн."
       },
@@ -3037,7 +3622,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/until"
+      "officialPage": "https://debia.ru/games/until",
+      "editorialPosition": {
+        "category": "tools",
+        "rank": 13,
+        "page": "categories/tools.md#2027"
+      }
     },
     {
       "slug": "store-698223593",
@@ -3058,7 +3648,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/sostavslovaplus"
+      "officialPage": "https://debia.ru/games/sostavslovaplus",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 30,
+        "page": "categories/word-puzzle.md#store-698223593"
+      }
     },
     {
       "slug": "store-com-debia-sostavslovo4",
@@ -3079,7 +3674,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/sostavslovo4"
+      "officialPage": "https://debia.ru/games/sostavslovo4",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 29,
+        "page": "categories/word-puzzle.md#store-com-debia-sostavslovo4"
+      }
     },
     {
       "slug": "store-892874252",
@@ -3100,7 +3700,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/sostavslova4"
+      "officialPage": "https://debia.ru/games/sostavslova4",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 32,
+        "page": "categories/word-puzzle.md#store-892874252"
+      }
     },
     {
       "slug": "store-793141180",
@@ -3121,7 +3726,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/sostavslova3"
+      "officialPage": "https://debia.ru/games/sostavslova3",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 31,
+        "page": "categories/word-puzzle.md#store-793141180"
+      }
     },
     {
       "slug": "store-com-debia-sostavslovo3",
@@ -3142,7 +3752,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/sostavslovo3"
+      "officialPage": "https://debia.ru/games/sostavslovo3",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 27,
+        "page": "categories/word-puzzle.md#store-com-debia-sostavslovo3"
+      }
     },
     {
       "slug": "store-com-debia-slovobor",
@@ -3171,7 +3786,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/slovobor"
+      "officialPage": "https://debia.ru/games/slovobor",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 11,
+        "page": "categories/word-puzzle.md#store-com-debia-slovobor"
+      }
     },
     {
       "slug": "store-ru-debia-fillwords",
@@ -3208,7 +3828,12 @@
           "verificationSource": "https://debia.ru/games/fillwords"
         }
       ],
-      "officialPage": "https://debia.ru/games/fillwords"
+      "officialPage": "https://debia.ru/games/fillwords",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 2,
+        "page": "categories/word-puzzle.md#store-ru-debia-fillwords"
+      }
     },
     {
       "slug": "store-com-debia-combineword",
@@ -3229,7 +3854,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/combineword"
+      "officialPage": "https://debia.ru/games/combineword",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 26,
+        "page": "categories/word-puzzle.md#store-com-debia-combineword"
+      }
     },
     {
       "slug": "store-ru-debia-dreambook",
@@ -3258,7 +3888,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/dreambook"
+      "officialPage": "https://debia.ru/games/dreambook",
+      "editorialPosition": {
+        "category": "tools",
+        "rank": 27,
+        "page": "categories/tools.md#store-ru-debia-dreambook"
+      }
     },
     {
       "slug": "2015",
@@ -3279,7 +3914,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/sostavslova5"
+      "officialPage": "https://debia.ru/games/sostavslova5",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 34,
+        "page": "categories/word-puzzle.md#2015"
+      }
     },
     {
       "slug": "store-com-debia-sostavslovo5",
@@ -3308,7 +3948,12 @@
           "verificationSource": "https://debia.ru/games/sostavslovo5"
         }
       ],
-      "officialPage": "https://debia.ru/games/sostavslovo5"
+      "officialPage": "https://debia.ru/games/sostavslovo5",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 14,
+        "page": "categories/word-puzzle.md#store-com-debia-sostavslovo5"
+      }
     },
     {
       "slug": "store-com-debia-slovaonline",
@@ -3337,7 +3982,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/slovaonline"
+      "officialPage": "https://debia.ru/games/slovaonline",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 17,
+        "page": "categories/word-puzzle.md#store-com-debia-slovaonline"
+      }
     },
     {
       "slug": "store-com-debia-sostavslova",
@@ -3382,7 +4032,12 @@
           "verificationSource": "https://debia.ru/games/make-words"
         }
       ],
-      "officialPage": "https://debia.ru/games/make-words"
+      "officialPage": "https://debia.ru/games/make-words",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 1,
+        "page": "categories/word-puzzle.md#store-com-debia-sostavslova"
+      }
     },
     {
       "slug": "store-com-debia-sostavslovo2",
@@ -3403,7 +4058,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/sostavslovo2"
+      "officialPage": "https://debia.ru/games/sostavslovo2",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 28,
+        "page": "categories/word-puzzle.md#store-com-debia-sostavslovo2"
+      }
     },
     {
       "slug": "store-com-debia-hundred",
@@ -3440,7 +4100,12 @@
           "verificationSource": "https://debia.ru/games/hundred"
         }
       ],
-      "officialPage": "https://debia.ru/games/hundred"
+      "officialPage": "https://debia.ru/games/hundred",
+      "editorialPosition": {
+        "category": "trivia",
+        "rank": 2,
+        "page": "categories/trivia.md#store-com-debia-hundred"
+      }
     },
     {
       "slug": "store-com-debia-sudoku",
@@ -3477,7 +4142,12 @@
           "verificationSource": "https://debia.ru/games/sudoku"
         }
       ],
-      "officialPage": "https://debia.ru/games/sudoku"
+      "officialPage": "https://debia.ru/games/sudoku",
+      "editorialPosition": {
+        "category": "puzzle",
+        "rank": 1,
+        "page": "categories/puzzle.md#store-com-debia-sudoku"
+      }
     },
     {
       "slug": "store-ru-debia-sudokuru",
@@ -3498,7 +4168,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/sudokuru"
+      "officialPage": "https://debia.ru/games/sudokuru",
+      "editorialPosition": {
+        "category": "puzzle",
+        "rank": 4,
+        "page": "categories/puzzle.md#store-ru-debia-sudokuru"
+      }
     },
     {
       "slug": "store-ru-debia-contractiontimer",
@@ -3519,7 +4194,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/contractiontimer"
+      "officialPage": "https://debia.ru/games/contractiontimer",
+      "editorialPosition": {
+        "category": "health",
+        "rank": 6,
+        "page": "categories/health.md#store-ru-debia-contractiontimer"
+      }
     },
     {
       "slug": "store-ru-debia-tabatatimer",
@@ -3540,7 +4220,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/tabatatimer"
+      "officialPage": "https://debia.ru/games/tabatatimer",
+      "editorialPosition": {
+        "category": "sports",
+        "rank": 4,
+        "page": "categories/sports.md#store-ru-debia-tabatatimer"
+      }
     },
     {
       "slug": "store-ru-debia-multiplicationtrainer",
@@ -3561,7 +4246,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/multiplicationtrainer"
+      "officialPage": "https://debia.ru/games/multiplicationtrainer",
+      "editorialPosition": {
+        "category": "learning",
+        "rank": 5,
+        "page": "categories/learning.md#store-ru-debia-multiplicationtrainer"
+      }
     },
     {
       "slug": "store-ru-debia-secretsanta",
@@ -3598,7 +4288,12 @@
           "verificationSource": "https://debia.ru/games/secretsanta"
         }
       ],
-      "officialPage": "https://debia.ru/games/secretsanta"
+      "officialPage": "https://debia.ru/games/secretsanta",
+      "editorialPosition": {
+        "category": "party",
+        "rank": 10,
+        "page": "categories/party.md#store-ru-debia-secretsanta"
+      }
     },
     {
       "slug": "store-ru-debia-tatarbasics",
@@ -3635,7 +4330,12 @@
           "verificationSource": "https://debia.ru/games/tatar-basics"
         }
       ],
-      "officialPage": "https://debia.ru/games/tatar-basics"
+      "officialPage": "https://debia.ru/games/tatar-basics",
+      "editorialPosition": {
+        "category": "learning",
+        "rank": 4,
+        "page": "categories/learning.md#store-ru-debia-tatarbasics"
+      }
     },
     {
       "slug": "store-ru-debia-toastgenerator",
@@ -3656,12 +4356,17 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/toastgenerator"
+      "officialPage": "https://debia.ru/games/toastgenerator",
+      "editorialPosition": {
+        "category": "tools",
+        "rank": 21,
+        "page": "categories/tools.md#store-ru-debia-toastgenerator"
+      }
     },
     {
       "slug": "store-ru-debia-watertracker",
       "name": "Трекер воды: питьевой дневник",
-      "category": "tools",
+      "category": "health",
       "summary": {
         "ru": "Записи воды, личная цель, тихие часы и виджет. Без регистрации."
       },
@@ -3677,7 +4382,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/watertracker"
+      "officialPage": "https://debia.ru/games/watertracker",
+      "editorialPosition": {
+        "category": "health",
+        "rank": 4,
+        "page": "categories/health.md#store-ru-debia-watertracker"
+      }
     },
     {
       "slug": "debia",
@@ -3698,7 +4408,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/habittracker"
+      "officialPage": "https://debia.ru/games/habittracker",
+      "editorialPosition": {
+        "category": "tools",
+        "rank": 12,
+        "page": "categories/tools.md#debia"
+      }
     },
     {
       "slug": "2017",
@@ -3719,7 +4434,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/guesscity2"
+      "officialPage": "https://debia.ru/games/guesscity2",
+      "editorialPosition": {
+        "category": "trivia",
+        "rank": 10,
+        "page": "categories/trivia.md#2017"
+      }
     },
     {
       "slug": "store-com-debia-guesscity",
@@ -3748,7 +4468,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/guesscity"
+      "officialPage": "https://debia.ru/games/guesscity",
+      "editorialPosition": {
+        "category": "trivia",
+        "rank": 5,
+        "page": "categories/trivia.md#store-com-debia-guesscity"
+      }
     },
     {
       "slug": "store-com-debia-guessanimal2",
@@ -3769,7 +4494,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/guessanimal2"
+      "officialPage": "https://debia.ru/games/guessanimal2",
+      "editorialPosition": {
+        "category": "trivia",
+        "rank": 8,
+        "page": "categories/trivia.md#store-com-debia-guessanimal2"
+      }
     },
     {
       "slug": "store-com-debia-guessanimal",
@@ -3806,7 +4536,12 @@
           "verificationSource": "https://debia.ru/games/guessanimal"
         }
       ],
-      "officialPage": "https://debia.ru/games/guessanimal"
+      "officialPage": "https://debia.ru/games/guessanimal",
+      "editorialPosition": {
+        "category": "trivia",
+        "rank": 6,
+        "page": "categories/trivia.md#store-com-debia-guessanimal"
+      }
     },
     {
       "slug": "store-com-debia-guesspicture",
@@ -3827,7 +4562,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/guesspicture"
+      "officialPage": "https://debia.ru/games/guesspicture",
+      "editorialPosition": {
+        "category": "trivia",
+        "rank": 4,
+        "page": "categories/trivia.md#store-com-debia-guesspicture"
+      }
     },
     {
       "slug": "store-com-debia-guesswho",
@@ -3856,7 +4596,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/guesswho"
+      "officialPage": "https://debia.ru/games/guesswho",
+      "editorialPosition": {
+        "category": "party",
+        "rank": 3,
+        "page": "categories/party.md#store-com-debia-guesswho"
+      }
     },
     {
       "slug": "store-com-debia-guessmelody",
@@ -3877,7 +4622,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/guessmelody"
+      "officialPage": "https://debia.ru/games/guessmelody",
+      "editorialPosition": {
+        "category": "music",
+        "rank": 1,
+        "page": "categories/music.md#store-com-debia-guessmelody"
+      }
     },
     {
       "slug": "store-com-debia-phrasa",
@@ -3898,7 +4648,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/phrasa"
+      "officialPage": "https://debia.ru/games/phrasa",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 24,
+        "page": "categories/word-puzzle.md#store-com-debia-phrasa"
+      }
     },
     {
       "slug": "store-com-debia-emoji",
@@ -3919,7 +4674,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/emoji"
+      "officialPage": "https://debia.ru/games/emoji",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 25,
+        "page": "categories/word-puzzle.md#store-com-debia-emoji"
+      }
     },
     {
       "slug": "store-com-debia-metro",
@@ -3948,7 +4708,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/metro"
+      "officialPage": "https://debia.ru/games/metro",
+      "editorialPosition": {
+        "category": "trivia",
+        "rank": 7,
+        "page": "categories/trivia.md#store-com-debia-metro"
+      }
     },
     {
       "slug": "store-com-debia-tanks",
@@ -3977,7 +4742,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/tanks"
+      "officialPage": "https://debia.ru/games/tanks",
+      "editorialPosition": {
+        "category": "trivia",
+        "rank": 11,
+        "page": "categories/trivia.md#store-com-debia-tanks"
+      }
     },
     {
       "slug": "store-com-debia-udarenie",
@@ -4006,7 +4776,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/udarenie"
+      "officialPage": "https://debia.ru/games/udarenie",
+      "editorialPosition": {
+        "category": "learning",
+        "rank": 7,
+        "page": "categories/learning.md#store-com-debia-udarenie"
+      }
     },
     {
       "slug": "store-com-debia-cityforyou",
@@ -4027,7 +4802,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/cityforyou"
+      "officialPage": "https://debia.ru/games/cityforyou",
+      "editorialPosition": {
+        "category": "trivia",
+        "rank": 14,
+        "page": "categories/trivia.md#store-com-debia-cityforyou"
+      }
     },
     {
       "slug": "store-ru-debia-finprofi",
@@ -4048,7 +4828,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/finprofi"
+      "officialPage": "https://debia.ru/games/finprofi",
+      "editorialPosition": {
+        "category": "finance",
+        "rank": 1,
+        "page": "categories/finance.md#store-ru-debia-finprofi"
+      }
     },
     {
       "slug": "store-ru-debia-flashlightmorse",
@@ -4069,7 +4854,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/flashlightmorse"
+      "officialPage": "https://debia.ru/games/flashlightmorse",
+      "editorialPosition": {
+        "category": "tools",
+        "rank": 25,
+        "page": "categories/tools.md#store-ru-debia-flashlightmorse"
+      }
     },
     {
       "slug": "store-ru-debia-repairchecklist",
@@ -4090,7 +4880,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/repairchecklist"
+      "officialPage": "https://debia.ru/games/repairchecklist",
+      "editorialPosition": {
+        "category": "tools",
+        "rank": 8,
+        "page": "categories/tools.md#store-ru-debia-repairchecklist"
+      }
     },
     {
       "slug": "store-ru-debia-packlist",
@@ -4111,7 +4906,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/packlist"
+      "officialPage": "https://debia.ru/games/packlist",
+      "editorialPosition": {
+        "category": "tools",
+        "rank": 7,
+        "page": "categories/tools.md#store-ru-debia-packlist"
+      }
     },
     {
       "slug": "store-ru-debia-photocleaner",
@@ -4140,7 +4940,12 @@
           "verificationSource": "https://debia.ru/games/photocleaner"
         }
       ],
-      "officialPage": "https://debia.ru/games/photocleaner"
+      "officialPage": "https://debia.ru/games/photocleaner",
+      "editorialPosition": {
+        "category": "tools",
+        "rank": 2,
+        "page": "categories/tools.md#store-ru-debia-photocleaner"
+      }
     },
     {
       "slug": "store-com-debia-zoomphoto",
@@ -4169,7 +4974,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/zoom-photo"
+      "officialPage": "https://debia.ru/games/zoom-photo",
+      "editorialPosition": {
+        "category": "trivia",
+        "rank": 12,
+        "page": "categories/trivia.md#store-com-debia-zoomphoto"
+      }
     },
     {
       "slug": "store-com-debia-removeapic",
@@ -4198,7 +5008,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/removeapic"
+      "officialPage": "https://debia.ru/games/removeapic",
+      "editorialPosition": {
+        "category": "puzzle",
+        "rank": 9,
+        "page": "categories/puzzle.md#store-com-debia-removeapic"
+      }
     },
     {
       "slug": "store-ru-debia-cookfromfridge",
@@ -4219,7 +5034,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/cookfromfridge"
+      "officialPage": "https://debia.ru/games/cookfromfridge",
+      "editorialPosition": {
+        "category": "tools",
+        "rank": 11,
+        "page": "categories/tools.md#store-ru-debia-cookfromfridge"
+      }
     },
     {
       "slug": "store-com-debia-guesspicture2",
@@ -4240,7 +5060,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/guesspicture2"
+      "officialPage": "https://debia.ru/games/guesspicture2",
+      "editorialPosition": {
+        "category": "trivia",
+        "rank": 13,
+        "page": "categories/trivia.md#store-com-debia-guesspicture2"
+      }
     },
     {
       "slug": "store-ru-debia-spyfall",
@@ -4269,7 +5094,12 @@
           "verificationSource": "https://debia.ru/games/spyfall"
         }
       ],
-      "officialPage": "https://debia.ru/games/spyfall"
+      "officialPage": "https://debia.ru/games/spyfall",
+      "editorialPosition": {
+        "category": "party",
+        "rank": 5,
+        "page": "categories/party.md#store-ru-debia-spyfall"
+      }
     },
     {
       "slug": "store-ru-debia-gibddfines",
@@ -4290,7 +5120,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/gibdd-fines"
+      "officialPage": "https://debia.ru/games/gibdd-fines",
+      "editorialPosition": {
+        "category": "finance",
+        "rank": 14,
+        "page": "categories/finance.md#store-ru-debia-gibddfines"
+      }
     },
     {
       "slug": "store-ru-debia-cablecalc",
@@ -4311,7 +5146,12 @@
           "checkedMarket": "RU"
         }
       ],
-      "officialPage": "https://debia.ru/games/cablecalc"
+      "officialPage": "https://debia.ru/games/cablecalc",
+      "editorialPosition": {
+        "category": "tools",
+        "rank": 18,
+        "page": "categories/tools.md#store-ru-debia-cablecalc"
+      }
     },
     {
       "slug": "store-ru-debia-nonogramru",
@@ -4348,7 +5188,12 @@
           "verificationSource": "https://debia.ru/games/nonogramru"
         }
       ],
-      "officialPage": "https://debia.ru/games/nonogramru"
+      "officialPage": "https://debia.ru/games/nonogramru",
+      "editorialPosition": {
+        "category": "word-puzzle",
+        "rank": 13,
+        "page": "categories/word-puzzle.md#store-ru-debia-nonogramru"
+      }
     }
   ],
   "counts": {
@@ -4359,5 +5204,6 @@
     "withFirstPartyPage": 163,
     "appGalleryListings": 46
   },
-  "schema": "catalog.schema.json"
+  "schema": "catalog.schema.json",
+  "editorialRankings": "rankings.json"
 }

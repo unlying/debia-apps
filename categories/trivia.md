@@ -1,17 +1,187 @@
-# Викторины — DeBIA
+# Викторины — рейтинг DeBIA
 
-Подборка DeBIA в алфавитном порядке.
+В одних играх нужно вспомнить распространённый ответ, в других — узнать станцию по фото или проверить утверждение. Выбирай по виду задания и теме, а не только по месту.
 
-- [Зум Фото 2: угадай предмет](../apps/store-com-debia-zoomphoto2.md) — 250 предметов по фрагментам фото. Уменьшай кадр и открывай буквы. [Google Play](https://play.google.com/store/apps/details?id=com.debia.zoomphoto2&hl=ru) · [RuStore](https://www.rustore.ru/catalog/app/com.debia.zoomphoto2)
-- [Правда или ложь: викторина](../apps/store-com-debia-trueorfalse.md) — Проверь знания: выбирай ответ, читай пояснения и продолжай с сохранённого места. [Google Play](https://play.google.com/store/apps/details?id=com.debia.trueorfalse&hl=ru) · [App Store](https://apps.apple.com/ru/app/id1204929564) · [RuStore](https://www.rustore.ru/catalog/app/com.debia.trueorfalse) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C119866695)
-- [Сто ответов: викторина](../apps/store-com-debia-hundred.md) — 625 вопросов и шесть популярных ответов. Какие слова вспомнишь ты? [Google Play](https://play.google.com/store/apps/details?id=com.debia.hundred&hl=ru) · [App Store](https://apps.apple.com/ru/app/id1031363107) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C119734015)
-- [Угадай город 2017](../apps/2017.md) — Узнай 106 мест по фотографиям на семи языках. [Google Play](https://play.google.com/store/apps/details?id=com.debia.guesscity2&hl=ru)
-- [Угадай город по фото: квиз](../apps/store-com-debia-guesscity.md) — Узнайте 106 городов мира по фотографиям и достопримечательностям офлайн! [Google Play](https://play.google.com/store/apps/details?id=com.debia.guesscity&hl=ru) · [App Store](https://apps.apple.com/ru/app/id879914445)
-- [Угадай животное 2](../apps/store-com-debia-guessanimal2.md) — Узнай животное по чёрно-белому фото. 75 животных, семь языков. [Google Play](https://play.google.com/store/apps/details?id=com.debia.guessanimal2&hl=ru)
-- [Угадай животное по фото: игра](../apps/store-com-debia-guessanimal.md) — Фото-викторина: 75 животных и птиц, подсказки и уровни для всей семьи офлайн! [Google Play](https://play.google.com/store/apps/details?id=com.debia.guessanimal&hl=ru) · [App Store](https://apps.apple.com/ru/app/id1016608311) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C119866913)
-- [Угадай картинку: слова по фото](../apps/store-com-debia-guesspicture.md) — Открывайте фото по клеткам и угадывайте слово: 250 уровней офлайн! [Google Play](https://play.google.com/store/apps/details?id=com.debia.guesspicture&hl=ru)
-- [Угадай станцию метро](../apps/store-com-debia-metro.md) — Узнайте станции пяти городов по фотографиям и соберите названия. [Google Play](https://play.google.com/store/apps/details?id=com.debia.metro&hl=ru) · [App Store](https://apps.apple.com/ru/app/id919057891)
-- [Угадай танк: викторина](../apps/store-com-debia-tanks.md) — 435 изображений танков, четыре ответа и рекорд правильных ответов. [Google Play](https://play.google.com/store/apps/details?id=com.debia.tanks&hl=ru) · [App Store](https://apps.apple.com/ru/app/id1109664261)
-- [Узнай себя — тесты](../apps/store-com-debia-cityforyou.md) — 144 теста о тебе: зодиак, кино, еда и любовь. Тест дня — каждый день! [Google Play](https://play.google.com/store/apps/details?id=com.debia.cityforyou&hl=ru)
-- [Что в кадре? Угадай по фото](../apps/store-com-debia-zoomphoto.md) — Угадайте предмет по увеличенному фрагменту фотографии! Викторина офлайн. [Google Play](https://play.google.com/store/apps/details?id=com.debia.zoomphoto&hl=ru) · [App Store](https://apps.apple.com/ru/app/id660188434)
-- [Что спрятано? Угадай картинку](../apps/store-com-debia-guesspicture2.md) — Открывайте фрагменты картинки и угадывайте спрятанное слово офлайн! [Google Play](https://play.google.com/store/apps/details?id=com.debia.guesspicture2&hl=ru)
+**Как расставили места:** Разнообразие вопросов, роль подсказок и пояснений, широта темы и ясность отличий между похожими выпусками.
+
+**С чего начать:** [Правда или ложь: викторина](../apps/store-com-debia-trueorfalse.md) · [Сто ответов: викторина](../apps/store-com-debia-hundred.md) · [Зум Фото 2: угадай предмет](../apps/store-com-debia-zoomphoto2.md).
+
+<details>
+<summary>Перейти к позиции</summary>
+
+- [1. Правда или ложь: викторина](#store-com-debia-trueorfalse)
+- [2. Сто ответов: викторина](#store-com-debia-hundred)
+- [3. Зум Фото 2: угадай предмет](#store-com-debia-zoomphoto2)
+- [4. Угадай картинку: слова по фото](#store-com-debia-guesspicture)
+- [5. Угадай город по фото: квиз](#store-com-debia-guesscity)
+- [6. Угадай животное по фото: игра](#store-com-debia-guessanimal)
+- [7. Угадай станцию метро](#store-com-debia-metro)
+- [8. Угадай животное 2](#store-com-debia-guessanimal2)
+- [9. 4 Sport Фото 1 слово](#4-sport-1)
+- [10. Угадай город 2017](#2017)
+- [11. Угадай танк: викторина](#store-com-debia-tanks)
+- [12. Что в кадре? Угадай по фото](#store-com-debia-zoomphoto)
+- [13. Что спрятано? Угадай картинку](#store-com-debia-guesspicture2)
+- [14. Узнай себя — тесты](#store-com-debia-cityforyou)
+
+</details>
+
+## Места и отличия
+
+<a name="store-com-debia-trueorfalse"></a>
+### 1. [Правда или ложь: викторина](../apps/store-com-debia-trueorfalse.md)
+
+**Кому подойдёт:** Узнавать новое даже после неверного ответа
+
+**Чем выделяется:** После выбора «правда» или «ложь» можно прочитать пояснение. Сохранение места позволяет вернуться к вопросам позже.
+
+**Что стоит учесть:** Выбор из двух вариантов проще, чем самостоятельный подбор шести ответов в «Сто ответов».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.trueorfalse&hl=ru) · [App Store](https://apps.apple.com/ru/app/id1204929564) · [RuStore](https://www.rustore.ru/catalog/app/com.debia.trueorfalse) · [AppGallery](https://appgallery.huawei.com/app/C119866695)
+
+<a name="store-com-debia-hundred"></a>
+### 2. [Сто ответов: викторина](../apps/store-com-debia-hundred.md)
+
+**Кому подойдёт:** В компании вспоминать популярные ответы
+
+**Чем выделяется:** В 625 вопросах нужно вспомнить по шесть популярных ответов. Один вопрос даёт повод перебрать несколько ассоциаций и поспорить, какая окажется в списке.
+
+**Что стоит учесть:** Здесь важна популярность ответа, а не истинность утверждения, как в «Правда или ложь».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.hundred&hl=ru) · [App Store](https://apps.apple.com/ru/app/id1031363107) · [AppGallery](https://appgallery.huawei.com/app/C119734015)
+
+<a name="store-com-debia-zoomphoto2"></a>
+### 3. [Зум Фото 2: угадай предмет](../apps/store-com-debia-zoomphoto2.md)
+
+**Кому подойдёт:** Узнавать предметы по крупным деталям
+
+**Чем выделяется:** В игре 250 предметов, а при затруднении можно уменьшить масштаб или открыть букву. Можно выбирать между зрительной и буквенной подсказкой.
+
+**Что стоит учесть:** Для тех, кто хочет сам выбирать, какой кусочек снимка открыть, у «Угадай картинку» другой формат: сетка клеток.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.zoomphoto2&hl=ru) · [RuStore](https://www.rustore.ru/catalog/app/com.debia.zoomphoto2)
+
+<a name="store-com-debia-guesspicture"></a>
+### 4. [Угадай картинку: слова по фото](../apps/store-com-debia-guesspicture.md)
+
+**Кому подойдёт:** Открывать только нужные клетки фотографии
+
+**Чем выделяется:** Фотография открывается по клеткам, и игрок сам решает, сколько изображения нужно увидеть для ответа. Заявлены 250 офлайн-уровней.
+
+**Что стоит учесть:** Если интереснее постепенно отдалять один увеличенный фрагмент, выбирайте «Зум Фото 2».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.guesspicture&hl=ru)
+
+<a name="store-com-debia-guesscity"></a>
+### 5. [Угадай город по фото: квиз](../apps/store-com-debia-guesscity.md)
+
+**Кому подойдёт:** Узнавать города мира по достопримечательностям
+
+**Чем выделяется:** Офлайн-квиз предлагает 106 городов и фотографии достопримечательностей. Подходит для практики географии через визуальные ориентиры.
+
+**Что стоит учесть:** Если важна возможность играть на другом языке, у «Угадай город 2017» прямо заявлено семь языков.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.guesscity&hl=ru) · [App Store](https://apps.apple.com/ru/app/id879914445)
+
+<a name="store-com-debia-guessanimal"></a>
+### 6. [Угадай животное по фото: игра](../apps/store-com-debia-guessanimal.md)
+
+**Кому подойдёт:** Узнавать животных и птиц всей семьёй
+
+**Чем выделяется:** В подборке 75 животных и птиц; есть уровни и подсказки, играть можно офлайн. Подсказка помогает, если вид знаком, но название не вспоминается.
+
+**Что стоит учесть:** Если хотите узнавать животных без помощи цвета, такой формат прямо заявлен в «Угадай животное 2».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.guessanimal&hl=ru) · [App Store](https://apps.apple.com/ru/app/id1016608311) · [AppGallery](https://appgallery.huawei.com/app/C119866913)
+
+<a name="store-com-debia-metro"></a>
+### 7. [Угадай станцию метро](../apps/store-com-debia-metro.md)
+
+**Кому подойдёт:** Узнавать станции по интерьерам и собирать названия
+
+**Чем выделяется:** Викторина использует фотографии станций пяти городов. Ответ нужно собрать, поэтому мало вспомнить внешний вид: нужно ещё назвать станцию.
+
+**Что стоит учесть:** Это более узкая тема, чем в «Угадай город по фото»: здесь ориентир — станция, а не городская достопримечательность.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.metro&hl=ru) · [App Store](https://apps.apple.com/ru/app/id919057891)
+
+<a name="store-com-debia-guessanimal2"></a>
+### 8. [Угадай животное 2](../apps/store-com-debia-guessanimal2.md)
+
+**Кому подойдёт:** Распознавать животных по чёрно-белым снимкам
+
+**Чем выделяется:** В игре 75 животных и семь языков. Монохромные снимки заставляют полагаться на форму, рисунок и другие детали вместо цвета.
+
+**Что стоит учесть:** Если нужен офлайн-режим с явно заявленными подсказками, эти возможности подтверждены у «Угадай животное по фото».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.guessanimal2&hl=ru)
+
+<a name="4-sport-1"></a>
+### 9. [4 Sport Фото 1 слово](../apps/4-sport-1.md)
+
+**Кому подойдёт:** Разгадывать спортивные ассоциации по фотографиям.
+
+**Чем выделяется:** Нужно найти одно слово, которое связывает четыре спортивных фото. Спортивная тема здесь работает как подсказка к словесному заданию, а не как декорация для матча.
+
+**Что стоит учесть:** Если хочется управлять спортсменом и видеть результат удара, вместо фото-загадки открой Padel 99.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.foursportpics1word&hl=ru)
+
+<a name="2017"></a>
+### 10. [Угадай город 2017](../apps/2017.md)
+
+**Кому подойдёт:** Угадывать места по фотографиям на разных языках
+
+**Чем выделяется:** В карточке заявлены 106 мест и семь языков. Это вариант для тех, кому важно выбирать язык одной и той же игры.
+
+**Что стоит учесть:** У «Угадай город по фото: квиз» отдельно заявлена игра офлайн; карточка этой версии её не подтверждает.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.guesscity2&hl=ru)
+
+<a name="store-com-debia-tanks"></a>
+### 11. [Угадай танк: викторина](../apps/store-com-debia-tanks.md)
+
+**Кому подойдёт:** Узнавать танки по изображениям в квизе
+
+**Чем выделяется:** На 435 изображений танков предусмотрен формат с четырьмя вариантами ответа. Игра записывает рекорд правильных ответов, чтобы было с чем сравнить следующую попытку.
+
+**Что стоит учесть:** Узкая тема и готовые варианты ответа: для викторины на разные темы без привязки к технике лучше «Правда или ложь».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.tanks&hl=ru) · [App Store](https://apps.apple.com/ru/app/id1109664261)
+
+<a name="store-com-debia-zoomphoto"></a>
+### 12. [Что в кадре? Угадай по фото](../apps/store-com-debia-zoomphoto.md)
+
+**Кому подойдёт:** Разгадывать увеличенные фотографии без интернета
+
+**Чем выделяется:** Игра предлагает узнать предмет по увеличенному фрагменту. Это прямой формат на зрительную догадку, доступный офлайн.
+
+**Что стоит учесть:** Количество предметов и две конкретные подсказки подтверждены у «Зум Фото 2», а в описании этой версии не уточнены.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.zoomphoto&hl=ru) · [App Store](https://apps.apple.com/ru/app/id660188434)
+
+<a name="store-com-debia-guesspicture2"></a>
+### 13. [Что спрятано? Угадай картинку](../apps/store-com-debia-guesspicture2.md)
+
+**Кому подойдёт:** Угадать слово по открытым фрагментам картинки
+
+**Чем выделяется:** Можно открыть часть картинки и попробовать назвать спрятанное слово, не видя всего изображения. Доступна офлайн-игра.
+
+**Что стоит учесть:** Если перед скачиванием важен подтверждённый объём, у «Угадай картинку: слова по фото» указаны 250 уровней, здесь число не названо.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.guesspicture2&hl=ru)
+
+<a name="store-com-debia-cityforyou"></a>
+### 14. [Узнай себя — тесты](../apps/store-com-debia-cityforyou.md)
+
+**Кому подойдёт:** Выбрать лёгкий тест по настроению
+
+**Чем выделяется:** В подборке 144 развлекательных теста о кино, еде, зодиаке и отношениях, есть тест дня. Это повод открыть один тест, не выбирая из всего списка.
+
+**Что стоит учесть:** Подходит для развлечения, а не для проверки фактических знаний или психологической оценки.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.cityforyou&hl=ru)
+
+## Как выбрать под конкретную задачу
+
+- [Фото-викторины: города, животные и предметы крупным планом](../guides/photo-quizzes.md)

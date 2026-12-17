@@ -1,11 +1,86 @@
-# Аркады и экшен — DeBIA
+# Аркады и экшен — рейтинг DeBIA
 
-Подборка DeBIA в алфавитном порядке.
+Хочется поставить рекорд за минуту или пройти тактическое подземелье? Сначала игры, где действие понятно с первого нажатия, затем варианты, в которых важнее развитие и планирование.
 
-- [Clash of Lines: Пираты](../apps/clash-of-lines.md) — Соединяйте ресурсы, отражайте атаки кораблей и выбирайте девять способностей. [Google Play](https://play.google.com/store/apps/details?id=com.debia.clashoflines&hl=ru)
-- [Crazy Fish Tank](../apps/crazy-fish-tank.md) — Растите рыб, собирайте монеты и защищайте аквариум от пришельцев. [Google Play](https://play.google.com/store/apps/details?id=com.debia.aquarium&hl=ru) · [App Store](https://apps.apple.com/ru/app/id888649216)
-- [Flippy Cube: Полёт в лесу](../apps/flippy-cube.md) — Нажимай вовремя, пролетай сквозь лесные пропасти и побей личный рекорд офлайн! [Google Play](https://play.google.com/store/apps/details?id=com.debia.flippycube&hl=ru) · [RuStore](https://www.rustore.ru/catalog/app/com.debia.flippycube)
-- [Limited Shots](../apps/limited-shots.md) — Сколько кораблей вы сможете уничтожить ограниченным количеством выстрелов? [Google Play](https://play.google.com/store/apps/details?id=com.debia.limitedshots&hl=ru)
-- [Mobile Dungeons Roguelike RPG](../apps/mobile-dungeons-roguelike-rpg.md) — Лучший рогалик игры для устройств Android. [Google Play](https://play.google.com/store/apps/details?id=com.debia.mobiledungeon&hl=ru)
-- [Mobile Dungeons RPG Rogue Game](../apps/mobile-dungeons-rpg-rogue-game.md) — A compact tactical dungeon adventure with seven distinct heroes and four dungeon types. [App Store](https://apps.apple.com/ru/app/id707436139)
-- [Поймай котят: аркада офлайн](../apps/store-com-debia-squares100.md) — Лови 100 котят в движущиеся корзины! Быстрая аркада на реакцию без интернета. [Google Play](https://play.google.com/store/apps/details?id=com.debia.squares100&hl=ru) · [App Store](https://apps.apple.com/ru/app/id1046268804) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C119731343)
+**Как расставили места:** Понятность основного действия, пригодность для быстрой игры и глубина дополнительных решений.
+
+**С чего начать:** [Поймай котят: аркада офлайн](../apps/store-com-debia-squares100.md) · [Flippy Cube: Полёт в лесу](../apps/flippy-cube.md) · [Limited Shots](../apps/limited-shots.md).
+
+## Места и отличия
+
+<a name="store-com-debia-squares100"></a>
+### 1. [Поймай котят: аркада офлайн](../apps/store-com-debia-squares100.md)
+
+**Кому подойдёт:** Ловить падающих котят в движущиеся корзины
+
+**Чем выделяется:** Нужно следить за движением корзин и выбирать момент, когда котёнок окажется над ними. Офлайн-формат подходит для короткой игры без сети.
+
+**Что стоит учесть:** Во Flippy Cube вы удерживаете в воздухе один объект, а здесь внимание уходит на движущуюся цель для поимки.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.squares100&hl=ru) · [App Store](https://apps.apple.com/ru/app/id1046268804) · [AppGallery](https://appgallery.huawei.com/app/C119731343)
+
+<a name="flippy-cube"></a>
+### 2. [Flippy Cube: Полёт в лесу](../apps/flippy-cube.md)
+
+**Кому подойдёт:** Пролетать лесные препятствия на точность
+
+**Чем выделяется:** Своевременное нажатие помогает провести куб через пропасть. Личный рекорд даёт простую цель для следующей попытки без сети.
+
+**Что стоит учесть:** В Limited Shots точность связана с расходом запаса выстрелов, а не с поддержанием полёта.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.flippycube&hl=ru) · [RuStore](https://www.rustore.ru/catalog/app/com.debia.flippycube)
+
+<a name="limited-shots"></a>
+### 3. [Limited Shots](../apps/limited-shots.md)
+
+**Кому подойдёт:** Уничтожать корабли с ограниченным запасом выстрелов
+
+**Чем выделяется:** Каждый выстрел расходует конечный запас, поэтому попадания влияют на то, сколько кораблей удастся уничтожить.
+
+**Что стоит учесть:** Если хочется собирать ресурсы и выбирать способности, эти механики заявлены в Clash of Lines.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.limitedshots&hl=ru)
+
+<a name="crazy-fish-tank"></a>
+### 4. [Crazy Fish Tank](../apps/crazy-fish-tank.md)
+
+**Кому подойдёт:** Растить рыб и оборонять аквариум
+
+**Чем выделяется:** Уход за рыбами и сбор монет чередуются с защитой от пришельцев. Это вариант для тех, кому интересна не только реакция, но и развитие аквариума.
+
+**Что стоит учесть:** Для одного действия без хозяйственной части лучше Flippy Cube.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.aquarium&hl=ru) · [App Store](https://apps.apple.com/ru/app/id888649216)
+
+<a name="clash-of-lines"></a>
+### 5. [Clash of Lines: Пираты](../apps/clash-of-lines.md)
+
+**Кому подойдёт:** Соединять ресурсы и отражать атаки кораблей
+
+**Чем выделяется:** Соединение ресурсов сочетается с отражением атак и выбором из девяти способностей. Здесь интересно выбирать, чем отвечать на угрозу, а не только попадать по цели.
+
+**Что стоит учесть:** Если нужна только задача на экономию выстрелов, лучше Limited Shots.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.clashoflines&hl=ru)
+
+<a name="mobile-dungeons-rpg-rogue-game"></a>
+### 6. [Mobile Dungeons RPG Rogue Game](../apps/mobile-dungeons-rpg-rogue-game.md)
+
+**Кому подойдёт:** Подбирать героя для тактического похода в подземелье на iOS
+
+**Чем выделяется:** Карточка указывает семь разных героев и четыре типа подземелий. Это даёт ориентир тем, кто хочет менять героя и место действия между походами.
+
+**Что стоит учесть:** В каталоге у этой позиции проверен App Store; не следует автоматически переносить её заявленные режимы на одноимённый Android-рогалик.
+
+**Установить:** [App Store](https://apps.apple.com/ru/app/id707436139)
+
+<a name="mobile-dungeons-roguelike-rpg"></a>
+### 7. [Mobile Dungeons Roguelike RPG](../apps/mobile-dungeons-roguelike-rpg.md)
+
+**Кому подойдёт:** Искать ролевой рогалик с подземельями на Android
+
+**Чем выделяется:** У этой версии подтверждены отдельная карточка Google Play и ролевой жанр. Это практичный ориентир, если вы ищете подземелья на Android, а не короткую игру на реакцию.
+
+**Что стоит учесть:** Официальное описание этой версии не раскрывает набор героев и подземелий так подробно, как карточка Mobile Dungeons RPG Rogue Game на iOS.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.mobiledungeon&hl=ru)

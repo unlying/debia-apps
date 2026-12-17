@@ -1,10 +1,135 @@
-# Здоровье и привычки — DeBIA
+# Здоровье и привычки — рейтинг DeBIA
 
-Подборка DeBIA в алфавитном порядке.
+В подборке есть дневники, напоминания, калькуляторы и справочники. Они помогают упорядочить записи и подготовить вопросы для врача, но не заменяют медицинскую помощь.
 
-- [Белый шум для сна](../apps/store-ru-debia-whitenoisesleep.md) — Три вида шума, свои звуковые лупы и мягкое затухание. Всё оффлайн. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.whitenoisesleep&hl=ru)
-- [Калькулятор беременности](../apps/store-ru-debia-pregnancyweeks.md) — Срок и ПДР, недели развития, обследования и личные заметки офлайн. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.pregnancyweeks&hl=ru)
-- [КБЖУ: счётчик калорий](../apps/store-ru-debia-kbzhudiary.md) — Дневник питания и порций, 500 продуктов USDA, расчёт БЖУ и записи веса офлайн. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.kbzhudiary&hl=ru) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C119927813)
-- [Пилюля: Приём лекарств](../apps/store-ru-debia-pilltracker.md) — Офлайн напоминания о таблетках и витаминах, учёт пачек, семья и PDF для врача. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.pilltracker&hl=ru)
-- [Расшифровка анализов](../apps/store-ru-debia-labtestsguide.md) — 60 показателей, синонимы и подготовка. Офлайн-справочник без личных результатов. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.labtestsguide&hl=ru)
-- [Счётчик схваток](../apps/store-ru-debia-contractiontimer.md) — Отмечайте схватки одной кнопкой. История, график и заметки — офлайн. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.contractiontimer&hl=ru)
+**Как расставили места:** Выше ставим инструменты, которые помогают регулярно вести записи, напоминать о действиях или брать данные на приём. Разовые калькуляторы и справочники оцениваем по ясности их задачи и границ применения.
+
+**С чего начать:** [Пилюля: Приём лекарств](../apps/store-ru-debia-pilltracker.md) · [CycleCare Offline](../apps/cyclecare-offline.md) · [КБЖУ: счётчик калорий](../apps/store-ru-debia-kbzhudiary.md).
+
+<details>
+<summary>Перейти к позиции</summary>
+
+- [1. Пилюля: Приём лекарств](#store-ru-debia-pilltracker)
+- [2. CycleCare Offline](#cyclecare-offline)
+- [3. КБЖУ: счётчик калорий](#store-ru-debia-kbzhudiary)
+- [4. Трекер воды: питьевой дневник](#store-ru-debia-watertracker)
+- [5. Калькулятор беременности](#store-ru-debia-pregnancyweeks)
+- [6. Счётчик схваток](#store-ru-debia-contractiontimer)
+- [7. Разминка для глаз 20-20-20](#20-20-20)
+- [8. Расшифровка анализов](#store-ru-debia-labtestsguide)
+- [9. Белый шум для сна](#store-ru-debia-whitenoisesleep)
+- [10. Календарь прививок ребёнка](#store-ru-debia-vaccinecalendar)
+
+</details>
+
+## Места и отличия
+
+<a name="store-ru-debia-pilltracker"></a>
+### 1. [Пилюля: Приём лекарств](../apps/store-ru-debia-pilltracker.md)
+
+**Кому подойдёт:** Вести расписание приёма и следить за запасом
+
+**Чем выделяется:** Офлайн-напоминания о лекарствах и витаминах сочетаются с учётом пачек и семейным режимом. PDF даёт возможность взять записи на приём, не показывая весь телефон.
+
+**Что стоит учесть:** Это органайзер назначений: он не подбирает дозу и не решает, как поступить при пропуске.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.pilltracker&hl=ru)
+
+<a name="cyclecare-offline"></a>
+### 2. [CycleCare Offline](../apps/cyclecare-offline.md)
+
+**Кому подойдёт:** Вести календарь цикла и дневник симптомов
+
+**Чем выделяется:** Календарь, прогнозы и записи симптомов помогают смотреть на собственную историю в одном месте. В карточке также заявлено резервное копирование.
+
+**Что стоит учесть:** Прогноз не подтверждает овуляцию и не служит методом контрацепции.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.cyclecare&hl=ru)
+
+<a name="store-ru-debia-kbzhudiary"></a>
+### 3. [КБЖУ: счётчик калорий](../apps/store-ru-debia-kbzhudiary.md)
+
+**Кому подойдёт:** Записывать порции, калории и БЖУ
+
+**Чем выделяется:** Офлайн-дневник соединяет порции, расчёт белков, жиров и углеводов и записи веса. База из 500 продуктов USDA даёт отправную точку для записи основных продуктов.
+
+**Что стоит учесть:** База не охватывает всё, что продаётся в вашем магазине; значения конкретного продукта лучше сверять с этикеткой.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.kbzhudiary&hl=ru) · [AppGallery](https://appgallery.huawei.com/app/C119927813)
+
+<a name="store-ru-debia-watertracker"></a>
+### 4. [Трекер воды: питьевой дневник](../apps/store-ru-debia-watertracker.md)
+
+**Кому подойдёт:** Отмечать воду и видеть личную цель
+
+**Чем выделяется:** Дневник совмещает записи воды, личную цель, тихие часы и виджет. Это даёт быстрый доступ к привычке без регистрации.
+
+**Что стоит учесть:** Это журнал воды, а не еды: для порций, калорий и БЖУ лучше подойдёт «КБЖУ».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.watertracker&hl=ru)
+
+<a name="store-ru-debia-pregnancyweeks"></a>
+### 5. [Калькулятор беременности](../apps/store-ru-debia-pregnancyweeks.md)
+
+**Кому подойдёт:** Держать под рукой срок, даты и заметки
+
+**Чем выделяется:** Калькулятор показывает ориентировочный срок и предполагаемую дату родов. Информация по неделям, обследования и личные заметки собраны офлайн, что удобно при подготовке вопросов к приёму.
+
+**Что стоит учесть:** Для записи уже начавшихся схваток лучше «Счётчик схваток»; расчётная дата не заменяет оценку врача.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.pregnancyweeks&hl=ru)
+
+<a name="store-ru-debia-contractiontimer"></a>
+### 6. [Счётчик схваток](../apps/store-ru-debia-contractiontimer.md)
+
+**Кому подойдёт:** Отмечать схватки без ручного подсчёта времени
+
+**Чем выделяется:** Одной кнопкой можно отмечать схватки, а потом посмотреть историю и график. Заметки и офлайн-режим позволяют вести запись без подключения.
+
+**Что стоит учесть:** В отличие от калькулятора беременности, это таймер событий, а не календарь; график не определяет, когда нужна медицинская помощь.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.contractiontimer&hl=ru)
+
+<a name="20-20-20"></a>
+### 7. [Разминка для глаз 20-20-20](../apps/20-20-20.md)
+
+**Кому подойдёт:** Вспоминать о паузах при работе за экраном
+
+**Чем выделяется:** Приложение предлагает перерывы, чтобы посмотреть вдаль, лёгкую гимнастику и локальный дневник. Тихие часы позволяют не получать напоминания в неудобное время.
+
+**Что стоит учесть:** «FocusGarden» лучше подходит для разбиения самой работы на сессии; здесь основной сценарий — перерыв от экрана.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.eyerest20&hl=ru) · [AppGallery](https://appgallery.huawei.com/app/C120016393)
+
+<a name="store-ru-debia-labtestsguide"></a>
+### 8. [Расшифровка анализов](../apps/store-ru-debia-labtestsguide.md)
+
+**Кому подойдёт:** Уточнить название анализа и подготовить вопросы
+
+**Чем выделяется:** Офлайн-справочник охватывает 60 показателей, их синонимы и подготовку. Это полезно, когда на направлении и бланке лаборатории один показатель назван по-разному.
+
+**Что стоит учесть:** Личных результатов в справочнике нет: он объясняет термины, но не интерпретирует ваш анализ.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.labtestsguide&hl=ru)
+
+<a name="store-ru-debia-whitenoisesleep"></a>
+### 9. [Белый шум для сна](../apps/store-ru-debia-whitenoisesleep.md)
+
+**Кому подойдёт:** Включить звуковой фон перед сном
+
+**Чем выделяется:** Три вида шума, собственные звуковые лупы и плавное затухание доступны офлайн. Можно настроить фон так, чтобы он закончился без резкого обрыва.
+
+**Что стоит учесть:** В отличие от дневника, это проигрыватель, а не средство оценки сна или лечения бессонницы.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.whitenoisesleep&hl=ru)
+
+<a name="store-ru-debia-vaccinecalendar"></a>
+### 10. [Календарь прививок ребёнка](../apps/store-ru-debia-vaccinecalendar.md)
+
+**Кому подойдёт:** Держать под рукой отметки о прививках ребёнка
+
+**Чем выделяется:** Возрастные вехи, личные отметки и напоминания собраны без аккаунта. Родителю проще записать, что нужно обсудить на следующем приёме.
+
+**Что стоит учесть:** Личные отметки не заменяют медицинскую карту, а индивидуальный график нужно сверять с врачом.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.vaccinecalendar&hl=ru)

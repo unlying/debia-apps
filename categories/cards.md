@@ -1,14 +1,140 @@
-# Карточные и настольные игры — DeBIA
+# Карточные и настольные игры — рейтинг DeBIA
 
-Подборка DeBIA в алфавитном порядке.
+Нужна быстрая партия против ботов, длинная дуэль в нардах или десять минут за пасьянсом? Сначала выбирай формат партии, а не просто ближайшее место в десятке.
 
-- [Marblo: шарики и карты](../apps/marblo.md) — Командная настольная игра: шарики ходят по картам, двое против двоих [Google Play](https://play.google.com/store/apps/details?id=com.unbravery.marblo&hl=ru)
-- [Scoresheet App for Harmonies](../apps/scoresheet-app-for-harmonies.md) — Идеальный компаньон для ваших приключений в Harmonies или 7 Wonders! [Google Play](https://play.google.com/store/apps/details?id=com.debia.scoresheet&hl=ru) · [App Store](https://apps.apple.com/ru/app/id6740182652)
-- [Zoonomics: зоопарк из карт](../apps/zoonomics.md) — Карточная головоломка: девять ходов, девять вольеров и 78 фэнтезийных зверей [Google Play](https://play.google.com/store/apps/details?id=com.unbravery.zoonomics&hl=ru)
-- [Длинные Нарды: Классика офлайн](../apps/store-ru-debia-nardy.md) — Канонические длинные и короткие нарды офлайн! Сильный ИИ, игра вдвоём, 4 доски [Google Play](https://play.google.com/store/apps/details?id=ru.debia.nardy&hl=ru) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C120015809)
-- [Дурак Офлайн](../apps/durak-offline.md) — Подкидной и переводной дурак против ботов. Можно начать партию без ожидания других игроков. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.durak&hl=ru)
-- [Мат в 1 и 2 хода: шахматы](../apps/store-ru-debia-chessmatepuzzles.md) — 300 шахматных задач офлайн. Все верные ходы, звёзды и понятный прогресс. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.chessmatepuzzles&hl=ru) · [RuStore](https://www.rustore.ru/catalog/app/ru.debia.chessmatepuzzles) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C119927819)
-- [Пасьянс Косынка классический](../apps/store-com-debia-solitaire.md) — Классический карточный пасьянс Косынка (Солитер) с отменой хода офлайн! [Google Play](https://play.google.com/store/apps/details?id=com.debia.solitaire&hl=ru) · [App Store](https://apps.apple.com/ru/app/id1112394832) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C119734381)
-- [Пасьянс Косынка Солитер](../apps/store-ru-debia-solitaireklondike.md) — Классическая Косынка: отмена ходов, подсказки и раздача дня. Играйте офлайн. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.solitaireklondike&hl=ru) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C120016843)
-- [Пасьянс Паук: 1, 2 и 4 масти](../apps/1-2-4.md) — Классический Пасьянс Паук офлайн: 1, 2 и 4 масти, крупные карты, раздача дня! [Google Play](https://play.google.com/store/apps/details?id=ru.debia.spidersolitaire&hl=ru) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C120015939)
-- [Пасьянс Пирамида](../apps/store-ru-debia-solitairepyramid.md) — Собирайте пары до 13: ежедневная раздача, подсказки, отмена и игра без сети. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.solitairepyramid&hl=ru) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C120016869)
+**Как расставили места:** Ставим выше игры с понятной целью, к которым легко вернуться в одиночку или за одним столом. Отдельно смотрим, даёт ли игра ещё один режим, новую степень сложности или удобный способ учиться.
+
+**С чего начать:** [Дурак Офлайн](../apps/durak-offline.md) · [Длинные Нарды: Классика офлайн](../apps/store-ru-debia-nardy.md) · [Мат в 1 и 2 хода: шахматы](../apps/store-ru-debia-chessmatepuzzles.md).
+
+<details>
+<summary>Перейти к позиции</summary>
+
+- [1. Дурак Офлайн](#durak-offline)
+- [2. Длинные Нарды: Классика офлайн](#store-ru-debia-nardy)
+- [3. Мат в 1 и 2 хода: шахматы](#store-ru-debia-chessmatepuzzles)
+- [4. Пасьянс Косынка Солитер](#store-ru-debia-solitaireklondike)
+- [5. Пасьянс Паук: 1, 2 и 4 масти](#1-2-4)
+- [6. Zoonomics: зоопарк из карт](#zoonomics)
+- [7. Marblo: шарики и карты](#marblo)
+- [8. Пасьянс Пирамида](#store-ru-debia-solitairepyramid)
+- [9. Пасьянс Косынка классический](#store-com-debia-solitaire)
+- [10. Scoresheet App for Harmonies](#scoresheet-app-for-harmonies)
+
+</details>
+
+## Места и отличия
+
+<a name="durak-offline"></a>
+### 1. [Дурак Офлайн](../apps/durak-offline.md)
+
+**Кому подойдёт:** Сыграть в подкидного или переводного дурака без ожидания соперника.
+
+**Чем выделяется:** За одну установку получаешь два знакомых варианта правил. Боты делают игру готовой к короткой партии в дороге, когда не хочется собирать стол.
+
+**Что стоит учесть:** Для двух людей, которые хотят играть друг против друга, а не против ботов, начни с «Длинных Нард».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.durak&hl=ru)
+
+<a name="store-ru-debia-nardy"></a>
+### 2. [Длинные Нарды: Классика офлайн](../apps/store-ru-debia-nardy.md)
+
+**Кому подойдёт:** Сыграть с другом в нарды или выбрать соперника для одиночной партии.
+
+**Чем выделяется:** Длинные и короткие нарды собраны в одном месте, а очная игра вдвоём работает без интернета. Это лучший выбор в подборке, если хочется чередовать две версии одной настольной классики.
+
+**Что стоит учесть:** Партия требует больше внимания к положению фишек; для игры за один короткий перерыв проще открыть «Косынку».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.nardy&hl=ru) · [AppGallery](https://appgallery.huawei.com/app/C120015809)
+
+<a name="store-ru-debia-chessmatepuzzles"></a>
+### 3. [Мат в 1 и 2 хода: шахматы](../apps/store-ru-debia-chessmatepuzzles.md)
+
+**Кому подойдёт:** Потренировать тактику, не начиная целую шахматную партию.
+
+**Чем выделяется:** Триста задач на мат в один или два хода учат искать решающий ход в готовой позиции. Несколько правильных решений засчитываются, а звёзды отмечают прогресс по задачам.
+
+**Что стоит учесть:** Это подборка задач, а не игра с партнёром от первого до последнего хода.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.chessmatepuzzles&hl=ru) · [RuStore](https://www.rustore.ru/catalog/app/ru.debia.chessmatepuzzles) · [AppGallery](https://appgallery.huawei.com/app/C119927819)
+
+<a name="store-ru-debia-solitaireklondike"></a>
+### 4. [Пасьянс Косынка Солитер](../apps/store-ru-debia-solitaireklondike.md)
+
+**Кому подойдёт:** Открывать новую «Косынку» каждый день.
+
+**Чем выделяется:** В одной игре есть ежедневная раздача, подсказки и отмена хода. Можно попробовать собственное решение и вернуться назад, если выбранный ход закрыл полезный столбец.
+
+**Что стоит учесть:** Если раскладывать по порядку уже привычно, «Паук» меняет задачу: важнее сначала собрать масть внутри расклада.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.solitaireklondike&hl=ru) · [AppGallery](https://appgallery.huawei.com/app/C120016843)
+
+<a name="1-2-4"></a>
+### 5. [Пасьянс Паук: 1, 2 и 4 масти](../apps/1-2-4.md)
+
+**Кому подойдёт:** Поменять сложность пасьянса через число мастей.
+
+**Чем выделяется:** Режимы на одну, две и четыре масти дают конкретный способ повысить сложность, когда базовая раскладка освоена. Крупные карты помогают различать масти, а раздача дня даёт повод вернуться.
+
+**Что стоит учесть:** Одномастный «Паук» проще четырёхмастного, но не заменяет правила «Косынки»; для них выбери другую игру.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.spidersolitaire&hl=ru) · [AppGallery](https://appgallery.huawei.com/app/C120015939)
+
+<a name="zoonomics"></a>
+### 6. [Zoonomics: зоопарк из карт](../apps/zoonomics.md)
+
+**Кому подойдёт:** Решать короткую карточную задачу про зоопарк вместо привычного пасьянса.
+
+**Чем выделяется:** Девять ходов на девять вольеров задают плотную игру на выбор и расстановку. Среди 78 фэнтезийных зверей есть пространство для новых сочетаний в следующих партиях.
+
+**Что стоит учесть:** Это компактная головоломка с ограниченным числом ходов, а не свободное строительство зоопарка.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.unbravery.zoonomics&hl=ru)
+
+<a name="marblo"></a>
+### 7. [Marblo: шарики и карты](../apps/marblo.md)
+
+**Кому подойдёт:** Сыграть командой двое на двое в настольную тактику.
+
+**Чем выделяется:** Карты управляют движением шариков, поэтому здесь важно не только продвинуть свой шарик, но и учитывать ход партнёра. Это другой формат, чем поединок в нардах или расклад на одного.
+
+**Что стоит учесть:** Значение командного формата раскрывается, когда хочется координации; для одиночной партии лучше пасьянс или шахматная задача.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.unbravery.marblo&hl=ru)
+
+<a name="store-ru-debia-solitairepyramid"></a>
+### 8. [Пасьянс Пирамида](../apps/store-ru-debia-solitairepyramid.md)
+
+**Кому подойдёт:** Поиграть с картами по простому правилу сложения.
+
+**Чем выделяется:** Карты убираются парами на сумму 13. Подсказка, отмена и раздача дня делают этот вариант удобным переходом от знакомой «Косынки» к другим правилам.
+
+**Что стоит учесть:** Здесь не строят длинные последовательности по мастям, как в «Пауке»: основной выбор — какую доступную пару убрать первой.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.solitairepyramid&hl=ru) · [AppGallery](https://appgallery.huawei.com/app/C120016869)
+
+<a name="store-com-debia-solitaire"></a>
+### 9. [Пасьянс Косынка классический](../apps/store-com-debia-solitaire.md)
+
+**Кому подойдёт:** Разложить классическую «Косынку» без сети.
+
+**Чем выделяется:** Эта версия держится на традиционном раскладе и отмене хода. Подходит, когда хочется именно знакомой игры и не нужен дополнительный повод вроде задачи дня.
+
+**Что стоит учесть:** Для раздачи дня и явно заявленных подсказок лучше взять «Пасьянс Косынка Солитер» из той же подборки.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.solitaire&hl=ru) · [App Store](https://apps.apple.com/ru/app/id1112394832) · [AppGallery](https://appgallery.huawei.com/app/C119734381)
+
+<a name="scoresheet-app-for-harmonies"></a>
+### 10. [Scoresheet App for Harmonies](../apps/scoresheet-app-for-harmonies.md)
+
+**Кому подойдёт:** Подсчитать очки после партии в Harmonies или 7 Wonders.
+
+**Чем выделяется:** Приложение берёт на себя арифметику после физической настольной игры. Для уже собравшейся компании это полезнее ещё одной цифровой копии настолки.
+
+**Что стоит учесть:** Саму партию оно не заменяет: нужен комплект игры и участники.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.scoresheet&hl=ru) · [App Store](https://apps.apple.com/ru/app/id6740182652)
+
+## Как выбрать под конкретную задачу
+
+- [Пасьянсы офлайн: «Косынка», «Паук» или «Пирамида»?](../guides/offline-solitaire.md)
+- [Что сыграть вдвоём: нарды, мини-игры или освоение шахматной тактики](../guides/games-two-people.md)

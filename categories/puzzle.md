@@ -1,21 +1,223 @@
-# Головоломки — DeBIA
+# Головоломки — рейтинг DeBIA
 
-Подборка DeBIA в алфавитном порядке.
+Если хочется спокойно перекладывать цвета, выбирай сортировку. Если хочется найти единственно верный ответ, начинай с логической сетки и подбирай уровень сложности.
 
-- [2048 супер цвета](../apps/2048.md) — Насладись любимой игрой в приятных цветах [Google Play](https://play.google.com/store/apps/details?id=com.debia.game2048&hl=ru)
-- [2048 — головоломка](../apps/store-ru-debia-game2048.md) — Соединяйте плитки в 2048: три размера поля, отмена ходов и сохранение офлайн. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.game2048&hl=ru)
-- [4 Zdjęcie 1 Słowo](../apps/4-zdjecie-1-sowo.md) — Каждая головоломка состоит из четырех фотографий, которые имеют нечто общее - что это? [Google Play](https://play.google.com/store/apps/details?id=com.debia.fourzdjecie1slowo&hl=ru)
-- [50 Оттенков: Угадай Цвет](../apps/store-com-debia-fiftycolors.md) — Отличишь бирюзовый от изумрудного? Проверь свой глаз на 50 оттенках! [Google Play](https://play.google.com/store/apps/details?id=com.debia.fiftycolors&hl=ru)
-- [Flappy 2048: Полёт куба](../apps/flappy-2048.md) — Удерживай куб в воздухе, пролетай препятствия и ставь рекорды 2048 офлайн! [Google Play](https://play.google.com/store/apps/details?id=com.debia.flappy2048&hl=ru) · [RuStore](https://www.rustore.ru/catalog/app/com.debia.flappy2048)
-- [Guess Color: угадай цвета](../apps/guess-color.md) — Вспомни цвета и раскрой 200 картинок по одному слою. [Google Play](https://play.google.com/store/apps/details?id=com.debia.guesscolor&hl=ru) · [RuStore](https://www.rustore.ru/catalog/app/com.debia.guesscolor)
-- [АкваСорт — Сортировка воды](../apps/store-ru-debia-aquasort.md) — Антистресс-головоломка: сортируй цветную воду по колбам и отдыхай без таймера! [Google Play](https://play.google.com/store/apps/details?id=ru.debia.aquasort&hl=ru) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C119937189)
-- [Гайки и Болты: Сортировка](../apps/store-ru-debia-nutsort.md) — Сортируй цветные гайки на болтах! 300 уровней, скрытые «?» и режим Релакс. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.nutsort&hl=ru) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C120016141)
-- [Кубик Бласт: Блок Пазл 8×8](../apps/store-ru-debia-kubikblast.md) — Яркий блок-пазл 8×8 без интернета! Собирай линии, комбо и ежедневные вызовы. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.kubikblast&hl=ru) · [App Store](https://apps.apple.com/ru/app/id6838064543)
-- [Линии 98: пять в ряд](../apps/store-ru-debia-lines98.md) — Цветные шары, точные правила и превью. Играйте офлайн в своём темпе. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.lines98&hl=ru) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C120016475)
-- [Найди пару для детей](../apps/store-ru-debia-memorykids.md) — 96 добрых картинок, 6 тем и крупные карточки. Без таймера и проигрышей. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.memorykids&hl=ru) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C120016523)
-- [Пазлы из своих фото](../apps/store-ru-debia-photopuzzle.md) — Собирайте свои фото и 24 рисунка: обмен и пятнашка. Без загрузки снимков. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.photopuzzle&hl=ru) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C120016739)
-- [Плитки Дзен: Маджонг 3 ряд](../apps/store-ru-debia-tilematch.md) — Крупные плитки маджонг 3 в ряд офлайн. 200+ уровней, Задача дня и режим Дзен [Google Play](https://play.google.com/store/apps/details?id=ru.debia.tilematch&hl=ru)
-- [Сапёр — классическая игра](../apps/store-ru-debia-minesweeperflags.md) — Безопасный первый ход, три уровня, флаги и зум. Играйте офлайн. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.minesweeperflags&hl=ru) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C120016545)
-- [Судоку классический — офлайн](../apps/store-com-debia-sudoku.md) — 5 уровней сложности, заметки карандашом, подсказки и 5 тем оформления офлайн. [Google Play](https://play.google.com/store/apps/details?id=com.debia.sudoku&hl=ru) · [App Store](https://apps.apple.com/ru/app/id1051708920) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C119733197)
-- [Судоку: одна верная сетка](../apps/store-ru-debia-sudokuru.md) — Классическая судоку офлайн: заметки, отмена, подсказки и головоломка дня. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.sudokuru&hl=ru)
-- [Что лишнее? Логика в картинках](../apps/store-com-debia-removeapic.md) — Найдите лишнюю картинку среди 4 фото: 400 заданий с объяснениями офлайн! [Google Play](https://play.google.com/store/apps/details?id=com.debia.removeapic&hl=ru) · [App Store](https://apps.apple.com/ru/app/id1166678022)
+**Как расставили места:** Тип задачи, возможности управлять сложностью и пригодность формата для короткой или более вдумчивой игры.
+
+**С чего начать:** [Судоку классический — офлайн](../apps/store-com-debia-sudoku.md) · [2048 — головоломка](../apps/store-ru-debia-game2048.md) · [Кубик Бласт: Блок Пазл 8×8](../apps/store-ru-debia-kubikblast.md).
+
+<details>
+<summary>Перейти к позиции</summary>
+
+- [1. Судоку классический — офлайн](#store-com-debia-sudoku)
+- [2. 2048 — головоломка](#store-ru-debia-game2048)
+- [3. Кубик Бласт: Блок Пазл 8×8](#store-ru-debia-kubikblast)
+- [4. Судоку: одна верная сетка](#store-ru-debia-sudokuru)
+- [5. Сапёр — классическая игра](#store-ru-debia-minesweeperflags)
+- [6. Линии 98: пять в ряд](#store-ru-debia-lines98)
+- [7. АкваСорт — Сортировка воды](#store-ru-debia-aquasort)
+- [8. Гайки и Болты: Сортировка](#store-ru-debia-nutsort)
+- [9. Что лишнее? Логика в картинках](#store-com-debia-removeapic)
+- [10. Плитки Дзен: Маджонг 3 ряд](#store-ru-debia-tilematch)
+- [11. Пазлы из своих фото](#store-ru-debia-photopuzzle)
+- [12. Найди пару для детей](#store-ru-debia-memorykids)
+- [13. Guess Color: угадай цвета](#guess-color)
+- [14. 50 Оттенков: Угадай Цвет](#store-com-debia-fiftycolors)
+- [15. 4 Zdjęcie 1 Słowo](#4-zdjecie-1-sowo)
+- [16. 2048 супер цвета](#2048)
+- [17. Flappy 2048: Полёт куба](#flappy-2048)
+
+</details>
+
+## Места и отличия
+
+<a name="store-com-debia-sudoku"></a>
+### 1. [Судоку классический — офлайн](../apps/store-com-debia-sudoku.md)
+
+**Кому подойдёт:** Решать классические судоку с заметками
+
+**Чем выделяется:** Пять уровней сложности позволяют выбирать задачу по опыту, а карандашные заметки помогают держать несколько вариантов цифры в уме.
+
+**Что стоит учесть:** Если нужны отмена хода и отдельная головоломка дня, они явно заявлены в «Судоку: одна верная сетка».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.sudoku&hl=ru) · [App Store](https://apps.apple.com/ru/app/id1051708920) · [AppGallery](https://appgallery.huawei.com/app/C119733197)
+
+<a name="store-ru-debia-game2048"></a>
+### 2. [2048 — головоломка](../apps/store-ru-debia-game2048.md)
+
+**Кому подойдёт:** Складывать одинаковые числа в своём темпе
+
+**Чем выделяется:** Три размера поля меняют пространство для манёвра, а отмена хода позволяет проверить другую раскладку. Сохранение помогает вернуться к партии.
+
+**Что стоит учесть:** Если интереснее заполнять линии фигурами без сложения чисел, лучше «Кубик Бласт».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.game2048&hl=ru)
+
+<a name="store-ru-debia-kubikblast"></a>
+### 3. [Кубик Бласт: Блок Пазл 8×8](../apps/store-ru-debia-kubikblast.md)
+
+**Кому подойдёт:** Планировать размещение фигур на поле 8×8
+
+**Чем выделяется:** Сбор линий и комбо поощряет оставлять место под следующие фигуры, а ежедневный вызов даёт повод вернуться к знакомым правилам.
+
+**Что стоит учесть:** В отличие от 2048, задача здесь в размещении фигур, а не в наращивании числа на плитке.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.kubikblast&hl=ru) · [App Store](https://apps.apple.com/ru/app/id6838064543)
+
+<a name="store-ru-debia-sudokuru"></a>
+### 4. [Судоку: одна верная сетка](../apps/store-ru-debia-sudokuru.md)
+
+**Кому подойдёт:** Решать судоку дня и проверять гипотезы
+
+**Чем выделяется:** Заметки помогают записать кандидатов, а отмена позволяет вернуться к развилке. Отдельная головоломка дня даёт повод открыть игру снова.
+
+**Что стоит учесть:** Для выбора среди пяти уровней сложности лучше задокументировано «Судоку классический».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.sudokuru&hl=ru)
+
+<a name="store-ru-debia-minesweeperflags"></a>
+### 5. [Сапёр — классическая игра](../apps/store-ru-debia-minesweeperflags.md)
+
+**Кому подойдёт:** Искать мины по числовым подсказкам
+
+**Чем выделяется:** Безопасный первый ход позволяет начать с раскрытия поля, а флаги и зум помогают отмечать подозрительные клетки на тесной сетке.
+
+**Что стоит учесть:** Если не нравится риск открыть мину, судоку даёт другой формат числовой логики без этого условия.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.minesweeperflags&hl=ru) · [AppGallery](https://appgallery.huawei.com/app/C120016545)
+
+<a name="store-ru-debia-lines98"></a>
+### 6. [Линии 98: пять в ряд](../apps/store-ru-debia-lines98.md)
+
+**Кому подойдёт:** Выстраивать ряды из цветных шаров
+
+**Чем выделяется:** Превью показывает, какие шары появятся дальше, поэтому можно планировать освобождение места, а не просто реагировать на заполнение поля.
+
+**Что стоит учесть:** В «Кубик Бласт» вместо перемещения шаров вы размещаете готовые фигуры на поле.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.lines98&hl=ru) · [AppGallery](https://appgallery.huawei.com/app/C120016475)
+
+<a name="store-ru-debia-aquasort"></a>
+### 7. [АкваСорт — Сортировка воды](../apps/store-ru-debia-aquasort.md)
+
+**Кому подойдёт:** Переливать цветную воду без таймера
+
+**Чем выделяется:** Цветные слои нужно распределить по колбам, оставляя место для следующих переливов. Без таймера можно спокойно обдумать ход.
+
+**Что стоит учесть:** Если хочется сортировки с неизвестными элементами, у «Гаек и Болтов» заявлены скрытые «?».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.aquasort&hl=ru) · [AppGallery](https://appgallery.huawei.com/app/C119937189)
+
+<a name="store-ru-debia-nutsort"></a>
+### 8. [Гайки и Болты: Сортировка](../apps/store-ru-debia-nutsort.md)
+
+**Кому подойдёт:** Сортировать гайки и пробовать уровни со скрытыми элементами
+
+**Чем выделяется:** Цветные гайки перекладываются между болтами. Скрытые «?» добавляют неопределённость, а режим «Релакс» даёт альтернативный способ играть.
+
+**Что стоит учесть:** Для более прозрачной задачи с видимыми цветными слоями лучше «АкваСорт».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.nutsort&hl=ru) · [AppGallery](https://appgallery.huawei.com/app/C120016141)
+
+<a name="store-com-debia-removeapic"></a>
+### 9. [Что лишнее? Логика в картинках](../apps/store-com-debia-removeapic.md)
+
+**Кому подойдёт:** Искать лишнее изображение и проверять вывод
+
+**Чем выделяется:** Среди четырёх фотографий нужно выбрать лишнюю, а объяснение помогает проверить, по какому признаку объединены остальные.
+
+**Что стоит учесть:** В 4 Zdjęcie 1 Słowo ищут общее слово для всех фото, а не один лишний объект.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.removeapic&hl=ru) · [App Store](https://apps.apple.com/ru/app/id1166678022)
+
+<a name="store-ru-debia-tilematch"></a>
+### 10. [Плитки Дзен: Маджонг 3 ряд](../apps/store-ru-debia-tilematch.md)
+
+**Кому подойдёт:** Собирать тройки из крупных плиток
+
+**Чем выделяется:** Тройки плиток задают понятную цель, а «Задача дня» и режим «Дзен» дают два разных повода открыть игру.
+
+**Что стоит учесть:** Если нужна именно тренировка запоминания расположения пар, лучше «Найди пару для детей».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.tilematch&hl=ru)
+
+<a name="store-ru-debia-photopuzzle"></a>
+### 11. [Пазлы из своих фото](../apps/store-ru-debia-photopuzzle.md)
+
+**Кому подойдёт:** Сделать головоломку из своего снимка
+
+**Чем выделяется:** Своё фото можно собрать в режиме обмена или пятнашки без загрузки снимка в сеть. Для старта есть и готовые рисунки.
+
+**Что стоит учесть:** Это перестановка фрагментов; если хочется открывать карточки и запоминать их места, лучше «Найди пару для детей».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.photopuzzle&hl=ru) · [AppGallery](https://appgallery.huawei.com/app/C120016739)
+
+<a name="store-ru-debia-memorykids"></a>
+### 12. [Найди пару для детей](../apps/store-ru-debia-memorykids.md)
+
+**Кому подойдёт:** Играть с ребёнком в поиск пар
+
+**Чем выделяется:** Крупные карточки, шесть тем и отсутствие таймера или проигрыша позволяют искать пары в удобном темпе.
+
+**Что стоит учесть:** Логических объяснений после ответа лучше искать в «Что лишнее?», где требуется определить общий признак.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=ru.debia.memorykids&hl=ru) · [AppGallery](https://appgallery.huawei.com/app/C120016523)
+
+<a name="guess-color"></a>
+### 13. [Guess Color: угадай цвета](../apps/guess-color.md)
+
+**Кому подойдёт:** Вспоминать цвета предметов на картинках
+
+**Чем выделяется:** Изображения раскрываются по слоям: нужно вспомнить цвет детали, а не просто сравнить близкие образцы.
+
+**Что стоит учесть:** Для сравнения близких оттенков лучше «50 Оттенков»; здесь важнее память о цветах изображения.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.guesscolor&hl=ru) · [RuStore](https://www.rustore.ru/catalog/app/com.debia.guesscolor)
+
+<a name="store-com-debia-fiftycolors"></a>
+### 14. [50 Оттенков: Угадай Цвет](../apps/store-com-debia-fiftycolors.md)
+
+**Кому подойдёт:** Различать близкие оттенки
+
+**Чем выделяется:** Сравнение бирюзового и изумрудного хорошо передаёт тип задачи: пригодится внимание к тонким различиям в цвете.
+
+**Что стоит учесть:** В Guess Color цвета привязаны к знакомым изображениям; здесь акцент на самих оттенках.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.fiftycolors&hl=ru)
+
+<a name="4-zdjecie-1-sowo"></a>
+### 15. [4 Zdjęcie 1 Słowo](../apps/4-zdjecie-1-sowo.md)
+
+**Кому подойдёт:** По четырём фото искать общее польское слово
+
+**Чем выделяется:** Все четыре изображения дают подсказки к одному ответу. Это формат для тех, кому интересны словесные ассоциации на польском.
+
+**Что стоит учесть:** Для выбора лишнего изображения с разбором ответа лучше «Что лишнее?».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.fourzdjecie1slowo&hl=ru)
+
+<a name="2048"></a>
+### 16. [2048 супер цвета](../apps/2048.md)
+
+**Кому подойдёт:** Складывать плитки с ярким оформлением
+
+**Чем выделяется:** Проверенная карточка подтверждает механику слияния чисел и цветовое оформление. Это вариант для тех, кто ищет именно такой визуальный стиль классической головоломки.
+
+**Что стоит учесть:** Если нужны три размера поля, отмена ходов и сохранение, эти функции явно перечислены у «2048 — головоломка».
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.game2048&hl=ru)
+
+<a name="flappy-2048"></a>
+### 17. [Flappy 2048: Полёт куба](../apps/flappy-2048.md)
+
+**Кому подойдёт:** Проводить куб через препятствия на реакцию
+
+**Чем выделяется:** Здесь важно удерживать куб в воздухе и вовремя проходить препятствия, чтобы побить свой рекорд.
+
+**Что стоит учесть:** Несмотря на «2048» в названии, по описанию это игра на реакцию, а не спокойное слияние плиток.
+
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.flappy2048&hl=ru) · [RuStore](https://www.rustore.ru/catalog/app/com.debia.flappy2048)
+
+## Как выбрать под конкретную задачу
+
+- [Спокойные головоломки без гонки за временем](../guides/calm-puzzles.md)
