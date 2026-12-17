@@ -8,7 +8,7 @@
 
 Если хочется самому проводить розыгрыши и играть парные матчи, смотри [Padel 99](padel-99.md).
 
-**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.padelclubtycoon)
+**Установить:** [Google Play](https://play.google.com/store/apps/details?id=com.debia.padelclubtycoon) · [HUAWEI AppGallery](https://appgallery.huawei.com/app/C119937503)
 
 **English:** Build padel courts, develop your club and expand to new cities in an idle-management game.
 

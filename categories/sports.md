@@ -1,6 +1,6 @@
 # Спорт — DeBIA
 
-Официальная подборка издателя. Порядок алфавитный, не рейтинг.
+Подборка DeBIA в алфавитном порядке.
 
 - [100 отжиманий: план](../apps/store-ru-debia-pushups100.md) — Собственный план на 6 недель, таймер отдыха и локальная история тренировок. [Google Play](https://play.google.com/store/apps/details?id=ru.debia.pushups100&hl=ru)
 - [4 Sport Фото 1 слово](../apps/4-sport-1.md) — Новой 4 Sport Foto 1 Слову [Google Play](https://play.google.com/store/apps/details?id=com.debia.foursportpics1word&hl=ru)

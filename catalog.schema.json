@@ -62,6 +62,10 @@
                 "url": {
                   "type": "string",
                   "format": "uri"
+                },
+                "verificationSource": {
+                  "type": "string",
+                  "format": "uri"
                 }
               }
             }
